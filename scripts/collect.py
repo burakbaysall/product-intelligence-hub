@@ -38,6 +38,6 @@ def main():
     fresh.append(x)
   except Exception as e: print("RSS query failed:",q,str(e))
  items=(fresh+old.get("items",[]))[:500]; data={"last_scan":datetime.now(timezone.utc).isoformat(),"items":items}
- STORE.parent.mkdir(exist_ok=True); STORE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\\n","utf-8")
+ STORE.parent.mkdir(exist_ok=True); STORE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n","utf-8")
  print(f"Added {len(fresh)} new signals; total {len(items)}")
 if __name__=="__main__": main()
