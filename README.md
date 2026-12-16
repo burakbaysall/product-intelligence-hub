@@ -1,24 +1,29 @@
 # Product Intelligence Hub
 
-Responsive personal dashboard for ecommerce SaaS product and AI signals across Türkiye and global markets.
+Personal product-management workspace for the user's product scope: Sepet öncesi adım, across Panel and Storefront.
 
-## Included
-- Responsive dashboard in index.html
-- RSS benchmark collector in scripts/collect.py
-- Monthly GitHub Actions workflow on day 16 at 08:00 Europe/Istanbul (05:00 UTC)
-- Manual scan via Actions > Monthly ecommerce benchmark > Run workflow
-- URL-based deduplication and rolling archive (up to 500 signals)
+## Modules
+- Yönetim Merkezi: active initiatives, risks, signals and quick actions.
+- Roadmap & Q Takibi: independent initiative tracking by quarter, product surface, status, progress and target date.
+- Türkiye & Global Benchmark: RSS signal collection with source links.
+- AI Fırsat Merkezi: transparent preliminary score based on merchant impact, strategic fit, evidence and effort.
+- Raporlama: on-demand 10-day status report generated from workspace data.
+- Entegrasyonlar: optional Jira placeholder; Jira is not connected and no Jira authorization or API calls are performed.
+
+## Benchmark automation
+- GitHub Actions checks daily at 08:00 Europe/Istanbul.
+- Collector skips a scan until 10 days have elapsed since the last successful scan.
+- Manual workflow dispatch supports force_scan=true to ignore the interval.
+- Data is stored in data/benchmarks.json.
 
 ## Publish with GitHub Pages
 1. Open Settings > Pages.
 2. Select Deploy from a branch, branch main, folder /(root).
 3. Save. The dashboard will be available at the repository's GitHub Pages URL.
 
-## Run a scan
-Open Actions, choose Monthly ecommerce benchmark, and select Run workflow. The workflow fetches Google News RSS results and commits new records to data/benchmarks.json. Refresh the dashboard to load the updated data.
-
-## Limitations
-- Collector gathers and classifies public RSS headlines; it does not yet generate deep AI-written analysis or validated recommendations.
-- RSS coverage can vary. Verify important claims at the original source.
+## Workspace persistence and limitations
+- Roadmap and opportunity edits are stored in browser localStorage in this MVP. They are not synced between devices and can be lost if browser data is cleared.
+- Benchmark collection uses Google News RSS. It is signal discovery, not a verified competitive analysis.
+- The assistant/report generation is rule-based; no LLM analysis is connected yet.
+- Reports are generated on demand in the dashboard; no email or Slack notification is sent.
 - No API keys or credentials are embedded in the frontend.
-- Enable Actions and allow workflow write permissions in repository settings if required.
