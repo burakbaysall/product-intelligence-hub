@@ -6,7 +6,7 @@ from email.utils import parsedate_to_datetime
 ROOT=Path(__file__).resolve().parents[1]; STORE=ROOT/"data/benchmarks.json"
 QUERIES=['"Shopify" (AI OR checkout OR search OR product update)','"BigCommerce" (AI OR ecommerce OR product update)','"WooCommerce" (AI OR checkout OR product update)','"ikas" e-ticaret (yapay zeka OR ürün OR özellik)','"T-Soft" e-ticaret (yapay zeka OR ürün OR özellik)','ecommerce SaaS AI merchant tools product launch','ecommerce personalization search discovery checkout product update']
 TERMS={"AI & Otomasyon":["artificial intelligence","generative ai","ai agent","copilot","yapay zeka","automation","otomasyon"],"Dönüşüm & Keşif":["checkout","conversion","search","discovery","personalization","kişiselleştirme","filtreleme","cart"],"Merchant Deneyimi":["merchant","seller","store owner","dashboard","panel","merchant experience"],"Platform & Ekosistem":["api","integration","app marketplace","developer","platform","partner","entegrasyon"]}
-def clean(s): return re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
+def clean(s): return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
 def category(t):
  for c,words in TERMS.items():
   if any(w in t.lower() for w in words): return c
