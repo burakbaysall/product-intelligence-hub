@@ -155,7 +155,7 @@ function openModal(type) {
     ["fit","Stratejik uyum (1-5)","number","3"],["effort","Teknik efor (1-5)","number","3"],["evidence","Kanıt seviyesi (1-5)","number","1"],
     ["status","Durum","select",["Değerlendiriliyor","Onaylandı","Beklemede","Reddedildi"]],["description","Önerilen çözüm","textarea",""]
   ];
-  $("modal-title").textContent = isInitiative ? "Yeni roadmap inisiyatifi" : "Yeni AI fırsatı";
+  $("modal-title").textContent = isInitiative ? "Yeni Task" : "Yeni AI fırsatı";
   $("form-fields").innerHTML = fields.map(([name,label,type,options,required]) => {
     let control = "";
     if (type === "select") control = '<select class="field" name="'+name+'">'+options.map(o=>'<option>'+o+'</option>').join("")+'</select>';
