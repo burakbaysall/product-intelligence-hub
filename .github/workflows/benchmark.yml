@@ -1,12 +1,18 @@
-name: Monthly ecommerce benchmark
+name: Ecommerce benchmark refresh
 on:
   schedule:
-    - cron: "0 5 16 * *"
+    - cron: "0 5 * * *"
   workflow_dispatch:
+    inputs:
+      force_scan:
+        description: "Run immediately, ignoring the 10-day interval"
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
-  group: monthly-benchmark
+  group: ecommerce-benchmark
   cancel-in-progress: false
 jobs:
   collect:
@@ -17,6 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collect benchmark signals
+        env:
+          FORCE_SCAN: ${{ github.event_name == 'workflow_dispatch' && inputs.force_scan || 'false' }}
         run: python scripts/collect.py
       - name: Commit updated benchmark data
         run: |
@@ -24,7 +32,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/benchmarks.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh monthly benchmark signals"
+            git commit -m "chore: refresh ecommerce benchmark signals"
             git push
           else
             echo "No benchmark changes."
