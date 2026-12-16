@@ -1,4 +1,2735 @@
 {
-  "last_scan": null,
-  "items": []
+  "last_scan": "2026-12-16T21:11:47.486027+00:00",
+  "items": [
+    {
+      "title": "Agentic Commerce on Shopify: How It Works (2027) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRGg2YjlxbHgySXF6ZXRBV3RUSFlVZVBNSDVyUWRrMDRQUjdnUzh6WnhCUmVPeWRVMXVpOEpYUklWRnV5UzROMTBjSmRub1JGNjlqWEs2SFpFQThVWHJmM1NBNXhoZw?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Agentic Commerce on Shopify: How It Works (2027) &nbsp;&nbsp; Shopify",
+      "fingerprint": "9b0251b8bd3ce14a1ede048bad038561511f959c21de2f1da1df2a9f7321e94d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI ChatGPT: 2027 Guide for Shopify Merchants - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNcVd6ZVZSSnFVRlRQdzRWTU52LVdqUHFGUEw5MllMdVQ3YmZPX2dCOUdVY3RtNXlFd0tZeEtMVFlfYW1Lbk5CT0FqQ0tLbEhQQ1AxRg?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI ChatGPT: 2027 Guide for Shopify Merchants &nbsp;&nbsp; Shopify",
+      "fingerprint": "e982ae0b087e96f4fc820593e7c4690076da4f51033858327273e523b265fa0d",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Checkout Extensibility: Customize Shopify Checkout - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd214RDBwSllQb2hSejF0YlBsQ2FZcG43cE56TjhGNExBdnp4YjdWOThxVFB3XzZFZTlETS0wZUw3UFFWS1FoNVZYVlB6dklGX1pOMjk0TFNRdWZXVG5jR3hVek13d0h2UUhVcG5LMGxSWUJsZHQ4Xy1naTVhYVMzcXp2NU8?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Checkout Extensibility: Customize Shopify Checkout &nbsp;&nbsp; Shopify",
+      "fingerprint": "f8321466faf71a45e19db56ce05e395d679baf0ee5e54c8abb1bcd99803fbf8d",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "More To Sell, Less To Manage: Introducing 2,048 Product Variants on Shopify (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0cFBhcnhEemwxc3FLU0JGaHkxRUdUa1c2ZE91azNYNVZwRVUzWi1ZSTNGVzQzc0dDcWlrNWJXZUZfZHdBQ2hMdm4wZUVfVWxOWVpYOQ?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "More To Sell, Less To Manage: Introducing 2,048 Product Variants on Shopify (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "da51612a3b8d0737dc170c462b5ac37ed871037a4f7645324510814b75c1437e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How ChatGPT Shopping Works for Ecommerce Stores (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DLTNrVnBqcW1wMWp4Q3hWbUxVdG1aVFBTOTVrNHk4TWlHbUtsUVBfeWtmMmQ0bUdDMDdGaEt2ZHlPRERfbUpnSnpKV3V4TzJOUnZvUUpBcnY?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How ChatGPT Shopping Works for Ecommerce Stores (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "b1d7d8ac1604416620b52fae9c1c77b6cbbac2b5bad8694582434d0f968f11ac",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Introducing Canvas: Opening the aperture on online store design - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rdFlSNHJYTDZqVld4bFV4Tm9HUGxXN3dRZ3dCSnhuVE9DWFRYbjJFYjVGQkhqdEdER25FRW9IRGY4bzF3YmY1ckVEQzB4azJCeEVjcHl5a29velE?oc=5",
+      "published_at": "2026-10-01T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Introducing Canvas: Opening the aperture on online store design &nbsp;&nbsp; Shopify",
+      "fingerprint": "3da2cd92a40fad63ee9720a708d9b47849a8e12c7e02264bbafe78ad936568b0",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How Shopify’s Next Edition Makes Boring Upgrades Anything But (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IRHdyaWRSd1RBLWMyVkI2YzRwYnA4Q3BkOVFnSVlkcDFQWkVDeHVWbWQ0SEVHb3o3em14aW5fVXJIMTA0aXpUVTFWaHlCTVVCZzloN2p0UXpCUQ?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How Shopify’s Next Edition Makes Boring Upgrades Anything But (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "cd17c1ebc12f09e6da9a3b4948561457ad3e51dd9b24f69cc40b8a0aa4c3553d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI Personal Shopper: How AI Agents Can Help Customers Shop (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85WUV4U2xrMWhzZTduZ0tFVmFwLVM3eUx3dUx6emIta3dIMGNncEE1cVdRS3hLLVhPc0ZXTVpMZUo1SG5tQkRZT2ZNVEdqMnp0SkhFbnlXSklhN2Fy?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI Personal Shopper: How AI Agents Can Help Customers Shop (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "fc9011180fe24adb1103e9a02099ff096abb1d7c9cb3bb4836eeb040df1549f9",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "16 Best AI Website Builders to Design Your Site in 2027 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZ3UtbE1Xc1B3dnpkRmU3RElvREtYSElpb1M1dFpDWjVBTWY4a29heXVKcks2RnE5SnFqRF9SRkI3azQ2UjVLWDRCdl8zZVhEYWN5WDZvOHBKS1E?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "16 Best AI Website Builders to Design Your Site in 2027 &nbsp;&nbsp; Shopify",
+      "fingerprint": "77ef8d0b299cdeabba02088f45f474f03b15130e745f15025e75057fb58713b8",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Better Context for Your Store’s Data: 5 Updates to Analytics in Shopify (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ad1RoTG5UQzZSaFR3T3NRUmJhRlNucF91RzVET09maUNKejdFQVVzaF9HYlFuWmtNcWxhMnJaSVJiUGkyQ3ByWGU5dzdJQVNCbTlzbTlXZlZDQ2ZFSWx3?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Better Context for Your Store’s Data: 5 Updates to Analytics in Shopify (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "219f356c3a076df0eb56cd3a405cbdeed463c808638162f41097f2ae9c18238f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "What makes Shopify more than software: Fall '26 Edition - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5RGdrUzlXcFlESm1CWDhNVjIzMGRPV3RqUWxubGFsX2ZqRWJWdzA0NXF1RjV0SmpzVDdVWHBUdVc1U0hIZldKNV9xbmxFRVh4TjdwSUs3UHlEd2ZvZE4tVUJR?oc=5",
+      "published_at": "2026-10-28T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "What makes Shopify more than software: Fall '26 Edition &nbsp;&nbsp; Shopify",
+      "fingerprint": "fa6f9f94d85539fbdd091514c5d8f51d35123e3ee9671cfa4b507c1eebf6f426",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Millions of merchants can sell in AI chats - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6QTdDN09XcmtrM3hqenZCcnN5Mml5aWdDSWUweE5qMWRSOVBBRWNFMzdLNDFfcml4RUFrMjJpSkFpMDA4cUUwSXNUZ013Zm9jUFpZMmlWdHE5OVdUYlBPR042N2w?oc=5",
+      "published_at": "2026-03-24T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Millions of merchants can sell in AI chats &nbsp;&nbsp; Shopify",
+      "fingerprint": "76e9aed9c041fe5ba6034afe328bf7de76bd4ed0465d362b7ee28e08ba25994f",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Exponential: Shopify's Fall '26 Edition - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pejhMVThGX1pwYnJ4dUpkU1plRUZiQlQ3X2NjYkhkTkJxVmlsVy1CVGd1M1lPV2s1T19LaHB0dUVsT0RuVVlnM0xrOTI0NElZeDEyMXRITV9UdkFHQzhSODMzQQ?oc=5",
+      "published_at": "2026-10-28T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Exponential: Shopify's Fall '26 Edition &nbsp;&nbsp; Shopify",
+      "fingerprint": "687382732059e1d6ed2dccbd0abf7a7e125e263344375f065b97db8d6004cb0b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How To Set a Canonical URL for a Shopify Page (2027) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoNF9nSmtUek94Njl0NTRMSm5pRkNjUWZLVnhSNXpIR2JaTE4wbWFramt0RXY4c010bXcwZndGMnhHSURmakp4VjdVS3dHc2NEODFQRDY4alVWbXVsbHExU0hJRVE?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Set a Canonical URL for a Shopify Page (2027) &nbsp;&nbsp; Shopify",
+      "fingerprint": "d40eeb99f4d68f3c4dbc758c395d192275de0ae20aeaa5dfac1458f807c48d90",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Your Ecommerce Catalog Management Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kT0pxWXlldmVGNlFFY01MVHNUNDZZWlVrZnJIa19ySFVDR2tFc1RqdzNrbDFaS2JYcnhBVjVOR3B6WU1XTnV5ZkRLbkpreng4cW1HSTFTUnVXVW5oUHJzVVpFbmZCTzhS?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Your Ecommerce Catalog Management Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "ba3b14c7b7a8188b87d586dc50911fac0350988d5fc60a09f9a8dabf638829f7",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Managing inventory in Shopify just got easier (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSRmZUYkVoTElqdGpjeUhicDM5QWtCYWdrVG81TGtwcEtEZUREeTdBT3lTcG1KN3N5ZkY4bk1yRGVUU2J1RXA1OFd4NlFlekNyZGtYZE01ZWJGbE1SQU5nT1VueEE5cWloWEE?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Managing inventory in Shopify just got easier (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "a34a709d52a71cd8a8ac5ba42cb08d3902e83f4da26bb6516374870c7d83d704",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify opens checkout to browser-based AI agents - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeENyVmdNMklmMFRIU2taaU5lWENqZlVsdUg0a1BUaGdnM05UX2U1SDhBQ2Vib3BTRXQ1OFRNQWhDVTdBU1BITWRJaVV2Q1AzRy1uU1BrbHBvTWZvYVBRQTR4c1pPcVQwRHJPSjRYTXpZSmkzSTdtUlhYVFZmTWhuaTNZZ3h0WHYtTEE2Wg?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Shopify opens checkout to browser-based AI agents &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "8b741cad4abd0619ac18cc78a92edbdd8a1546fb0b6c9dbfb6344e1fa2133cab",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "AI Dropshipping: Tools and How to Get Started (2027) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1bGJwNDVBMTZ3WTY4MG5XVkR4WkNKRjlOSzVSWEh0R01IVXVZNVJtTndYYkpsdHpfQzFqYlFuY3psRzlVTS1hYzdYdFRWTE1MOTBvZ1hiUQ?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI Dropshipping: Tools and How to Get Started (2027) &nbsp;&nbsp; Shopify",
+      "fingerprint": "dc493a68365c1b50f7ec37b0d6ce1114a595781aa84d051b5e73e4a5093b1d36",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI Customer Segmentation: How It Works (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuTmk5dmQ3SGw5ZDgyVU1MSFFDNTR5aHFCcEtLYUxPVzUxMEFzSTVqeHBxZFMtYjZCOHVIQklLR2U2Ym13cXlwYVNiSldhM2RRbXFDV2htRzluSTktQmxzMmVxRQ?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI Customer Segmentation: How It Works (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "d4dafdf1ffb1f62762f6332618706fcb0b3f8efb9a221474baa2f436d4da1392",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI-referred shoppers convert better and spend more (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wUHhyLTVFdFo5VHU5YTRYZjJmVzNrd0NkMHcxZEQ0LTFrM3ZzS0dlZi05SExWaDNqSS10NnJSQUxGcDhMbkVqVy1pWWNLWlh2cE9yRkQ3TldSZk5aak9OV1o3OFk1dTFOMkE?oc=5",
+      "published_at": "2026-05-12T03:53:32+00:00",
+      "source": "Shopify",
+      "summary": "AI-referred shoppers convert better and spend more (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "a7c6e4315871042d6aa8d0d12b375396fd5555ea3106d40dfdb980906cb34082",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify’s Fall ’26 Update Enhances Merchant Capabilities with AI and Security - Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYXdNWnY5MXp2MUIwMEU4a01jbGdodEU3NWx1dkVTSFlELXQtZU1NcHdUR28yekt0eGdacFVrdW04X1BSWEtDVFpjOHhqcUVmQmxRelduQ2N0bzdaa3BwbXphbnVkVVFyRjYwV09PYWFteUR6VnFSa1VwOGVlQllnZEUxOVhETzRmWldibkk5UGNvUnhnWjNSVVZsUURUb3c5Ykp0MHJ3?oc=5",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "source": "Small Business Trends",
+      "summary": "Shopify’s Fall ’26 Update Enhances Merchant Capabilities with AI and Security &nbsp;&nbsp; Small Business Trends",
+      "fingerprint": "e34e00c72e4d56f4e5666f24d95ef9e6eb004d95ff59100c0664067e5d370c4f",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "The Shopify admin, redesigned (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rR2RfYU1xRlBDRHNPalBra1p2WXV4NEIzZ1JfRlNXYVE0S0tiLUJ4SmFyVkYzblI3djNqZ2tLUkhGYlFKWG9MaFlKeWQzQmgxZkxTcWxn?oc=5",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "The Shopify admin, redesigned (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "1f2fde6af892029693da54370d8fcf0a3835953d2b1d317361030d07339f8d67",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Introducing a brand new Collections experience (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tSFhpa29XdUZVRzlkYjlCT19hQ0NJWlFlNXd1ZHdsWG9leGtjV2J5X3NTYlpZMHAtZ2RmNGJERW9fVDJfUkR5UzZoaTJLRVJIVUw4WDRUSmJuVEwzR0s1cGxpNFI2b1E?oc=5",
+      "published_at": "2026-07-16T19:37:43+00:00",
+      "source": "Shopify",
+      "summary": "Introducing a brand new Collections experience (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "21c90319e2054ccb467f0954c4edf851e8e788783e3f57da6720fddaef1a7c18",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Hypercare Explained: How To Deliver High-Quality Hypercare (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZktFdlpnX3dFYkhPckt4dGpEUFhzMVZGazVsRlZOVVRZbEQxWmNzeVN5SGVzMEUwcnhtcnBKMVN6YXpCT0l0MnUtU1diREU?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Hypercare Explained: How To Deliver High-Quality Hypercare (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "cb51b7809c65ccc1e66d14de91886a6e475ecd7df11d18aa446745b243d9a5fe",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI Recommendation Systems: How They Work + Types (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RRlhsMlB2QlVZTURxZF91OERWNUlDTHBtaExnb2h0aUs0NVR4Q1UxV0dkLXZpeFdOTXk0azZrT1JzM3kzWVQ5QTJONkp0dzJabmNZX1BOb3FKVnhlNUhlSXI5UQ?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI Recommendation Systems: How They Work + Types (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "671e275f0ea4f57e6a81c025c903c3c7143e871975878c9b220919acb6aa1baf",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How To Change a Domain Name: Step-by-Step Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uX2QxQmNkTmNMSkZ4SFRLbWcwb1lzRkVwREx1cjA0b3pSYjVmQmxROF9Ga0h0VFVuNGJaTmljVUo4b2l0RzM3bDE5bkdvSkxqX2ZyVU5yV2dvS2gxdzJ3?oc=5",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Change a Domain Name: Step-by-Step Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "464f7100f5cd9686e413897a2411597f93efd1da0b5108013198fa9b26b8be13",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI unlocks future-proof entrepreneurs. Bad regulation crushes them. - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TNmdzSjdKXzNaTlVnaDhzempGTllBVk5nSms4SE1hdGU2UnNpSXV5ODQ5aXNCRGR1dVUybHd6NXRucGtrQjFUVHZCaUQ5elZnamZ1Tw?oc=5",
+      "published_at": "2026-06-01T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI unlocks future-proof entrepreneurs. Bad regulation crushes them. &nbsp;&nbsp; Shopify",
+      "fingerprint": "3a32db7fd0026502f4c11223f3edaa577383245bde516764c27aa0b644b32129",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI Takes the Stage in Shopify’s Latest POS Platform Update - Digital Transactions",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0NmRkVpSnZabVJSZks4dUtwSDdHWHpJM0IyclhETXVxcEtzZnVBR2x4U1NEU1B3TnFaMFFjLWlUMjZvRV9XVlg0Q1B0clRvSUF3T1BKMHl4aUZTTXNYd1g4cjVuWUVmamRCNldPR2VSRXoweXJCX0lXejlDQkhBSVlBSmF4U25MeUcxal9RTlNkLWw5d1ZwSXFB?oc=5",
+      "published_at": "2026-06-17T07:00:00+00:00",
+      "source": "Digital Transactions",
+      "summary": "AI Takes the Stage in Shopify’s Latest POS Platform Update &nbsp;&nbsp; Digital Transactions",
+      "fingerprint": "837d25ae0944702beb67dc2bee61c23b556a0f3fab31c37e73acf53175940388",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Upgrades Checkout Blocks to Polaris Web Components, Cutting Bundle Sizes up to 85% - infoq.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14S2RKWldJX2JqZlQ2d2pPQWV2SEdJRU1vRll5Y19FNUJvZGhtcTl0NThnWXJxWGZhckxrbkwxRDQ2WExqbk45YVp3Q3dWMUM1bjE2WWRaaWh0VGhkUXZvRkROS2ZEN1BUa1E?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "source": "infoq.com",
+      "summary": "Shopify Upgrades Checkout Blocks to Polaris Web Components, Cutting Bundle Sizes up to 85% &nbsp;&nbsp; infoq.com",
+      "fingerprint": "df39011c0aef6796ba47a11f3f2a4671fdf257955aa4d2ccc685f899a2833892",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "International Import Shipping: 2026 Tariff Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LM1lPWnp6bHVmOXBaSXBhMTVkOVFHcEFJbE15djJLTElkQ0UyWEFodm5hU1FmeWZHU1RXR2U4eENLR0p2RDUyTVprR240ZmtwTnhHQlFVLTRfNmQ0Ym9abHFscmZta3pRaVE?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "International Import Shipping: 2026 Tariff Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "5da7af70bdec822d363107ef8e4378721532033816d678ae601bf96278547181",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "The agentic commerce platform: Shopify connects any merchant to every AI conversation - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MaHA5dXZRekNkZHpaTW9KNmpzMGt6bjQ2aHF3TEtvWjFvLWRJSWxBNHBGRDl0RzNMQ0dYdDQxUmZEV1VhYzJ5YUxDUzBFYWR3MjdOcW9YZmpEOW12Wmc?oc=5",
+      "published_at": "2026-01-11T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "The agentic commerce platform: Shopify connects any merchant to every AI conversation &nbsp;&nbsp; Shopify",
+      "fingerprint": "8020857917243c4429a7f5410571994f8a504953b48a7b8386259b2a49b2abf2",
+      "category": "Merchant Deneyimi",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Ecommerce Digital Marketing Strategy: 2026 Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaExxWElXcXk0Unc0d0paal9ENDRoWEt2M0V4UmVYNHFRVVRxM1FXckxIc3NVUlFCenZ5Sk9fLWJQdlVHZTVvNU1wNDVMNElPRGt2T0JLYVlQcmZtcm16Y1hiQXAzdzQ0N3M4ZTdwSm9BRDlnSnM4dlhRQkxqYktPY2JR?oc=5",
+      "published_at": "2026-08-27T12:48:31+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Digital Marketing Strategy: 2026 Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "9c928e2b5b9520cde76a2d4215384b738de1e5db8497ffb0a174bf6f298ae3d8",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Opens Store Checkouts to AI Agents - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHhVUUxjLVV6ZVZESGZxSmg1UVJwQngtT0tSbEM4WlNpT2FoT1hzcmgxZVY0cG5sUEZHUUo5Tkl5eHZsQTdhUnc3VDF6eWlsMDh0X3U0VF9RLTd1UUJpQkFOT05yYVBYVHo0d095dUd1VHZKTS01OUs3ODdMNXFUR1E0dE9BUkFfNTZneVI4UjdBM0JiS2MteWlIN0ZJay1KMVE?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "PYMNTS.com",
+      "summary": "Shopify Opens Store Checkouts to AI Agents &nbsp;&nbsp; PYMNTS.com",
+      "fingerprint": "7f5aa4ccf96f9f907e128fd506e3af7803ff0e90ce9d85fe9a01c1975c0a3ef8",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Google AI Shopping Features: How to Maximize Your Visibility (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQV85UEZ6SjZPTzBVMXlFUFI0N1EtWmFQaVRuQkFxd3NlU183OWtISzBKZnBSNVZTdXVPT3NDTndtOEFaMjV3d1BRVXJyeXhFLThzVVdRVUVVT3M?oc=5",
+      "published_at": "2026-04-02T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Google AI Shopping Features: How to Maximize Your Visibility (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "2ce4b9c9cdd6d54ff7b5dc300d77088ecbde3383ce698702fd6e91bcbc5422eb",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Enterprise Artificial Intelligence Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtNFNpQ05Sd28yczBwRm5ibGVNZm8tU2ViQ3ZIOXhwU0UwLTB0bVV2SXJYMVoyVDBpNWg0aTFlRWlCQWNXS05iZWRJVHpxa2xYQnJjamdpSXFySWFMUWdxX0FrdW5RZ3U2RWp3aWM3VmJuNmNvaVNCTFZRRmdleFU?oc=5",
+      "published_at": "2026-03-17T16:03:16+00:00",
+      "source": "Shopify",
+      "summary": "Enterprise Artificial Intelligence Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "e2dd393eb539994e6ebbf0139318be65fbf98ba62c9a7e5d03aa7b4750d1bb20",
+      "category": "AI & Otomasyon",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google opens native AI checkout to eligible Shopify merchants - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOamZuZDMtcmoyVUx6SklLNlQ4UUV0X3JMcFdJQzJ6NEdPR0luNVluVkdfYzJuUWY3blA4VWkwRzBFM1lwSWJFRER3azVwbWpDYUJsa3RJdjhnaGM5cDU3VGlBNWlyR0RrRHM4ZjN1a3hoOTJ0ZGgtZUhtV0RUdzRCckpnd0poeFI1aHdTNlRNLVl1a1p1b3A2UE01NHJjZw?oc=5",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Google opens native AI checkout to eligible Shopify merchants &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "86fbbc6bafc457143c7f121ba18445f1140f4072ae622505e0d2d58d139bfdea",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "20 Trending Products and Things To Sell Online (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYWEtmZnU2NnpmX1VxSjMtVldGYi1CTGc1RlhMOXZZYjEyUlFVblFTM29od09mZWIySlplZkRzNnlIdmczUURTMlZGb29VUGhoZWJUSEF4bFA0QQ?oc=5",
+      "published_at": "2026-04-27T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "20 Trending Products and Things To Sell Online (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "dda83c506d036b5aa4a09d231e7da49ecce90e3b18b4d81190b4b971af3e3d7e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Extends WebMCP Into Checkout For Browser Agents - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjVUWnhxbkN3TllfQ19zaHFfZE9fck1TQUdFWUdWUGd2OXBLbUlUeGNyYkJSUlFoMGNrY0hvWHcxWkF5cktJVmYxUm1GbWVzZGFfS180Vk5jNFpJVWpwZk1mT3dxb2k0am9CRXlBdkRfNTJKM0Z3VFYzSGV0alg3WllvYVhiMGRoTEx3TWNRbE5CbDJrWFhtRXpfU0tKX3lZ?oc=5",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "source": "Search Engine Journal",
+      "summary": "Shopify Extends WebMCP Into Checkout For Browser Agents &nbsp;&nbsp; Search Engine Journal",
+      "fingerprint": "bb7e25b5a2785a4e09e993b633850f8c7d83d1273909d76da24d2beb281120ad",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "AI Shopping Update: OpenAI Focuses on Discovery, Meta Launches Checkout & Shopify Offers Catalog Integration for Any Brand - Retail TouchPoints",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLVpWSnJ4TFRERTdPMHFkQjdsZnVUbS1rT3ExRVd4am9TbmNJVlA0RXkyS0RfcXo3WUFEVEJacGJSejRtdFd6S05JdU82ZW9ONC1EMWx3VmVFSUJiTDdiRlN3R1NkQWJ4TUFUZC1ndmZCbVNrN2xOYWJYWHlGdEtRRFRYcEgxOVo1ekVCWXpCTXdmRzZvM0w3dFoxUDExLUNQVFM2OFBvWjFNOW9RMGtsd0VRT2dIWG03UHBZU0RVRXFaV0JiWkNLaldrNTlTY1dJVUVYelQyNnVUMnRXRXZMb3dxaE95amF3UGNzWk5wdTlnOEpkOUdORw?oc=5",
+      "published_at": "2026-03-24T07:00:00+00:00",
+      "source": "Retail TouchPoints",
+      "summary": "AI Shopping Update: OpenAI Focuses on Discovery, Meta Launches Checkout & Shopify Offers Catalog Integration for Any Brand &nbsp;&nbsp; Retail TouchPoints",
+      "fingerprint": "de3c1fff868aab43c21e1cc65a23b8bf98d1d310b29b36b6e3302c0c197ce9e2",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Analyst Upgrades Could Shift The Case For Shopify Stock (SHOP) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnh4UTl1eEhEOElPOWt2OUlPTG40MzBqYlU0dG1UUW1LZXYtZV8xUEM3UFlPLUdjYmFKc0JWdHNaaml3eDhCaXpXbGlKMmYwMzNPYmFZbzUwYVlnc0lHekNYVHk1blVKenl5ZWlBWmRMcmNRQ0N3elF6WFJ3c202YWxfTkl3NnhVRFpvWm1YQXE5Q1FnMGxUcW8xbWhFTjQ?oc=5",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Analyst Upgrades Could Shift The Case For Shopify Stock (SHOP) &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "55865b711bf542650430c9b697daf3c6081d1ae550e2191d7dabd8039f650473",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify unveils AI shopping tools in Fall '26 update - Australia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUjdfZF9XMVBhaGVIYzY1VkM4aUZKcXRwQmZNT3lLaFo5MFotRlNIM09MZHNhOXV1YXpwU0F0YW9RblZTS0FhMWxxUURUdXc2ZTlhS05sSUpvQm91eFM3YnlxTWY1QmtXSk5uZFBxQWNXcVgzdUE1c1ZmanI5amI4b3Y3Sm1DeUdLWjJPRF9rYw?oc=5",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "source": "Australia",
+      "summary": "Shopify unveils AI shopping tools in Fall '26 update &nbsp;&nbsp; Australia",
+      "fingerprint": "4cea21f5179b110a5dfb8293d62a4eec3fbd2bbb13a8d5f4518f30dacb88de6f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Powering Product Discovery in ChatGPT - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTWDMtRnVkS0FnbVZ6NWZwaXViUTZaZ0ZuTXBRMnd3dmhKeDFnZHpWT2ozWUJvSlVobFVYRVhVLXN6THVvR0RucG5MZzhfUHZFUmpEMFNTRXpXN19BM3ZTeGk3VVd6QUFKa2RpNTJ5WGs?oc=5",
+      "published_at": "2026-03-24T07:00:00+00:00",
+      "source": "OpenAI",
+      "summary": "Powering Product Discovery in ChatGPT &nbsp;&nbsp; OpenAI",
+      "fingerprint": "2cc6d58c1455de22ae1b9888fee3dad6f48bb08e26bc38eaf76c98e3e555fc06",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Product Information Management System: PIM Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGV6UTBpSzdndV9nSWt6eEphWHVMb0ZQdUZtOEpSM2xHcUZvaGVOU3o2d0h2OW9yZ3hCRnhmZVZncTYtVklvenRCSHk0eUpqUlpkZ2ozczFndVlOTE1DNDl4Szg2UFhPQ0poOU5CTjAxLU5jOE1pX0xiUGVPZnFfTkJMNA?oc=5",
+      "published_at": "2026-03-10T04:55:29+00:00",
+      "source": "Shopify",
+      "summary": "Product Information Management System: PIM Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "61dc55023f0c0671a0c75b5651c1ed362469955a8e702cea0f629667596040f5",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Retail Roundup (February 2026 - v10.20 & v11.0) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvUDlqdVJkTENDaHVIYm9BeEZMVEZMNjVQYV9PdGk5QndFN2I1c1pkZEVMNUFfODZWelpFMVRKUHQxbDRsdjA0NW5adElERHBXNEVud25MUUxEOEx0d21QeXduY2hGNDNI?oc=5",
+      "published_at": "2026-03-16T21:47:28+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Retail Roundup (February 2026 - v10.20 & v11.0) &nbsp;&nbsp; Shopify",
+      "fingerprint": "31d0b6bfac04e6519dbff6276d3868f75ec25a0510965904dff3b330b7b7e871",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Retail Roundup (March 2026 - v11.1, 11.2 & 11.3) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xSDFQYjQxbVR2UWVJbjYwOUI2VnF2MVljSkhpR1czdUFuNm9nbW9tWWd3b1hNT3hWVnE3WjZ4bW9ocUdSbGNNcm5TN2ZGWlRIWmN3RkJxSTYwcS1lSV9VZlFCczlSM0tpbGpYT3lPQQ?oc=5",
+      "published_at": "2026-03-30T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Retail Roundup (March 2026 - v11.1, 11.2 & 11.3) &nbsp;&nbsp; Shopify",
+      "fingerprint": "78ce23cf36039ef8563b0652e9ae22993d82b97857a37a03bc3940e2de4d3852",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Data Management Problems: 10 Common Issues (and How to Fix Them) (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YQUROVnFhY0Y4dGJQaHR3aHhaWGFfcXJHbEdwS01oRUUyRmlHWGd2Z3hKQ2hWQjlrUHlScnNMblNKYjlnTHFORkJaLW5ORnZxejJ6UkFiUjR2MFVScUotMkpsQjJTLWhoNTJVaXRjREVhQQ?oc=5",
+      "published_at": "2026-06-13T12:53:43+00:00",
+      "source": "Shopify",
+      "summary": "Data Management Problems: 10 Common Issues (and How to Fix Them) (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "df9b8db6bb77e24484e10febe264e0b7f30741b78e26870688ccd2922b416ed0",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Lets AI Agents Read, Edit and Submit Checkout on Its Own - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWllMeUpuVjJUQzBvYWt1cVlUQTlzTDFzallCanVHcnJGT250by1BODJlUnRrSUY5QS0yY3hVcDZtM1NaM09NZ0x5T3BMYlJFQm5INGY5Y25SLUk2TENsQ3RXZFB2a21mTFh1OGZiRTRyOElGdFlLeFJmSHdXc3RYZHItWko2QmctbC1GY1lyR0N0WVE0a2c?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "Startup Fortune",
+      "summary": "Shopify Lets AI Agents Read, Edit and Submit Checkout on Its Own &nbsp;&nbsp; Startup Fortune",
+      "fingerprint": "c9de5d248066d99b7471f8231e5b470de058bd82fda023e9b93296fc51f17ef8",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "5 Ecommerce Questions AI Answers in Seconds (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wb3ByLTdJQ2ExU04waDNUMFFvY2tnZ2laTEZ0elNObFJnbkFZa2xnTWk3Y2x4Q2hlcTdjTFhUNmpWYTRHTThIVm9RZWxqMWNJSVZqcWZjOENZU0VVTUdfemRWRkxTU3BJWDRMYUFR?oc=5",
+      "published_at": "2026-03-25T16:27:54+00:00",
+      "source": "Shopify",
+      "summary": "5 Ecommerce Questions AI Answers in Seconds (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "fdee51c6c795a21a5fae97f03cdf3fa9f58f1fef1de8fe188165fdcdb6022c53",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify says purchases are coming ‘inside ChatGPT’ through agentic storefronts as OpenAI retreats on Instant Checkout - Modern Retail",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdjg5cGEzeGZTXzg1b01aTFJyZ2NONHhqbWhhenQydUZTUVcwZjQyM0JzM3A3Zm9Ocl85RkU2ZnAwWkdzLW1fakxjWlBoc0gxbU9mbXBpQ0RWRklGeGhOUmt6QW56WjZzcEZBUS05d1NNMURiemVfY2JqdU5HN0VNNlZZQmctSWhHYmpyRnlVTExQSEJyaldpQzd5RDJxcExzNm1IS3lOSS1lR0YzbTNxTXJ0a1VlNW9wTW8xRDdNM0ZsMEg2ekcyX1h3dXVsWmZWTjVOVlFqU0Fsa0N3TnRQSHJTZWNYYi1qUlNj?oc=5",
+      "published_at": "2026-03-12T07:00:00+00:00",
+      "source": "Modern Retail",
+      "summary": "Shopify says purchases are coming ‘inside ChatGPT’ through agentic storefronts as OpenAI retreats on Instant Checkout &nbsp;&nbsp; Modern Retail",
+      "fingerprint": "c681bdeaca5cbcaddfbefdab55ef75b0b67feea7402bf11044eb979b881a2312",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How Shopify webhooks keep storefronts in sync - Vercel",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNzItTmNtUVQ1UGFaWTVWRmpVUTdlckxMTVRFeDJlOFVUWURlVHpwMkVnSjU1THdyQW93ZjRnUGUxMWEyMzkyNmJHamxtZw?oc=5",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "source": "Vercel",
+      "summary": "How Shopify webhooks keep storefronts in sync &nbsp;&nbsp; Vercel",
+      "fingerprint": "d803175b2b49f4b4b15ef64e4c722e3b40556697857e29c1514c71aab1a88f55",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify brings native B2B features to millions more merchants - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBibWhQWmszN00xZkJ6cXYya3RoNmp3YUtTQURrcmtnQ2lacFRpdzZSbDNtbUVxYUo5MTBrLV8yMS1jbHJKcWo1dnBCWlkxLWR3bVE?oc=5",
+      "published_at": "2026-04-02T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Shopify brings native B2B features to millions more merchants &nbsp;&nbsp; Shopify",
+      "fingerprint": "32d149a53a25b354b16576f4ed38e2802f9816fa6d1ab8ebde346a90ac8ac897",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Marketing Agency Advisory: October API Update Changes How Shipping, Inventory and Order Apps Work - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUNLNy1YSlIzYzd0UVVwY2FGb0x5Z2xmQktaRGlENmRoa2M3YTRUTF9RcnNtbWp5TzI3VkQ3ZUZVc3ZVTzg5Q2ZyOHBjemthbHpKd0FzUE1fRHJmdlBmVHR5aHNBLVNzclpHRWpXLWR3UWhHWUdwNnBxVHZ0ZmdLNkpOY29LYmlZODlHRjg0bG5LWXBWdWVvbmR2dmNnXzg3M1pXdEZiUG1RQQ?oc=5",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Shopify Marketing Agency Advisory: October API Update Changes How Shipping, Inventory and Order Apps Work &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "13beecf8b990cdbd436cc309613d174de8c0b62a257a40db00aa4b11b4423b6f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify is preparing for AI shopping agents to change everything, exec says - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaTRqWW5KUEt4ZDUyYVVJcVJEZFRGdWZVNFl1b3ktbUhlNDVyeDRIM29ZOW9zUHQ3Y21JMkVHOHdLdEh5OEc2a0hKQlE0U3JsalRwUFJSTThvWWRmOWwxb1huYzhSLVM2VFJtR0FaVDNhLWJiQi0zV1BlRm1PYzZyaU9ZeUtGSlktZm4tblpNS29PQjVaclZHVVZocDdEcnZZOWdPRVhNekVvNF9oYXc?oc=5",
+      "published_at": "2026-03-16T07:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Shopify is preparing for AI shopping agents to change everything, exec says &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "0ff4cfa6c30248fd875d7e3520de51212352193b261c785e74f4e6635948081d",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify Opens Checkout to Browser-Based AI Agents as Rivals Block Agentic Shopping - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXptX1g2VlV1VGtwZjdXczk0REwzcXoxR2pFQWNiRE53YXR6Y2lQZ0lYV0ZfdjBvaTAtNnllMHNydVJFQ0dBZWJZRkpLbkpIRXVfX1lubzBTSVcxbHcwN0JhMU96TmFINWVPbXViQnpZWHc3QVpjUVlvV3Utd0hlN1R1bFBZZmZESE5jZE5GcFh0ZXhhS1UwRzZZNTBBMlJfOWFCY3Q1aUI1QUVUa2ZHbTNDdTQ2MGlCTmpOYQ?oc=5",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "source": "AI Insider",
+      "summary": "Shopify Opens Checkout to Browser-Based AI Agents as Rivals Block Agentic Shopping &nbsp;&nbsp; AI Insider",
+      "fingerprint": "0770f8db8df59aac583e97b0fd2e099e9c259036011fb7fe303d07f5e098a943",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Reimagining advertising with AI - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NXl1LWRfMzJIT0szLXg2R3RSRl9fekxZRUl2d0lHNUhPdFJ2a0txYTVQMnIzSGhJYnozSFFRTTM4R3RoRW9NZ0Y1U0NXdXBCS0R0OGJVSElMSU56UmJIQUppMGtybE9n?oc=5",
+      "published_at": "2026-09-16T07:00:00+00:00",
+      "source": "OpenAI",
+      "summary": "Reimagining advertising with AI &nbsp;&nbsp; OpenAI",
+      "fingerprint": "70d04febdac1f76e528e1f52b629ba3007b93d0db861375463c747852e796146",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Winter '26 Edition: Ten Features That Unify Your B2B Operations (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHVmOUVoSGo3VlBRVFhraGpwaWRUSnpscmxZX0ZaUUtzVmJEMG5nSEU5X0dVQUtnd08zTTA0WmY0UXpHNkNLcUpHN2UtWVlhUEhxb0E4c2ZQZ3RMUzJhYUtfNTk1d0w5SGJaaDZhV1NYNzRUb0kxRHI2TnZfZm5LSUVGRQ?oc=5",
+      "published_at": "2026-01-20T22:37:33+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Winter '26 Edition: Ten Features That Unify Your B2B Operations (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "8d04ba354db53a62a6822f5e07b107bba79ec65fcf17de72287f757e4db8b07a",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify POS: Designed for Your Brand, Built for Modern Retail (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xaDRPTFhSMWIzeXhaVmJXZUhvNnAwVTJwcjVJTFNCX2NHMWx6dEZPcTBhZXktbEd4NWNIbWVxRURLMFY2VVhXYVFJVy1qbU0zN2huMU8xRDIyV1NQY3NiWFhObF9XWTla?oc=5",
+      "published_at": "2026-02-24T03:26:17+00:00",
+      "source": "Shopify",
+      "summary": "Shopify POS: Designed for Your Brand, Built for Modern Retail (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "619bbccc5d2852cbf09f8f7ba9cd8df5251826ec275bd97320a54d4381778cff",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify: AI referrals up 197%, but organic search still leads traffic - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSS02MEZiOE1yTU9nU25veGRIMlJWTWZFTVVGWlhfT2ZJLWFFaEJsM01jVE92Ym1DSmExVjZjSEVINm1Gb05aV3pSNkYwOTdOT0lGRFhCUzd6c284RVU2NG9kLU9mVVRkTW9UT2pYMHNZTE5LalN0emN2VFJhbmNLNVZtV3A0d3NjNk1Ha2Q2dlhVdw?oc=5",
+      "published_at": "2026-08-13T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Shopify: AI referrals up 197%, but organic search still leads traffic &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "7af1eae1653bebf2120315bfba9bb2746591e6bbd98415616d0641a9711605b6",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Opens Checkout to Browser-Based AI Agents With WebMCP - Konsulteer",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1o1TEhIRV8tZUVnRlJjMXZBbEk0anB3ZTlSb3oxMlpEN1duQ01rN2g5eUtfaVdYZGwwTTlOR1FiUDZWeFJ1emhOLWhCRDY0YzJrVmZXTFI2VmJBOUVqYkQ3NFMxRUlta19FMTl1VEtmNVNZbDR6RDNGVmRaaUplSmR2dHJBRmRVQjJSbUxBVzN0dVI5cS1lOUhOZGg?oc=5",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "source": "Konsulteer",
+      "summary": "Shopify Opens Checkout to Browser-Based AI Agents With WebMCP &nbsp;&nbsp; Konsulteer",
+      "fingerprint": "9377e2163f06a035991827ec4c3d3363cd2bb5bd085d6c1278bf00498c60f7aa",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Artificial Intelligence - AI Update, October 02, 2026: AI News and Views From the Past Week - MarketingProfs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZTUyOE04eUJQTUJrNllXZE1WRDB3SC1UMVZ6bURrZnhjX0xOUWZBVVlzMHgxU1Jac0NEc1FiYW1hNEtmWVQzOHZGWGpZdmdIMDYxODY1NjlYZEVXMks5UHJqQ3pxZWxBX3ZBV0RwZWVJRXpkOXV4dTRMbE1yYnh3NXZpbEdLYXVHbWxuY3pGb3ZrbVJFX2g5ZXZWMXVWTXcyTWs4ZlJrUFhEQmVlRF81bUQxbw?oc=5",
+      "published_at": "2026-10-02T07:00:00+00:00",
+      "source": "MarketingProfs",
+      "summary": "Artificial Intelligence - AI Update, October 02, 2026: AI News and Views From the Past Week &nbsp;&nbsp; MarketingProfs",
+      "fingerprint": "8c8b9e57e742bcb8f9128f43f502ce69a219201800bb05809bfafb92fae588e1",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "20 Trending Products and Things To Sell Online (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiWkRKSmFaSjB3dnpseDRzRXhtcU83aGdSU2FhY3AzTkRPRzh2djhxRWNLOXd3Nzl1cHg5MG9QMVloQ3BTcXZVNVRvSEdwcW9uV3ZTeF9IMkNrdURtcEE?oc=5",
+      "published_at": "2026-04-27T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "20 Trending Products and Things To Sell Online (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "ea80eab4810fd068921df6a2033c6547a654492433c6252fa1c3b7628e626d91",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Opens Payments to AI Agents, Taking a Strategy in Stark Contrast to Amazon - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rZUg3cy1XbUFUdGVWUktya1RGZHZ1TU1pdGM2UUdCX1pQNV9WVW9xclFCMnJ3aVAxclY3bllQZXQyR0lnNmp4UHNRQWk1VUhsOEdOLVZhOUVTbkRoZmNPQ0pWOUNZT29Ic0NjSEE3TEwwcFJzd0E?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "BigGo Finance",
+      "summary": "Shopify Opens Payments to AI Agents, Taking a Strategy in Stark Contrast to Amazon &nbsp;&nbsp; BigGo Finance",
+      "fingerprint": "b9ac934b57a616573ce7a331803dc9f3a19e57b2c75f140d8e94e2fd4bfbcc77",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify Retail Roundup (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qTzFFMmlSOG1qTlVvQi1EajFGMktUMF9LUmdLNnFydUR3bjJzUDF0YkpobnczcUlUdldNa2w2NS0zeW9Rd1RrQll1MTZKaUFmOWlQS2drVEFUUHJEbUg0Mw?oc=5",
+      "published_at": "2026-01-23T19:02:18+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Retail Roundup (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "2985c9a0eb1cfd909bf41a579ae6f43211c52fab4e9f19edbe775e822b038243",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify outage disrupts stores, checkouts and admin access - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSC1YRjVZc2lVTWg4MUZuTlhRMlpDeVVKX0djMDZFaXp2LXAzZzhKZ1lwNFpOYjd3eU1PdGZwTXNldng0aE5yUFJwQnlUVGRvSGtfV2tHUVM4elZzbHZkX2t2ZHBQSmFRZnIyek5LZmxoZ0VnVjV1REdrdENtVWZVdjJrXzFxeEcyb3c4RUlnVEJCWUlXNG5uUw?oc=5",
+      "published_at": "2026-06-03T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Shopify outage disrupts stores, checkouts and admin access &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "4c2512421a8004f39504b7ef3a4bc7419fd4d3d9bc7fc7a9c87002245187098c",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google Warns Not To Uninstall/Reinstall Google & YouTube Shopify App - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFE3TVZwLW44X2N2Mkg1b1pfZHFmSjZTNEpPeUdEYTY2Ykd4cmY0WUhmdHVoY3VFenVUV2NhbzVnRGRTLUNkYXlNTHNGb0tTWkI5WHZ3ZWZpdmVBSlVQa3NMaHF2YllMc2N2S29NbmE4cC1BZVFSX3RwYmVuMGlKdmprOFphQms?oc=5",
+      "published_at": "2026-07-20T07:00:00+00:00",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Warns Not To Uninstall/Reinstall Google & YouTube Shopify App &nbsp;&nbsp; Search Engine Roundtable",
+      "fingerprint": "bf77f95714765414052e554ec8a1001e6c67b5238228eadd240892f0536b7fab",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify launches AI-powered marketing automation tool - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGE3LTJmQmVyb1o4bUc2Q25CQjEyWEhxQk5DRWJ0SUVuU1NNRWlrZkw1clpMUnBodDc0aDZsQnE1aXB0YlBTcXQwS3FHXzJvTDBBZzdiRk9mSjhUNFZwcld0WGVWYkU2Q3BHTVZyenJRS1ZnZUlIcGVpOWtqMGtWUXdsTS1sZlVRdzBhdTE4R29jU2s?oc=5",
+      "published_at": "2026-06-23T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Shopify launches AI-powered marketing automation tool &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "7b052350bb8e82ae70542f2d17f87bc9c31937b7fe86faf7c5b5614a0a66db38",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify Tightens Data Rules And Billing As AI Commerce Evolves - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSW9WbGRFVllkenFoODRaanRhWlE5SmtnQV8xNDNMVFRkR1Jkb1I5ZzVHQnNiWFYyMDZydGo3WklCdlBrZnc0TE9EUVI3XzlDdWtjejlHTkRBX09ObWUtSlFyLTlfcDU3UWZLc0JPLS1hLU5QUm8wSkhld1hTU0JMd0xoSW1FNVB4?oc=5",
+      "published_at": "2026-02-02T08:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Shopify Tightens Data Rules And Billing As AI Commerce Evolves &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "4047e4754c1cac83ce4f7489efe2c59d6d34fe8222cef0ca393309c0c421da06",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify revenue and merchant statistics in 2026 - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80SG1nTndhY0FRNFNmMFF1N3lzOGFBeG1qNEE4Ti1kVURVU0xRNE54UHpXYVdpSG1OLW01X1NrNjFyTWd0MVZpT1d4eUNSQmNicVRjeHJEQlg0V0JX?oc=5",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Shopify revenue and merchant statistics in 2026 &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "1bd3469dd64e3835b2166e2f307ba60525a0dcd2be0ceda05d7e4f05bef788fd",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Stifel Upgrades Shopify Stock to Buy, Sees Room for Market Share Gains - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CVE9uQ3RidFJPV2w5X0FIeUc5OTA3d3RaZ1l1eVRfLUFFa3dmcmdJeDhHSUM0dmVuSnlJV3R4STI1SkJnYjNaSTRWUlJTYWVwNDRHMjBjX0JLRVZGWFo1T0VqcHV3SWp2RGFxYWQ1YkhhUQ?oc=5",
+      "published_at": "2026-07-13T07:00:00+00:00",
+      "source": "TIKR.com",
+      "summary": "Stifel Upgrades Shopify Stock to Buy, Sees Room for Market Share Gains &nbsp;&nbsp; TIKR.com",
+      "fingerprint": "47e20ac6d6999fe948724398cc9dcc71d2e4b87ab324b2d8f99ef410fe87da2f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Building Shopping Momentum with Shopify GA, New Retail Research - Reddit Inc Homepage",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONExWUVQwVVlGLXJobXNJWGNLbURCemEwbnNwT0VvZFNHUDdVY2hWQ19hcjE1Q1JGUW04TTJ5bTBRQnlTcllWWE5ITmNPbWpyZXdpNG1FWXE3b2oxOVgxM1dGSVNwLWpBR09Ya0xWSEZFMUlvcUN6NkNkS0lPTUkxTWhtSGNnTU01ZjlycEVteFFiaFk?oc=5",
+      "published_at": "2026-05-27T07:00:00+00:00",
+      "source": "Reddit Inc Homepage",
+      "summary": "Building Shopping Momentum with Shopify GA, New Retail Research &nbsp;&nbsp; Reddit Inc Homepage",
+      "fingerprint": "53566eb0a94fde9d6f40441b92f31b21397f72c08a99ab62e96a1ac8ddddfb1a",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify launches an AI-powered store builder as part of its latest update - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1NDamVNWUVXR1ZaVTNMXzdlUVpkQ1NEUnQyNHRiVVpwelJOYUlqTUNHcnBoX29OSUFWLW43TVhHOGRMOGRHXzZILUdsMGxXaGZpd2oyaVFxZTdOR1R3XzhFSDhBMHg3V1lUbGtXREd2b3NUQnZvX0pNejVpaHZDTGZ5N2o5NUdvX21SOXlCb3B4S1V3bEIxQzJDMXc0dko4aFR0Q3JhQjM3WE16?oc=5",
+      "published_at": "2025-05-21T07:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Shopify launches an AI-powered store builder as part of its latest update &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "6637685b8f43cd2602a7811355631477d79102ae4183ac8a4b6a1c0415edc5be",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How To Update a Website: A Step-by-Step Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUTZMbmg5U01HUXdTY2hfYXhlM3dJTGhTRG9DQmJ4c2VpWTlRbW5fdXRjd3RoMERWWmlWMjViYjdLMVh4RVlvRlRIdmFhdDhNNHg5ZVZn?oc=5",
+      "published_at": "2025-08-08T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Update a Website: A Step-by-Step Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "77da9e2ca67b79c03fcd2d99a8dbf8e8c918ab3d8062d1cad38a0a8527f73218",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Customize Shopify Checkout: 5 Options for 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBydkV4UkJFWUo2V3NRS051Rk5YQWF2WVJGS25wQVFRNjZFM01BWUNCeGlWVU9NdVFkYUdEUHZod0dmOEVncHU0ak1kTTllZmJ1NS1DZEFxQURPdEE0S1c2d1BLNVk4Q1RuZG5YRmhvdGVEbDNhR0dHag?oc=5",
+      "published_at": "2024-02-27T01:52:22+00:00",
+      "source": "Shopify",
+      "summary": "How to Customize Shopify Checkout: 5 Options for 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "ad4b75e546e7e3b7f2032ea3ec990bfdb1a8e7790e9c45caef1f2b9e5bab0205",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "New features, good vibes: Welcome to Summer '25 Edition - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJMV9melhuc0w5TFZzM2RseUxzNlNNVlBwdzFHMnpWX0FjNjBnYUJaaWY1TXRjVERMSHBKeHVNVVdaWnFYelBvcHVsMXlFaHF0aHpINFAxUE15OE1IdnNWRDRIbmlTdw?oc=5",
+      "published_at": "2025-05-21T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "New features, good vibes: Welcome to Summer '25 Edition &nbsp;&nbsp; Shopify",
+      "fingerprint": "1d3820321b78010f12eff139e146f623a77e034ad5a05635cb8c45b0a8695666",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify launches an AI tool ecommerce platform update - Digital Commerce 360",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS084QU1FWW9hc2U3S0JDYWNpMWRYSXFkT2dSTllzQkIzQVcyQjJkT0ZhZnhXSHY2aU52eG5PSzVYenZjYTFhSTNUNVFXNmRsQzlOUlZzbFFPZXo5UkF5YjdQS0RfYjRrMElUZ2xlZDhoLWdHRjBhUVY5Q2FHSFRVbVpsTDBoX2NMTHZWT2VLNHBORGtMeGVmMFBUeEdvZ9IBowFBVV95cUxQVHJNUGozSC1hdzdRRVFzTThkZWtrOU8yTzY4NmM2d01PeGRWZHl3cHBDS09GbGJpUUpMWEZqc2NuZ0lQYkY4N0dfN1l3NnV5WUhzQ01NaHBPRmNXTkhSQmQzUU10QkVjVzZtM2NYV1dMN2RGNExpSmlUMkE4NGJUQTlOQm5WY1VyWEhjZzZXZUE2OXZqeFE2UnRKcURqZDB1ZURv?oc=5",
+      "published_at": "2025-05-08T07:00:00+00:00",
+      "source": "Digital Commerce 360",
+      "summary": "Shopify launches an AI tool ecommerce platform update &nbsp;&nbsp; Digital Commerce 360",
+      "fingerprint": "1648630d8fa6d9811f8c2b4cdf3ea3cdb0138cfbad86d5316d31f41d0cf4fda5",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How To Update a Website: A Step-by-Step Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KemJKbXduYTJLUER5aGVzUVFTamo1OEVUbkY2Tkt6ZGJFdWpKT0dGTW45NzJJRkgxdU9tX0htNVpiTlNOMTJya1BNNGllMmhFY0hSLUc5QmV6Zw?oc=5",
+      "published_at": "2025-08-08T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Update a Website: A Step-by-Step Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "76f6a8d12453f76fdf22115cd48e86e5ad6d9c9d2160ca6dc9031551b628443b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "2025 Updates to the Shopify Partner Program - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHpseVhPZDZmZGtTRmh5TWhTXzJ5d2FSZzhOVHk5SzgzQ094QmltT3lZazV5UV9CWmZjXzN0aVRPWkZ4S3FwSkx6OGd4bjNnajhEWHVqdHpIcWpwcFFMUGhEVUpGSWE3bVdsRU8taFRlNkNYcnV3eFN1Mnh0cVdwT3JB?oc=5",
+      "published_at": "2025-01-23T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "2025 Updates to the Shopify Partner Program &nbsp;&nbsp; Shopify",
+      "fingerprint": "cc1f28a9d07f98263819af486a7d1bd061f634bad814613c585922448b5483a1",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How To Update a Website: A Step-by-Step Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TkNsX0FBcy03UXFCQ19LbVNSQzBZSTR6SUp2eFNZWUp2OWNDX0VnVUNzRGh1dEVTZUU0dnExeHZBZ05NbWJNSGNIcUhuS3gtbzdUWWZaRVFoZw?oc=5",
+      "published_at": "2025-08-08T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Update a Website: A Step-by-Step Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "a7bf5acf7949f32189926cf5be0031137d7ea0f5b02fdc3a02328f7b9f6fa823",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Vibe code on Shopify? Summer '25 Edition delivers - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Y2VRdnNnQmhpcHJWTjByelZGRlJsNWxITTctamRuWm1jbGZweHAzMHR2cjR0YmlndGZiVWtyZWhMRS0wNHNydjJBTUMwUTZod1A5N0dnMXZ3RmNUVzFJ?oc=5",
+      "published_at": "2025-05-21T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Vibe code on Shopify? Summer '25 Edition delivers &nbsp;&nbsp; Shopify",
+      "fingerprint": "1a00a6edc54856ac5dd633b504554aba0ba554f41e9a9f9c492e5751f0410600",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify upgrades its shipping product to serve enterprise customers - Retail Brew",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2FSbm9XLVl4SUVBZkIta21ZSmU1ZTlvOXEwU2hrN1R1c05ibHYydzZSYTJCMHY1VFpOdmRXSzZLOU1ZV08tQ0hPVS10WDRHOUtQNTV3NkZsQ3REaE1SMjNWZEM3MV8yNWxZQWI4OVJ5cl82RmFJejkyN3JFU1h4RzIwYkFOaXRzOF9lLUdvbVVPQVZObUlSa1BRZVBqSGxTRzRmVzJPNmplTHF3WmxHWkNROA?oc=5",
+      "published_at": "2025-08-25T07:00:00+00:00",
+      "source": "Retail Brew",
+      "summary": "Shopify upgrades its shipping product to serve enterprise customers &nbsp;&nbsp; Retail Brew",
+      "fingerprint": "546d305c70d6b12035eada8c7686adca170212296a11fb92965a85c97148caee",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify merchants can now sell products through AI chatbots - BetaKit",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2VmSERvYzRzR3MwLTBpRW1PNFQ4TGF1UzdWN0dtYXM2ZGhPeElJQTRQTUVXS0NtTVZOWnlyVjF0UWw2dW9WbkhTc096eEVoNEo1S3lJazVBTi1jMTN2V3FCNDh5cG5YU1duNjItN3M2N3hnajJBUkdHWDNLckM4VzRDNHo3ZjA?oc=5",
+      "published_at": "2025-12-10T08:00:00+00:00",
+      "source": "BetaKit",
+      "summary": "Shopify merchants can now sell products through AI chatbots &nbsp;&nbsp; BetaKit",
+      "fingerprint": "7f479b3a8c35cb90476081d9d81e5ca2d7f1cdbd8588cb3aaf104b3f30cca4e1",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify debuts AI-based store designer as part of summer update - BetaKit",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVNmdzBDU3loQzdvSHJjNE41U2pUZlA4b0dYNU1LRGQySWZXTlZPU3VpUFZmd2pNa0tjMHRGaEJaLWt0VUZJOVBrREkwZVlwcTEwZWdwTGdCRjRaZXJiSHQxRmIydVl3ay1mVzZEM19kN0F2TWlGWWowdHVCUHRpR3poTmJTQlUyX2ljNA?oc=5",
+      "published_at": "2025-05-21T07:00:00+00:00",
+      "source": "BetaKit",
+      "summary": "Shopify debuts AI-based store designer as part of summer update &nbsp;&nbsp; BetaKit",
+      "fingerprint": "eccec6be6046b94ad24147edd51d90e3b794983b119357096613683b7d2ad4f9",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Can't check out? It's not just you, Shopify is down - Pocket-lint",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOck1oN0tFMXQxVUVuY2NuZVBIUFlOWFpTOGE4eW5KajNfOUV4eVVSaHZmYU9rQmZnanppb1QzNHNHbjFETlk2YVlFZkFvdEdFSnZkNHEyUExXSUNMS2dHaENRX05CSFJtbldxaUVsWjNOa3VXWFE4c3pSRUpaOFdvcFdR?oc=5",
+      "published_at": "2025-12-01T08:00:00+00:00",
+      "source": "Pocket-lint",
+      "summary": "Can't check out? It's not just you, Shopify is down &nbsp;&nbsp; Pocket-lint",
+      "fingerprint": "a94c924b1ccadc3d8063f87e907ec261f3cf8d8113b5b9dc1a1e9dc7a1d65b7a",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify is launching ‘one-page’ checkout and new Shop app updates - Modern Retail",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRFJ6d2t6VjhSNkRjRzFhdEgyU05KTW9tZXJtZ2tUTUI5aDdjd3pjM2tUQWpxZ18wZjl3Ti04WEtFQUp3UFdnS1JGVWJ6d0NBd0I5WXZQT0FOZXJQVDB4T0tmN1p6dUtTNF9NdFI0N3RZZno5RURVX3B1clBMZWRHbnlNaVBmMEhJRnNjekQtYy1USU50X1hhd1ZTNVBxQ0QxLWVRY2JR?oc=5",
+      "published_at": "2023-02-09T08:00:00+00:00",
+      "source": "Modern Retail",
+      "summary": "Shopify is launching ‘one-page’ checkout and new Shop app updates &nbsp;&nbsp; Modern Retail",
+      "fingerprint": "4779c1f189d7f29db928dec3dae650b5536a653d6a56f2b4e0dc0ecf181c2f95",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify’s checkout overhaul means it’s time to migrate your Google Tags - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUtDLW1RaHllOVlvWk5hWGxySkNQcGhBNEpRSHVmN3dKc2Z0clphU2lJaTJYLXpvY2Q0aUZGa2Y0VmJkc001WXRwWjJmbnJuRHp6QjZaNF80WUwwcVNXMUlxWFNYTVNEYmZzTjcxQmdRSERXRjM4SnZLQXRLcjVSSkNRZUh3SXZ3clE?oc=5",
+      "published_at": "2025-04-23T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Shopify’s checkout overhaul means it’s time to migrate your Google Tags &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "cad61cff0bf7567df0913c33e9e26e953060426533a5aac1a820139d8e9aa273",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Stock Draws Wall Street Upgrades As AI Story Accelerates - StocksToTrade",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wU2xRcXl5SnF4dzRNb1VXeGEtaG00RE02bWdQdFczMkROVVAtT1JMT2gwN2VBbzd2czl4VTdnM3V3aVgzZ3JCTnlUeHJtZXY2QWJNOU5OZFQ0cFZQQm5XcFg5cE5tb2pnT1ZWeVEzd3BUUQ?oc=5",
+      "published_at": "2026-07-27T07:00:00+00:00",
+      "source": "StocksToTrade",
+      "summary": "Shopify Stock Draws Wall Street Upgrades As AI Story Accelerates &nbsp;&nbsp; StocksToTrade",
+      "fingerprint": "04de9b529c94d973c46469a5c18c1519068f5ecc4abca2b7bcc1bb70507baf88",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Provides Business Update Relating to COVID-19 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1lCa2xjT1cwR2lyZ0w1dDlhQ25EN0J3ZVdNVUwwVF9JUWNtOU12Y2VPS29ROWszZE1rSU5zOXowU2lQUmlhdWdVUzUtRTd0SEc0aUlXY1REcG53ZkIxSE4tQXlna2RtMHdud2hFalItUFJ4MUEzUjdwWVUxN0ViMUZIaWVUUHBKZUE?oc=5",
+      "published_at": "2020-04-01T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Provides Business Update Relating to COVID-19 &nbsp;&nbsp; Shopify",
+      "fingerprint": "9aca7de559a0893926c2fd7003cb9b726e83c9e9f5b7732e065829aa664a5252",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Everything We Announced at Shopify Reunite 2020 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UYzJyM01rN256VjNRcm4tbkxsWkt1dVpNT2VLUHAzX1RPMldRcU9MTGxMZVFnZHYyQlFuQ0RScEgxaDI0UkZ2b0dQSzlGNXByeXUydjdmWnlxQWFBUjBHOUdWSVBiM1paNEVSNURDZWpCRVQwNENuX0NuaDM?oc=5",
+      "published_at": "2020-05-20T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Everything We Announced at Shopify Reunite 2020 &nbsp;&nbsp; Shopify",
+      "fingerprint": "7fb3b66f8da9d469accc6c9c0e3192ad818c8627fa7b6e1c1b1ec255ea8d65ee",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Unveils 100+ New Updates & Features - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzYtY3p3REVVUTB5clJ5N1d6Vk1ReXJVOVhZSEszWDdJOGdoajlCTXVkYkstcVV0OWR3MWkzb0xqTEhuS3pKeWtjOFdGbXF5b21mdFpPOHEwVFVNYUluV2Z0NkFER1JMTl9VOElKc3FHd0wxaGdHUzVySTdzbmN3Ykl0XzMzeTN6cndZQg?oc=5",
+      "published_at": "2022-06-24T07:00:00+00:00",
+      "source": "Search Engine Journal",
+      "summary": "Shopify Unveils 100+ New Updates & Features &nbsp;&nbsp; Search Engine Journal",
+      "fingerprint": "ffd4d4dee2b1a94e97fb6546d45fcf6f17c4b073662064369fa13ff72662f38c",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Introducing Online Store 2.0: What it Means For Developers - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZWNjbDBDTDFMSEJJTVZuX18xQ1pHMVRXTUdVSURWT1cwa3pjMzVMakRWR1B0MWNCZjFJc003cHRkbFN1WkZHQk95TkR4bUtaTTdZRmRWeG5NRlRMemRHNmhiNFd5czByYWc?oc=5",
+      "published_at": "2021-06-29T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Introducing Online Store 2.0: What it Means For Developers &nbsp;&nbsp; Shopify",
+      "fingerprint": "40e5545abd1540f4efc99e040908ba2aa97c042b474bbd2d14fccfd405b27e54",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Here's Every Shopify Unite 2019 Announcement - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdW9PY3h2UmlRVnlPaG83QzFFaE9KRzdqUmUtS1d3bVAtTmhrSFZqMDZoX3BKVVZtaERDeFVNeUtPZGt1UzFSTnhaUlQzUGdCWFFwSUZoMVpzckY4bjlRWTByQWNPSWkybVdhd3VFTGh4c1VUaUtlNFp3?oc=5",
+      "published_at": "2019-06-19T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Here's Every Shopify Unite 2019 Announcement &nbsp;&nbsp; Shopify",
+      "fingerprint": "29868b51a088a513c7d6d1f35ad89f1df99337dd5a5193e1241c7c4581272659",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Partnerize Updates Shopify App to Address Affiliate Tracking Issues - Hello Partner",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHBGVWJxb0hUZTNpRldrREN0VXl3MHM3VjA5cmFnNXBIYWx5SlhIdmtEbkZ2eVQxNlBkUHk1UFlnWjdpMTdhZU0zWkVmNmtXeWI4SjF3bDNGbHV1eXlrZW9qNHRzNGJyN05FSFlfYWJYOEtyZXlraXpzX3JKMXBOS3RRQjRFc1hzRkV2UGV2TWJiM2oxdkY3bw?oc=5",
+      "published_at": "2024-11-05T08:00:00+00:00",
+      "source": "Hello Partner",
+      "summary": "Partnerize Updates Shopify App to Address Affiliate Tracking Issues &nbsp;&nbsp; Hello Partner",
+      "fingerprint": "0fafee1e4d6823d8181e45cd55e3e112674143b0ad8fe7e2f7700eb96e3e2c66",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Adds ChatGPT Assistant To Shop App & Web - Value Added Resource",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzNuVGFRSUpsSTJFM3BzQmRqV29VR3lwQ3p1YkhYSERiZEFfb29nSkNVNHpoUFl3NUQ2WWJrbWpRTTlpdVIxYWlqNlVsOHBiWWRyVHZ1dWpsZVVYTW1qbUVaRHkzWmMzc2lDYzdjbzk5VGkwNlF1NmZESlB2Ui05Wg?oc=5",
+      "published_at": "2023-03-02T08:00:00+00:00",
+      "source": "Value Added Resource",
+      "summary": "Shopify Adds ChatGPT Assistant To Shop App & Web &nbsp;&nbsp; Value Added Resource",
+      "fingerprint": "1ac045932195944d720f05c07b8597bdb3ddbe52e4060e72c8da3bb3fd028f35",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify shut down Linkpop - Coywolf News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13Z2ozd3BKdTBSOWYzRmRvUzd5S2NPVmV4bGt6UDU2VmZ1R0hBa0s0MDlJeHZlVmtxbGhubEROUy1tRW15N2hEX3dpMUZUcHJvUkJLaThvTUJkNXdoVEhLeXFiYm8xOHNoaE1uTXpFVlduZkxtenMw?oc=5",
+      "published_at": "2025-06-05T07:00:00+00:00",
+      "source": "Coywolf News",
+      "summary": "Shopify shut down Linkpop &nbsp;&nbsp; Coywolf News",
+      "fingerprint": "d13cc63b10938d455792e76b75f27aa20c08362b65bdab36857386f42071f207",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify unveils new features for shopping app, fulfillment network in latest products update report - BetaKit",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkN2ckRhZzRwbkI5MDV3eGwtY1FSQkhMTXdHUm9MX1RtbGVyakpoNjcwd05GN2VrdzB1ejVrbW5OSi1hTHg3QVNFWnBFVjdYUDFacEs0cE9TNmVuNVFQaXFkbUNmRWwxX3hCb1B0b3pXMlhUSGNYaGdBeURod1g2Qmw3aFdHbnBHVFY4OWNKRzBPMmJlUm9iRUxSdHJ6eThOQjVsRjhPYzVTSjJqQUVORXFucjJpVm1hRVVV?oc=5",
+      "published_at": "2023-02-09T08:00:00+00:00",
+      "source": "BetaKit",
+      "summary": "Shopify unveils new features for shopping app, fulfillment network in latest products update report &nbsp;&nbsp; BetaKit",
+      "fingerprint": "6f0dcc85de0e8ba0b9abd63da70c5a3c3421e7c18fecf0a9e0236bb6809a8e2b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Early Hints update: How Cloudflare, Google, and Shopify are working together to build a faster Internet for everyone - Cloudflare Blog",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55U20xcDQzMUNZN3UyUDZlOFNYeEloR1hBQXd6bXpTZndWM01uQnJaMXBwLW1mXzNzSHU4NFAtSWk2Mi1Qdy0wVU54RlpkYlpwcXVfb1dHbmhrOW9aOUJaUG13?oc=5",
+      "published_at": "2022-06-23T07:00:00+00:00",
+      "source": "Cloudflare Blog",
+      "summary": "Early Hints update: How Cloudflare, Google, and Shopify are working together to build a faster Internet for everyone &nbsp;&nbsp; Cloudflare Blog",
+      "fingerprint": "a1ff1189833c5fe4f2144e54d92688779d0c96d42711019710d1774a24270d5c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify (Nasdaq:SHOP) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5QTVsUTQteDk2OFE1NmpteHNHNFpUNk5MYWR6al9pbk1vOEFTbGNpR0szcXNwaEJ6RWpVdno5UDhzTlZrcDlaVV9xYmh3RkZpcmxySWY1b2hKY0JJWTA4bm91S3lPdVZyaFQxZg?oc=5",
+      "published_at": "2025-03-31T11:35:41+00:00",
+      "source": "Simply Wall St",
+      "summary": "Shopify (Nasdaq:SHOP) - Stock Analysis &nbsp;&nbsp; Simply Wall St",
+      "fingerprint": "4161aad7d751285c0aac9ffbc3b0ceb44c4ce946f4eebb56b22abbfaabbc6a04",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify launches new, centralized chat product for merchants - BetaKit",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2o1bmVsX2JaUkxtSzE4U25ac19WMzNpOEwxZl81NjlVMlIwNVFSUFdmM1BZUFNmTXl2WGlReVpwQmJRWmZDUU14TDNZdG5HcjN4YWhhU2VkWXlseXR0Q0sxdEhJb0pVcFVPVV9VbVhPX25FeEJrT3gyMUJwd1J2QnhtUm4tQ0U?oc=5",
+      "published_at": "2021-07-16T07:00:00+00:00",
+      "source": "BetaKit",
+      "summary": "Shopify launches new, centralized chat product for merchants &nbsp;&nbsp; BetaKit",
+      "fingerprint": "cd9679be691c782368351f594c1c9c488e5a3b1524d75c089011d1a76bebbe52",
+      "category": "Merchant Deneyimi",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Datadog stock: company extends monitoring to Shopify and Salesforce - ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT2gwQ2p2dWVYTWptekxkb0VDYS1jMzd6WmNOQ3VXalFKVmZlRlR2cG41NkJuQW0zOFNESjBCZ3BmS0o0VVBfXzNiS0w5Z0U4Q3kxX2g4TWdsUGVxcGxlOVJjdG9YaFdDR2k1RDhhb3gxOVFkRWJuVmpDOFZycEROMHJGSDU5d0IyVWhMZEdBYWdpaE1rYVQ0MkNFQ3hSUGJTOFNFV19qUWtrUHZhSUU4UzdDNER0THRXbmJ0c3hsNlFWLWs?oc=5",
+      "published_at": "2026-06-10T07:00:00+00:00",
+      "source": "ad-hoc-news.de",
+      "summary": "Datadog stock: company extends monitoring to Shopify and Salesforce &nbsp;&nbsp; ad-hoc-news.de",
+      "fingerprint": "2c975544cbb656283aace26877b5344bb5a46e9ee7df33cf141f88ff1709ba39",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Commerce launches AI tools to simplify day-to-day ecommerce operations - Tamebay",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3ctRG1JMjVGNDB4emhHV3ZtZkpjd21UQTd4VmlWaVFVWHl1X3BabGtuMkQ4MTB4NHBDeTBGa2Z3MDR4UERobjQxZWtFY1VnWXlWN19DVFlPTW1oVFlxbjVIVEF6anFLSy0xX0FqVVI5Y2JqQ3VtbGstRHRoc0VqT0JqQWZYVVVzWWM3MXpnY09ja1I3Umg4WDVXOGJIdmlJV2tReg?oc=5",
+      "published_at": "2026-12-16T20:24:34+00:00",
+      "source": "Tamebay",
+      "summary": "Commerce launches AI tools to simplify day-to-day ecommerce operations &nbsp;&nbsp; Tamebay",
+      "fingerprint": "4f95ea8b03e775c5db73c995041baba79b1f356a45f42648905719b6dc1c0947",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Commerce Introduces New AI Tools That Help Merchants Run - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMjBHOWJ6OTBqdEVBdFNteUxaMUlsOEVGMEc3S282c0FBdlNvdjZHRDBVWjU2cF91dlUzeG5fRWU2OTBpYTFyXzE5ckNDdUk2dl9lZC1STWVfY2NyQXV6LW5TeEFoUVRkN3dkZVpueVJjb28yUFBwNXM3UEoyMGFZbW5GcTYwT2l3eDFVN2JRZ1NyLWNtX19VTk8tWWttQk1BeV9vOXF6aFl0eEZ5OGNDX0t5TW81VmE5d1dGRVhudEJYWUhyTWN6SXQ1Ul9aSDJkaDM3T3BKaHdvNmVaSTJ5SlNfT1N1TzZkLXF6dlZob1FKelBWcWI3SmFTX3Zvck4tN3NwSmJiYW9mb0JpSjRiQ1lianFKb3Bt?oc=5",
+      "published_at": "2026-12-16T13:00:00+00:00",
+      "source": "GlobeNewswire",
+      "summary": "Commerce Introduces New AI Tools That Help Merchants Run &nbsp;&nbsp; GlobeNewswire",
+      "fingerprint": "47ac3be4ca350d305371a193edeaaaaa9be2db9740b11bab47850e6ce9de80ca",
+      "category": "Merchant Deneyimi",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkNJWlhYNzR4aWliU1BJSEFRQi01Wjl0RFZwQW5OQmJ6NTYxbXlFbXBxRDRaSVprSjJHNWc0a3U4Ni1rWFB2ZUVFS3VyTnFJd0pnTkdxQU93MjZweEc0Y0tZa1dFUWlSVG1uM3BjVzlBc1JPMVBHRk4zOWxQT1dzVXBSRGxXWkhmck1ST1RibXFiUkVId0puOE1vUGpYeU1KZGJmQi1uSGZhNVdBM3laSzl3?oc=5",
+      "published_at": "2026-12-10T21:05:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "d74541df5d683757909c894ccd94fc20cc67712f1e08ca8d342c2598aa3b0006",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "11 Best Ecommerce Platforms for Your Business in 2027 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2TDF2azRJcDhCR2hOWW5sX19NNGxuVmFMTDRjNl9HVVV2S2p5cHpGN21iNDB2bXB2cUxlaExrS2FrWlZ1UDZMRTJyWTg1NFR3aTU3OEJyVzh6dUk4VGR0TEpDcw?oc=5",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "11 Best Ecommerce Platforms for Your Business in 2027 &nbsp;&nbsp; Shopify",
+      "fingerprint": "635f56a999919a2fe9b5bd2b89347ac8521150a245e99eb9db57be09467f209f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AEON Adds Amazon Support to Agentic Checkout, Plans BigCommerce and Bitrefill Integrations - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnVDT2R4YWFoRzdPYWFBQnVRTGNfUksyZXRpakMyZ25VemRxbUJkcVowRWQxZzdOTTlHVDZ2ejRoNnZqYklZWFc0SG9vZEVicWdETW10NGxmRGYxRjVHNXcycm9tWFdONFRFMW9uWnZWTnpJSV9VU09HdDJXTVdDREtzeUs3U05LYk9KWm1iVFQ2R3VtNUhId0lkdElERERNanlmeWdhRHlwZ0lZRkJfSmRFREd1U2RaOU80SVc2MndEQnJwSGdpN014MTJ5SExGd0ZFbjdWSUdfYkJ4QUNINGQ1d3RFRTg?oc=5",
+      "published_at": "2026-12-03T03:05:00+00:00",
+      "source": "TradingView",
+      "summary": "AEON Adds Amazon Support to Agentic Checkout, Plans BigCommerce and Bitrefill Integrations &nbsp;&nbsp; TradingView",
+      "fingerprint": "6c0ed1beae391438a67a23635b687b404fbebf67c8275b5b368773a83ea606e7",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google AI Mode & Gemini - Tamebay",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmFyT184dkM5Szh5c3c5X3RPZTFsNnVMY0lfVmZxRzVMTkxaR0puNU1qVk12Y0N2aE5BNUpoVU9fVklDVk1KYUVCTUNWWXU4bUZBX0JZMEJOOE96ejEwdy0tcnhXWWJOcHhDckpDX2F4MTVlUkRWR2NQVjloOHg4VjFkVkJtS3dUd19aRjJ4N1BrU3hJOGNWU0R3WGVyeS1IOUszX0RKTmZfd2xMdVI2SVlmQk4zQWc?oc=5",
+      "published_at": "2026-12-11T09:44:15+00:00",
+      "source": "Tamebay",
+      "summary": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google AI Mode & Gemini &nbsp;&nbsp; Tamebay",
+      "fingerprint": "4721e694c7dd55a36dd6e53720747a83a342ad0f62cefaccf75985616a34b31a",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "WP Engine and BigCommerce Scale WordPress Stores Without a Site Rebuild - DesignRush",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHbUxTZ21GVzA0UjQtSWZab2JpQXRjTzNxeTJfVVdqdENzMG41cEhESTBaV3A3RUpXN3lGQkRmMGlFQ2ZjUXhPM0dUOW9LNmlITmFaeEZGY2h5NFpfN2ZoV09LZHVLelBrMENwMGltckhwc0o3?oc=5",
+      "published_at": "2026-09-09T07:00:00+00:00",
+      "source": "DesignRush",
+      "summary": "WP Engine and BigCommerce Scale WordPress Stores Without a Site Rebuild &nbsp;&nbsp; DesignRush",
+      "fingerprint": "43d68698d0eb6f1fb6456c60ab0875dd4c75fa54a162a1c00fe9f1df8bb1b03b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce News and Updates - Adgully",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSUUthdWJuMC1mUGpLeFJ1N3dRbl9UenhYbC0yU2RjOUlDeTU2cWdYN0N2cDZVa1BENHQ5b3NmaDFtM1F1eW1MWg?oc=5",
+      "published_at": "2026-12-11T05:04:23+00:00",
+      "source": "Adgully",
+      "summary": "BigCommerce News and Updates &nbsp;&nbsp; Adgully",
+      "fingerprint": "ec2c21ea00ca56526e1865ddee71bfd31d9d75f96d13550cb770746494d6aef0",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Commerce launches AI tools to boost product discovery - ecommercenews.com.au",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbE11YkpGYnp0ejhtR01hQUt4N2VOdDRZX3FtTTBmLW0wMkZOVmptSlFiaHlxUWFfWk9oaHhiMHd6ODhhYV9zRXNuM19CVk5kZkxXcGM1ZUFvQldOU3ZaVE9SSTUwaG10NkE5Q0MyM3c2Y2V6b24tai04MnhGMGVITEViVUo4WmdxaG9EeXdxcGw3Zw?oc=5",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "source": "ecommercenews.com.au",
+      "summary": "Commerce launches AI tools to boost product discovery &nbsp;&nbsp; ecommercenews.com.au",
+      "fingerprint": "92c8885ae33e5e8e1fef721326d1d7099e1428c0812f3c87716664180342ab2c",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Deploy a headless BigCommerce storefront with Vercel - Vercel",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFVOakd5VDU3LUdBV2NhZjIzRFYtVTQ1Q3diVFZkeUNoX0RGYS04X1BHUlMtbjRqZWJIMkxHNnNRTXlYeHBmTFhZZTZDbU1tRGhLMGNmTWx2LXlybGEtS2FHbXRBRFNvRWVpOUhNdmdqSDZBaEd6VUUxX1pNOHBTb1JzMGE?oc=5",
+      "published_at": "2026-02-26T08:00:00+00:00",
+      "source": "Vercel",
+      "summary": "Deploy a headless BigCommerce storefront with Vercel &nbsp;&nbsp; Vercel",
+      "fingerprint": "cc3733cf0befd5b5b7ccb4a2c224fe36de65599a78d74c10fe40d78c371b0d0e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Commerce.com (NasdaqGM:CMRC) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DMFFWTXJjYnJtWV9rck9CdW03Z1pxMVFYcUE0VklTclhmZEN3VmdybmZiNjg0MGFVZ2p5dVBva2dKYlJfRzVJYlIyemdWekZNbWhueGRTZE9EbnFRZHBtNTZYM3NUS1NBeC03OFNBNWFTNmc0Q25CdUEtZw?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Simply Wall St",
+      "summary": "Commerce.com (NasdaqGM:CMRC) Stock Forecast & Analyst Predictions &nbsp;&nbsp; Simply Wall St",
+      "fingerprint": "488556f1835845b2803c630d2226a55599b1b4055828d2ad45329c2ef1ae84ba",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce B2B Edition Supports Orangetheory Fitness Franchisees - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNWc2Mlg1WVVHTmRtaUNLMlYwRUJsdi1XTng2WWFTQXhRLVBYcmlqRzJaSFlnS2p2OVpGNlNlTGFoT2VtUk40NUEzczhFcHZjdmYxb1lQeC1DVE5ReXdQbi1veFd4V0NyeTBqZG42X3B1UTJac3lrYnZsRFZDUTFTdXNsZTVzcm1wQUYzeUFZX3M1enFKYndIMGNkVGFNVlpQWGZRTVIzTlJVREdIZ2xoaFN5RGMtVlRmdUJBTUpyT2t0WkJLSUw2QmxaT3h1Mm1ZNFY4?oc=5",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "source": "GlobeNewswire",
+      "summary": "BigCommerce B2B Edition Supports Orangetheory Fitness Franchisees &nbsp;&nbsp; GlobeNewswire",
+      "fingerprint": "2879d55e817ff7b1c3e8bf2edb699709eb11713a375234f13889a42521e29be9",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "No Code Website Builder: 8 Best Options (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zTnVjeFBYb25yWERlTWNvTnE5a3EzTEVhTTJxVlRGYnM1SXFwenRtSDVhV19hTFl4RDl5STY3LUR0QmFWYWFlaGwtOERfaFVWNnBuem9xZlIwV1hFamdRWW5n?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "No Code Website Builder: 8 Best Options (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "0384d481a794455337d18b74ef649310b3149d9a1baaadc70639ca10a2abcb03",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce is adding more AI tools to its platform with the help of Google - Modern Retail",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FIdXRQN3BQTWVwUlhGei1TYjkzUWFiNklsLVNpNnFweUhkd0IzaWd5Y2lZYm90cTc0NXZLT0dCbm9YYVptOERTMzY4UTJoNElodjJjYTg5Ym5QNDVWcVFPNFdoOVJvcVJqbXBQSm9NUWROSTFlZkdNazBPVW1na0VDWWE4a1pGVG1GOUY0YWM0YVNoaWZvN3hJeG0yNC1ka2c5YkpJV0p0ZGJ4OGVaRXBMUVV5dw?oc=5",
+      "published_at": "2024-08-27T07:00:00+00:00",
+      "source": "Modern Retail",
+      "summary": "BigCommerce is adding more AI tools to its platform with the help of Google &nbsp;&nbsp; Modern Retail",
+      "fingerprint": "4cbe4e2b38aea496816d03955f2574c63ba5150fb2ebc704c6401a7e0862f9d3",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "13 best ecommerce platforms in 2026: In-depth comparison - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nNGNORDJaQkE4cU1wRVZuZnhZdEx3N3R3U0hKWkczRFhvZDdFTFdmd094NkFDenFZemtXNlZScjZyMUhoU2x2ZGFsazV3VERFamN0dW50akRKbjdOWDNmNUtPNElWenRraVdNbDZvVmFDQQ?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "13 best ecommerce platforms in 2026: In-depth comparison &nbsp;&nbsp; Hostinger",
+      "fingerprint": "6bb1637580155656d2c08fcb5223bb15b36490dc72766fa369fcb84e72cba852",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce Rebrands as Commerce, Partners with PROS - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcG91aUhBZ1JhNWJ6QU9GbWpFSGc4WmlSSWFEdDRHYmNxT1M3ZFhTTUs0UF9SLTd2aUtXMHpnTWFnX2VCcVVQalJrQnpSSDh5VW1oLTFERnVVeFZ6ek1xSHFOVHdkZHJKSGY0UWVBWGhmaFR5c3RxTHRPOTNlYTl1blNNdnltSWNf?oc=5",
+      "published_at": "2025-08-01T07:00:00+00:00",
+      "source": "National Association of Wholesaler-Distributors",
+      "summary": "BigCommerce Rebrands as Commerce, Partners with PROS &nbsp;&nbsp; National Association of Wholesaler-Distributors",
+      "fingerprint": "cf842d2790d265410731133d1c4b941f9dcb080a265d854572ad78706a3136dd",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Migrate from BigCommerce to Shopify (2026 Guide) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbGdCZEdIazVNaHkxdEVma1JxZTlaQXVtLWt5TmNQX0pPMVpLVlJyemkwWDlyVTh5bHVzQ0dySG5hUlkwa3RfNnBLZmxuV1pweHBEWkNPWjJkZURqa0lXenJ4SnFVRy12dFVxVnZZcy1SUnZMekVnOV9R?oc=5",
+      "published_at": "2026-06-28T13:18:14+00:00",
+      "source": "Shopify",
+      "summary": "How to Migrate from BigCommerce to Shopify (2026 Guide) &nbsp;&nbsp; Shopify",
+      "fingerprint": "42517013f981282889681c405458bf8be0461e04dfe763ed3b9ef783f5e94a0b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Best Ecommerce CMS Platforms 2026: Top 9 Solutions - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBX0Y1WE4yMV8zckpsTnBMU0pIaHV3ZFFtUFVGbXA4NjFSUzJOdXdKYzBnX24tRTZQYThvTEROMG9WTVFhS09OdDB2TDRYWm5mNFNrTA?oc=5",
+      "published_at": "2026-10-23T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Best Ecommerce CMS Platforms 2026: Top 9 Solutions &nbsp;&nbsp; Shopify",
+      "fingerprint": "c2c62665a6ccae0135ae90af27261cda0a1ec70cfde294040648cda3578e49f6",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Big Ass Fans Replatforms Its Global Ecommerce Business on BigCommerce - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTJPUTRRa0RWdmFkVHZ0TGNiNzFKRkdUdDZIT0xDRkJ5QjVNbkpmelRxUVRwZ0o5V0w1Y2RveEF4QTRiMWduWnRxWUxQRmo3aEJsbk96V2thdTFiRkRXLWVSd3c2MndKNDQ0RFBPekYwdGh1cV9EeXRVem01dlBfUklxWmc2aFdvVmV5dHNHVXBWbjMyQTAwZXN0djk?oc=5",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Big Ass Fans Replatforms Its Global Ecommerce Business on BigCommerce &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "9e887e3007a4a039c9f67a786e6a05f675ef24b6ae4c8503a1e5cddfdac63993",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "My Picks for the 8 Best E-Commerce Platforms of 2027 - G2 Learn Hub",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53WXJwUnJyLWxVTEJwcDk2cVZKa3Q0Ui02dW5LNjVuMUdmTzVQTU5fTUQxSGJQV0lFZlVoampaeW1MSXl1a2QtOHZ2WGJkUkFlUGJGUVJVZ3bSAWhBVV95cUxOZEtjdmdIZE9GS0U2ZC1rVHFzMlVYZElXYmJGdW9hN2R1aWN3UVJBaWdXX0FJUmNYR19CaDBCODJDQThfYlRqY01pc3J3aVpxUkdMZlE0dHlUVml1Ni1HdWt4SENNWXBVOQ?oc=5",
+      "published_at": "2026-10-26T07:00:00+00:00",
+      "source": "G2 Learn Hub",
+      "summary": "My Picks for the 8 Best E-Commerce Platforms of 2027 &nbsp;&nbsp; G2 Learn Hub",
+      "fingerprint": "8b1ccbc55c0ae14337614edf092c9b983e3b886fe11c5d0e3358c2a1ddc70f62",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Bigcommerce Q1 Earnings Call Highlights - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDdXcGJoNk5YWG0yN3c2M2xPOEJXSHJXQVhBSVpnV3V5c3Itd2xQU2FkRTc4SnhONEpnY1prYktobVJudUdNWHY2dFEtZTkwTmo1Zzl4VVBRSU9vV0YyMm5hc0hJYW9IeTBhWWlqNmJobjNlZXJBSjZDeXBGNmpyd2RIRjdsOFpQYUZWeVE4WlM1Yi10SHpPb1dZZ0hPcnVDVEprS0h4QQ?oc=5",
+      "published_at": "2026-05-07T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Bigcommerce Q1 Earnings Call Highlights &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "10b10b35a91cdea28ff413a8aa5e4616ea672d641d158283ea1b4c6ebfc5baea",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "New Ecommerce Tools: October 7, 2026 - Practical Ecommerce",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJWFU5WTdQUHZvRjlzRE80ZC1uNnRmQUVpZGVHb25kZXQ0eHpMNmktWWFHU0FBNEx4c21TYzhJVHZaS0dWUm1jX2RNak5nekZoU3pDNTNBY0RIX2N1M2VYTWFSN0FvajUwalhYazJqQVpac2xpaHBnRg?oc=5",
+      "published_at": "2026-10-07T07:00:00+00:00",
+      "source": "Practical Ecommerce",
+      "summary": "New Ecommerce Tools: October 7, 2026 &nbsp;&nbsp; Practical Ecommerce",
+      "fingerprint": "0d2717201066cd47a2e7bc90ae1151525177dc031a4c00a94e40db6d47988f69",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "New Ecommerce Tools: February 4, 2026 - Practical Ecommerce",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xSDRMcTBGT1FtVl9wbVZRSXk4REpydGtLSGVLcnBrRHpPQXpBRTE3X24wU2d4N2JfOEV0TUxzV25INGg1YmpZWmJDVFRwamJHZUt4SktJMXZxcEw4US1uTGNnY2djcGhUSEZFZlVUQXp0cDRxV1EwRTRR?oc=5",
+      "published_at": "2026-02-04T08:00:00+00:00",
+      "source": "Practical Ecommerce",
+      "summary": "New Ecommerce Tools: February 4, 2026 &nbsp;&nbsp; Practical Ecommerce",
+      "fingerprint": "3faa0ab69f3e058a7d3ee709af570e1e08b8ce1e386c03c1bd1e154650eeac1a",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "10 Best Ecommerce Website Builders (2027) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TX1BSRjJuNjJqc1FSQThFdjBXTHlhRUxEdklCR2YwODN0TS1tQjRpU3o1a0hSRFljMnFWYnN1YkQtQ2FfNUNDc2hlVmhneVI2b0x6cV9NX3k4NEc0dzNpeXVvVlA2YVhwR2I4?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "10 Best Ecommerce Website Builders (2027) &nbsp;&nbsp; Shopify",
+      "fingerprint": "0ffd32ff763298d8e508afb5e1ec9552b124437caa4b55309bf773a8c181fdfe",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce Data Breach: Third-Party App Compromise Exposes Customer Data - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamFsMndHVnRabDVMaTAwQW1xSGdGSVVhYzJyUHpNaV9jLUdnM0E3NEVSMW4xWmNfay02UzE5YVhHWXp5ZGxNNFJJRUk2U3lqUGtralNPZHdDQ0toeEhxYUxOazhJdWZISmFuOTktSWplTXNiSW42d1ZZT2JBeGVxOXE0eEd0Z2tfWk1F?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "eSecurity Planet",
+      "summary": "BigCommerce Data Breach: Third-Party App Compromise Exposes Customer Data &nbsp;&nbsp; eSecurity Planet",
+      "fingerprint": "e32b181d2930530a5b011e12e0c6345a9d3be05888cfab695ec933a06a03ebbf",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Gutter Supply Accelerates B2B Growth with BigCommerce and Feedonomics, Replacing 20-Year Legacy Platform with Modern Commerce Engine - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZE5vbzN6cHR3QXJSNVNOWkd3TGVDTURZMG1wNmJoZG5kUjJxS0FOQWtGa0RJUld4aXhmQzlsaWFPdTI5ZzNqS19FbllIaDNzQzhpTWtfQ2FEUlJENTViem5DQmV4T21kRGRqYUFHVFhlSlBSS0x4blY0TEpxZUdDa3hWRVFfSEFTZzZtem85ZjBCSk5pNHZSSmQ3a2lnMzNrT1hBb2VKX3JzekltSndUM05GNUcwZ0dNbEFLLTNIZ1VEMEVSUjNkY0FwYW8zS3owbTQxM3lOaTZacXhHYVVVUDlWQ3BxMG1nMlpGRTVpYVNfYUFWVWlBMkp0c3pjNGp5a3FhY2JGcDBnQ0ZvUUZYQWZTLTFwUHR3aTJJbEFUdkxDNDBOWGgxaGhPbHdtTUtXVXNz0gGzAkFVX3lxTFBkTm9vM3pwdHdBclI1U05aR3dMZUNNRFkwbXA2YmhkbmRSMnFLQU5Ba0ZrRElSV3hpeGZDOWxpYU91MjlnM2pLX0VuWUhoM3NDOGlNa19DYURSUkQ1NWJ6bkNCZXhPbWREZGphQUdUWGVKUFJLTHhuVjRMSnFlR0NreFZFUV9IQVNnNm16bzlmMEJKTmk0dlJKZDdraWczM2tPWEFvZUpfcnN6SW1Kd1QzTkY1RzBnR01sQUstM0hnVUQwRVJSM2RjQXBhbzNLejBtNDEzeU5pNlpxeEdhVVVQOVZDcHEwbWcyWkZFNWlhU19hQVZVaUEySnRzemM0anlrcWFjYkZwMGdDRm9RRlhBZlMtMXBQdHdpMklsQVR2TEM0ME5YaDFoaE9sd21NS1dVc3M?oc=5",
+      "published_at": "2026-10-13T12:13:52+00:00",
+      "source": "The Manila Times",
+      "summary": "Gutter Supply Accelerates B2B Growth with BigCommerce and Feedonomics, Replacing 20-Year Legacy Platform with Modern Commerce Engine &nbsp;&nbsp; The Manila Times",
+      "fingerprint": "22c12c75cf38f4a4645cd1679bf63458aa636befc70b8f1d17bd5a64ae7bcbee",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce Platform Comparison (2026): Cost & Speed - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2U3V2am9FMnFLUF9TSnpBanZzRmdwbHBBNkdKSUpWRHFmcko1YVRTQU1QaVhzclFFLVRWUXdoLXk1dDNPS2txdkcwcXBVNFNEeUt4UHR2MExYVDMzbmFhWk5SSkw5dDE1RjJpN1ZUeEFzdTcwNWpwTDNodDE?oc=5",
+      "published_at": "2024-04-04T16:36:19+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Platform Comparison (2026): Cost & Speed &nbsp;&nbsp; Shopify",
+      "fingerprint": "49e8607fe5eab412f9fd5d81d44671bb3b30bcdfbfac8592855619c0263b2cb0",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Best 10 eCommerce Development Companies in Chicago - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lWUdhcEJxY3VEcnI0aXVaVGlWdGlBeXNIZ3dwUXJWYkxFc09oSjdudTFmdXVFempfRmZpbXpUYVdneWcxSnBGbV9kQm9wTlQ3bUlCb3J6elVtank2WmN1bU9Wb0g1d19sSWhGTVBNUHdYN0JnZFl5aw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "ClickPost",
+      "summary": "Best 10 eCommerce Development Companies in Chicago &nbsp;&nbsp; ClickPost",
+      "fingerprint": "72d928fdd96f18202e08aaf973485d9d41a37c6fe84f521cb77365a1d945ca04",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify’s AI Strategy: Analysis of Dominance in Ecommerce - Klover.ai",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeTkzZUwtVHo1NnZIeXlweTNTNDRjbFlHOUtOUzNQNGIwbkhnT1lRRlBqeVllZFVwRlFJbHZvbFFaMEZaek9aQ09hMm1IQ0ZVM0RPU3ptUnRGeDlTcnhDZktUMFoyc3Z2X3p5NUMtM2FOODhGaGpFQmtBN0tyT05PaWg2dw?oc=5",
+      "published_at": "2025-07-20T07:00:00+00:00",
+      "source": "Klover.ai",
+      "summary": "Shopify’s AI Strategy: Analysis of Dominance in Ecommerce &nbsp;&nbsp; Klover.ai",
+      "fingerprint": "407952cb9d6c9a0ec5521f86b6beeee8a23f8d8b0695a3aa846b5833f8a8f6ef",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce Total Cost of Ownership: TCO Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWDJqWTFScUNISGVRcFZoaUFZZ1loUm9FcjZDbG4xMDdldEZIcFhxTE1SeWwzR09vNnBPOVFEY09BV3R4RktwUTgySExUaUhadEVWMkJUSlllWklqMHByN0Z6MTNoWjNIM1VQSmFMTjl4ZVVMS1VTR1Qta2hJQURfaVFR?oc=5",
+      "published_at": "2024-03-18T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Total Cost of Ownership: TCO Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "f715a876e288446117837587dfb1fbb40f769c92d677aa1044550c9da7aa6372",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "BigCommerce Launches New B2B Edition Invoice Portal - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXFHRC1ZUXdKVE9aZVV6WmlheHF2SEdTV0p4OGdpNlgwUFhqdnZicWdEeG4zU2dnb2hpeHdEUlZINHlfWGw1cVdOX2dFdm9tWlBIZHJRZHQyYkh6MDNGWTJQRVpHYndmZXI0OXUxMGUycnhLRWFsNFFqdHVHR095SVZJT05aa1Iy?oc=5",
+      "published_at": "2023-09-25T07:00:00+00:00",
+      "source": "National Association of Wholesaler-Distributors",
+      "summary": "BigCommerce Launches New B2B Edition Invoice Portal &nbsp;&nbsp; National Association of Wholesaler-Distributors",
+      "fingerprint": "01e5e15800d1d035e14a0c6f1121021ac25360347df672134c7fe21d338862b6",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "SaaS B2B Ecommerce Platforms: A Buyer’s Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10YVdmR0tBaS1yNUhhejFLcGp0UEFmSHVzT1hpMElPWVNVaWpyQXV0OUh0WUxEYlBSejZzQjh0Z0hENUZpOS1MYnV5U3lRZUtmYTlaNUJtYVJvSjdqNzlNNGthMVdETHJJQ3FRMlhB?oc=5",
+      "published_at": "2025-01-08T23:40:28+00:00",
+      "source": "Shopify",
+      "summary": "SaaS B2B Ecommerce Platforms: A Buyer’s Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "204053a24448de21195166654c918aefc4d2c91735188ec4ba6fcc9ee47d9156",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Whisky merchant Master of Malt confirms customer data spilt - The Register",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRF9zT2VMLUdyWl9vRW05bFJpQW05UGp2LUxKSlVTbm95aUZQSl9YZjVKMDRWR0lRTjRiSExYNE94aDJwU3V0R1VoNGZPQjAyQ1dnQUhqX0luVXFGTTNmQXRIdU5HTWVwSzY3aDVOSE5Ub2lDNEFBRnBURGVpMDBLNFFhMW5GZGM3ZzBHZThGX0RiR0t1emNTLUNEeGM3bmMtNGRDN1RsYmVrVFpsNEUyQzc0RkFBVGU0U1E?oc=5",
+      "published_at": "2026-09-23T07:00:00+00:00",
+      "source": "The Register",
+      "summary": "Whisky merchant Master of Malt confirms customer data spilt &nbsp;&nbsp; The Register",
+      "fingerprint": "ec183cd67c8f39419537960d8bc30527ad412530524b8c2857d4a83f2c5ea4ee",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Orangetheory Fitness upgrades franchise ordering platform to support global studio network - Australasian Leisure Management Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTBCaE1sOTRLRGw3S0dnelRRQTloNjRQSkdMYUNMYXZabHlyUzh3ZGplcHFRYlpEN3Fueml4bjRIR3htWV9uY0xpQ0tZVWhiQnhyZ0kyZ09TRlNvWkhNX0hqdXZXUnJJZ3JMVllmMnFoODFuYk9hNEF5WnRDQXM4UVZQR29sNjNuWmNhdVE4Rndfb0pqYUs2RW9oQU5oM2REbXRWQUphT3EwNnhBMlJlVVdlRGJhSl9ZSmxoNXlrSjBIWFE?oc=5",
+      "published_at": "2026-11-10T22:42:07+00:00",
+      "source": "Australasian Leisure Management Magazine",
+      "summary": "Orangetheory Fitness upgrades franchise ordering platform to support global studio network &nbsp;&nbsp; Australasian Leisure Management Magazine",
+      "fingerprint": "3038d9cdc14b762f6a8949921a4150f140ca21acbc0da1f0b7b19f56ad4c3fc6",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "PayPal unveils innovations CEO says will \"shock the world\" - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmE1QW9SSS10elFaYUc0elRrMVBELUY2MkpEOUY0SFZaLTBZMUZLRHZVcEVLdDF6aW4zRUlHM3FwNWp2Q0hYR283UTdvcDlXMkFvejhSS2t4d0tPb3pnZ0otaTZvOFJQV2pUM0Y3RVZoWHBpTUs0SnI3ZnVtbURqSGJJNklEWWtvdFc0Y09OYnNTRGtZZi1rdXFKVENnMHk4MFo3U3FyMkZkNnU4cHR2WVV0aw?oc=5",
+      "published_at": "2024-01-25T08:00:00+00:00",
+      "source": "Newsweek",
+      "summary": "PayPal unveils innovations CEO says will \"shock the world\" &nbsp;&nbsp; Newsweek",
+      "fingerprint": "be43d61f7d844b010a50c5b3f7f20db279d7a4b693d09d4107c3ed41e25f637d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Companies like Amazon, Lightspeed, and BigCommerce should be Shopify's biggest worry, analysts say - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGlERDNrWmh3dTlIOGI3UEZFVFlKd0k1UVpqV0V6Mkg4dGVNU0l4d21uSk1CZGVZbkRpT2lPSDUtX2ZzVjNQUVFYVnZqbElpRUM5MXNENVlZLThKNk1UOW9GZzhwR1lvOVdfZUYwYURPaDFMWm5wMTB0aHlnZm55X2x6aFRNb2ZrTlBhc1pvLXA3ekJqczQ0anY5dUlMZ1hCMVNyTWJ4TnVEU1ZYZ19R?oc=5",
+      "published_at": "2022-02-14T08:00:00+00:00",
+      "source": "Business Insider",
+      "summary": "Companies like Amazon, Lightspeed, and BigCommerce should be Shopify's biggest worry, analysts say &nbsp;&nbsp; Business Insider",
+      "fingerprint": "a08b8d2dbdbf1f5234c9762817b4a7c25f3ac996abd91581a019230311aa2637",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Big Ass Fans launches a BigCommerce storefront, selling HVLS fans online for the first time. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdLbE0tR1ZxVnRud2hKUTY3TGhtRUxVVzBPM0xzYWtfT2pUbmM0bVZZSzRzeHBqZ3dkU3JZRURTWWxzVTFraDUwc3g0Y1E2d3JKN0hjQ3hsZU9sbFlnMWhlRDNTdmVrWlZ1YzVNWVVXX1Bwd2tVU0NVZEhUdlVpTW8zcUs1TUhFQ3JBYkh1LWlyTWYtSmppWDdZQ3ptS1Ex?oc=5",
+      "published_at": "2026-12-09T13:13:29+00:00",
+      "source": "Pluang",
+      "summary": "Big Ass Fans launches a BigCommerce storefront, selling HVLS fans online for the first time. &nbsp;&nbsp; Pluang",
+      "fingerprint": "d0c6f1c91e0552eb5f7c075ca35aea5864bdf4ef0942b64a282cb06ae08a5b7d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Barclays Bank and UK-based ecommerce platform BigCommerce - Retail Banker International",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHlNTVpPXzJieUpuTmRQUzBtaWxuU1AyWE5rSGE4LXBCMU1XejRsejYwM3VoV1h0Z0ExeU9HWGdnSTY2eXJIZEVOYkFMLVJfUzh5d2FUVm1fdnhjN2tYbU5keENEVjZSUWt3dlU1REVwR0JXWm5OZjdBaV9xTVBvNjBweUYtQ3M2MjRhRVlIam96dVQxd1BaWUtNcHU0dWhQY2pjeE5KbFFSejJnOU5EYTB2YTc?oc=5",
+      "published_at": "2020-02-04T08:00:00+00:00",
+      "source": "Retail Banker International",
+      "summary": "Barclays Bank and UK-based ecommerce platform BigCommerce &nbsp;&nbsp; Retail Banker International",
+      "fingerprint": "00f3f4379e759cecb29f4beda288ec7d57a5a8937911f461ba37b45d2dad1a93",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "What is WooCommerce? Costs, setup and pros and cons - One.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TdVViMEdkSFhxNVBvcFRGcDR6NTBFZXE5UjZIamFIQl9lMnRWV190eW1FX1BiTFpXdW9jUWQ2eXdSVkRuQUdVRy1Ia1ByMFI3Rm1FbjczRno5WHZ0d2FlV1EzZ2Q?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "source": "One.com",
+      "summary": "What is WooCommerce? Costs, setup and pros and cons &nbsp;&nbsp; One.com",
+      "fingerprint": "ce8a7e0644709f99fdb015a47760597458c789446355def1e153be4208ac27c2",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google Updates Connect Merchant Center With Third-Party Apps Documentation - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzg5WFlaR3JSV19RSEZiWEhzdXVDc3hKb1BocWlQaUpCWUI4NlUzaFdIQk0zY3dqS1dCZkx4NWo5bnowek5HcTI5QVJOMjhhbG5JV0F0Rk5tUGlVaFVjX2pTbUljNG9LbTVGSnM3SU9JbWdPT0RreGg2U3lLdnphRlRraDA?oc=5",
+      "published_at": "2026-12-15T12:41:00+00:00",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Updates Connect Merchant Center With Third-Party Apps Documentation &nbsp;&nbsp; Search Engine Roundtable",
+      "fingerprint": "8ea1c0ea3491a724f5e07b718ab5cc284546312f83c635d4b748beedd9b2f047",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce vs Shopify: Which One Is Better for Your Store - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01NXBWdEFvRkMxWlN0RTNNQ1BMREsxQ1FKaW9Nck9rdDdBeXJ4QmdVNVVieGhhVHBNbkVDN0ZFWUhwREV3dHRYcTdwTjRHTWl0WHNOOW44dUhtLXdKWHNmeVFyWVY5SjZrZkVYY1JPbw?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "WooCommerce vs Shopify: Which One Is Better for Your Store &nbsp;&nbsp; Hostinger",
+      "fingerprint": "187f2ba9659b697ecf916e364e066008039692ffb5be0fd5d6cd108d93064a3f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Funnel Builder Flaw Exploited to Enable WooCommerce Checkout Skimming - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YM0VEYjRSd0pHNVFJY05BOUJPZUhmeldjS0d4LXU5SmNKNEVhSWw4R29OM1dyc1J3MXZKX3NPZ0hvQkZYakJvaF9iRGFVOEZhSF9xejJTUFJwMG83ajdBdjdENFBHdG5GWkE3LW1GUFNtTXRpcEE0c2NyVQ?oc=5",
+      "published_at": "2026-05-16T07:00:00+00:00",
+      "source": "The Hacker News",
+      "summary": "Funnel Builder Flaw Exploited to Enable WooCommerce Checkout Skimming &nbsp;&nbsp; The Hacker News",
+      "fingerprint": "d0a3d8fca8d647171a2a00282d75b4d86ee669996abf4f83f8dcb227caa49517",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "WooCommerce Marketing Automations - How To Set Them Up - Brevo",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WeFZGXzlvb1RNSDc5b2hpaEprc1NxdmhIM0tDVUJvbUZlZUxZZEdnRFhJZElYVUswaU56SUM0cjFqbGRXMXhzaTZSTnRFOVhES2JBRXNiYlB3SFNOSmpUZ2k3MWZlMzc4enZOQnVR?oc=5",
+      "published_at": "2026-08-31T07:00:00+00:00",
+      "source": "Brevo",
+      "summary": "WooCommerce Marketing Automations - How To Set Them Up &nbsp;&nbsp; Brevo",
+      "fingerprint": "55e21fa2d1730907992b1a7e60fd12e48c5f8a106357540676470178abd13789",
+      "category": "AI & Otomasyon",
+      "priority": "Orta"
+    },
+    {
+      "title": "PPOM v27.0.0 Update: Template Library, Live Preview & More - Themeisle",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pY190RHRMTGNySDFSVWpPXzR2b3ZnMlp0UzVSYmJjY1F2bkxmal85azRoMFo4VkhWU2pNUDU5QlY5SnlPR1g4Uy14TkE2RnI2ampwUDV2QlhBTW8?oc=5",
+      "published_at": "2026-05-18T07:00:00+00:00",
+      "source": "Themeisle",
+      "summary": "PPOM v27.0.0 Update: Template Library, Live Preview & More &nbsp;&nbsp; Themeisle",
+      "fingerprint": "94c9f058b5ea0f565915a2639cbdfda2eb046217faa1dc793008d9fbc2c0e290",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce Vs. Shopify (2026 Comparison) - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EZEx2aDBsNE1BZVpyUHc5RFBsdmNqVTZKN3pyNHd1S212Q0gtMURSUGc3eUhrZ2FXWjNmXzZuWVJ0V042ODZNdmZPdG4zTmcteFoxMWZuSmtCQUJSWVE1VktGTEp2YWpfSlo5dHJ6Z0FsNFd2LWYzRXBxbWY?oc=5",
+      "published_at": "2026-04-21T07:00:00+00:00",
+      "source": "Forbes",
+      "summary": "WooCommerce Vs. Shopify (2026 Comparison) &nbsp;&nbsp; Forbes",
+      "fingerprint": "38896f4f1c6368e06e536459353187d2dbe7db728dc81e729dc9dbc2b025599b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Funnel Builder Plugin Vulnerability Exploited in WooCommerce Checkout Skimming Campaign; Security Patch Available - Rescana",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV3Mzc25TTFdfZEtmRDU5cnF5S0l1REItYzN3YmpRNktaelJGSGF6Ymk5a1E0TVRBeEhIelVkUnJpb3VHb2xsV2Vid1czQzFqbWU4czhIbjY1NFh1c0NFNW4zeUtWSTVuX2tfdDRzSnNINkhTenkwQVBBdGo2UzVGMDB1NzJrQzlmODc3Qm9LanZWR3dwSktWQTVZbXhZZUpVOGVxQU1OUDlmU2hyU3NMYWs3bm1wakN5TTY5Z0FTRXp1TVd1eWRWX19oaFVkTFI2ejRCOFF1b3dQWEMyaFJ0U2QwQQ?oc=5",
+      "published_at": "2026-05-17T07:00:00+00:00",
+      "source": "Rescana",
+      "summary": "Funnel Builder Plugin Vulnerability Exploited in WooCommerce Checkout Skimming Campaign; Security Patch Available &nbsp;&nbsp; Rescana",
+      "fingerprint": "f59a713a3cfdb2976f77a83fb7d738d2dc1ada5017b54e283139e46ca2837d99",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How to import WooCommerce products: Step-by-step guide - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WcGdWZV9xUWdYMFkyUXBIVTRTSjNXMENCSk5BV1NuMklTeGZlUzg0aUVtX2JxNnhBVWRCRGJmZkpneWhYMS1rVnJkaVdpVjdpd0dNMzBoQ3JaWGk4MWN3OEd3Y1FtQ3pUVjhGU213N0VjempGcmx3M2hYWUJiMFk?oc=5",
+      "published_at": "2026-10-26T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to import WooCommerce products: Step-by-step guide &nbsp;&nbsp; Hostinger",
+      "fingerprint": "c8e2857da270f701c3e0c0755b61f68287a3307af9fba0d8454c488f3289a255",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce Stores Can Now Sell Products Via YouTube Videos - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsOUNGUGFxVWQ2bHpBQ2Fjb1JIeXBZb00xeWNEVHpCMjY5c3E5QUg4NVItNHBhbENHSFNlaVRTTUFoQTUyaWsxNWJmTnRuRnUzaEd3UmQxRXFDaUhOSm5td1VFdHAxMFZuNXRaVFc2YTZRRlJqd29vMDg3RVo?oc=5",
+      "published_at": "2026-04-22T07:00:00+00:00",
+      "source": "Search Engine Journal",
+      "summary": "WooCommerce Stores Can Now Sell Products Via YouTube Videos &nbsp;&nbsp; Search Engine Journal",
+      "fingerprint": "683b17400ef1f954aad7196e245d738e943e55fb71f871e1fc4c219cf7bfc125",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce Tutorial: How to Set Up eCommerce On WordPress - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oSXdsUGhQa212aTJxamIwU204OVhmZUQxWXQ4dExqMkR4M3FaZnlMcy03RHZnUDRxRkZUNlB3NW9rYUQxNlZLY2N6SjV1a1YydEtBN3FZa0dITWlHcHJRUlpXazZHdXltVE5mMQ?oc=5",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "WooCommerce Tutorial: How to Set Up eCommerce On WordPress &nbsp;&nbsp; Hostinger",
+      "fingerprint": "7f1b07306c1b0a05468445faa3efb82578bd33f565db13c20a4fd55db18f787d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "15 Ways to Speed Up WooCommerce Sites for 2026 - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vb3h6Z0R3MGRPV013MnRHQWVPcmlwOGhEWWhmdy1lLWp2SHNkdnJwM3o3aXFuc3RLX2pqd0RyaXpTM0ZsTnM5VGdtRm9mRFFHZmpKZHdwdDlHTUlka01aZUZOWlJ6VnJlZEoyaw?oc=5",
+      "published_at": "2026-10-13T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "15 Ways to Speed Up WooCommerce Sites for 2026 &nbsp;&nbsp; Hostinger",
+      "fingerprint": "7765b931acf5f72a7c59fdc12ec287c7c4efe46819e58546f1eb5ec567be5e1e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Best WooCommerce hosting in 2025 - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHeEcxMl9HdmEyX3VseDdRYUVTZldFeGRBQVZic0tlbXF3eXdDMGstT2FuVG1HQnM2Rk5vWjlJQVhsTFhfNmpTWkRTNVMzUldNQlcyZVNQckpEOUktQ05WYlcwSGFFVW9hTzNrUTVaU3hCUQ?oc=5",
+      "published_at": "2026-08-07T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "Best WooCommerce hosting in 2025 &nbsp;&nbsp; Hostinger",
+      "fingerprint": "bfebc5c291b95f357bf64db5e433728ef867afe0d144d955456375e517369463",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Customize the WooCommerce Checkout Page: A Step-By-Step Guide - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XaVlhQXdfNkNob2w4TUdnMG4xMGoxQllWZDdkSklxZERRWGNqTnZzdFJYOG4tZzFMTHZSSVlSTXRxNXhCS0RCdW5WQ0pfMWVmMU9sMDZscUMtX25VODlqTy1SOWtwcFJtcHBrZU5ZUFlhdXh3YVFTVVRR?oc=5",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to Customize the WooCommerce Checkout Page: A Step-By-Step Guide &nbsp;&nbsp; Hostinger",
+      "fingerprint": "1f5656845943eb5b32166cc1eb6db895fd5106c5e7960ce94a9d44c2128b2891",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce review - IT Pro",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkkyZDJYbWF1ckd1d0MzOGpsZ1l1VGhwYVlYY05BbDZaVC1lRWhxX0g4dnFTRzFqeUtSYWdXMFlZLUFFVFFPeUxHeENsSVhRMFZZd1lET2YxOVBBcWh2SVoxQXozY1AyS0lPc3FYazZuTldub0l3N0prQmJIMzdHUWo1VTlNT1pWMC1VSnBORGxfS1ZyVUE?oc=5",
+      "published_at": "2022-10-05T07:00:00+00:00",
+      "source": "IT Pro",
+      "summary": "WooCommerce review &nbsp;&nbsp; IT Pro",
+      "fingerprint": "cda4ec94d02357c723ae50844dd0d1d827155bf03c3780e5dc5ef9de46d81d48",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to automate WooCommerce customer email replies with OpenClaw - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3Bpekotemh2RVQ3VnN0MU9INjFqSi1RZW84T2p3NDN1RVVHZFpaQ2hjVVZvaVljdG5TRm5TLTBDWHNjY054QlZ4eXV4UGpSRzl4NHdaYnpveXd2NDcwR09ZdTRjLWxUSU1CRjJTU1NDOVpNbEswQW90cWFBT1laM2tXS3pnRWdBSS1HeEJrbUo5Rl91bUFyS1lhWGtTOFhYZGRr?oc=5",
+      "published_at": "2026-03-02T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to automate WooCommerce customer email replies with OpenClaw &nbsp;&nbsp; Hostinger",
+      "fingerprint": "0e128587d321495e56abb2cec0042555a9fa0f4317ed901503dd94098bb3f5e9",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "20 Best WooCommerce Integrations for Agencies (2025 Guide) - Automattic",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRUpQTm9FRnNFa1hIbXg5encxYS0yT3F0b05zaTdNSkFSUDRJdGYzLWhBdFhEbUNNSnBlNjR4aU5qX21xdGlpaXZRLXRMWUNDbnBaQzRYVVVGWFFpWHd2eDhveFVlekVRSk1LeFNQOE5DbXRBaTM3b2JpYVBzTDB6eU1nYWdNdw?oc=5",
+      "published_at": "2025-05-08T07:00:00+00:00",
+      "source": "Automattic",
+      "summary": "20 Best WooCommerce Integrations for Agencies (2025 Guide) &nbsp;&nbsp; Automattic",
+      "fingerprint": "3a81b54031b4c84f6815c8d21944f6be4e73e1dd6437555ee93a3216c7d050e2",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Build a WooCommerce Print Shop Order Form With File Upload - Themeisle",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XQXVqZ251N1V3cTlrYlRmXzhxSkJtNTJPNjRjZW5UZjJ2ZHFmQkRqa1ZVM3A1Mkxna2xIeGdudmlFenBkUHlFZVRwYk0wb2ZrSkhjSnI5T0kwYlh2eHpsZVlKaE1FWGpiakZkLWJXRQ?oc=5",
+      "published_at": "2026-09-18T07:00:00+00:00",
+      "source": "Themeisle",
+      "summary": "How to Build a WooCommerce Print Shop Order Form With File Upload &nbsp;&nbsp; Themeisle",
+      "fingerprint": "f0ff4a617c8152996dfb93dbf33bbb1c8326e41fe5a140e7863ff9e6e1181fce",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "ShapedPlugin WordPress Pro Plugins Backdoored in Supply Chain Attack - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XX2ljY0syRlI1ZnJyemprVjdjQ0tUdjFIMEZWRmlOdml0OGFHSk45TXRVZmp0TU42N19UbENBamk2VGFlbjNJR1RQTGJxUHU2cnZ0cE9uSUxiZkFlNVJ5aEpLUzFfUDY3Z1Z3THV2N096dFB2OHM5OHJmV2dzUQ?oc=5",
+      "published_at": "2026-06-22T07:00:00+00:00",
+      "source": "The Hacker News",
+      "summary": "ShapedPlugin WordPress Pro Plugins Backdoored in Supply Chain Attack &nbsp;&nbsp; The Hacker News",
+      "fingerprint": "ea54486d3b95279a015490c0834971d10326955ac57b69c57183f320676f7567",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "ConvertKit Updates WordPress Plugin, Adds Members Only Content, Newsletter Feed, and Product Embeds - WP Tavern",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelE3YXlKajNtdWQzbkIxSXBEU3g2M0dzQ3MwSjloZjFoU0hUeEpEZ2NTczF3WlhrQlVtZjVaSDZWTlYyRVU4QU5LRzJFVEdrT3Y1QmN5VGdrcGtPb2JZeFo2NnpzMHloU0tGWkxOZFJkTGxzREtmdzF0S1Z0RGV1ZFBKWGNlWFBCN0dEQWhOUjJQbUpqRnJwRVZSVUlpNTdGOEVoNXZtTG9kbVFnSU1Vc1p0TXBlY0o3MFhONENoX1RkZ0NpSUpR?oc=5",
+      "published_at": "2023-08-07T07:00:00+00:00",
+      "source": "WP Tavern",
+      "summary": "ConvertKit Updates WordPress Plugin, Adds Members Only Content, Newsletter Feed, and Product Embeds &nbsp;&nbsp; WP Tavern",
+      "fingerprint": "3d4a08076936f00145c701dc3e29124fa62606a0ea1ecbc0e0a20eec7f0f7488",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Top 10 WordPress AI plugins compared - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kQTl6ZjEydTIyaTJqWVNlbTYzQXkxRGxxY3FLQkF5Qko4SzkxTGZISlItUW9iRzhScUU1ZDBtalJuR1c4V2VULXQ1U2RBWmxyWU8tQWU5dzhNeWt0bHBBRnUteWVodFdZQjJzQ1Y2bmZWZw?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "Top 10 WordPress AI plugins compared &nbsp;&nbsp; Hostinger",
+      "fingerprint": "20355d31fe08fc9fa19f012bf6b41532e90ea293171f9d421b88b7e6508d311f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "ShapedPlugin update flow hacked to infect WordPress sites - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpjOWJieENnWkNBOGNkMVA3ejhqN0hHbVV2SVZHWDVseWQ2bjBieHBMVHlLczJzZGw4bHl1TkJYa3F3LWJuZTVFTFBjNDNyVmNyR3pHdW9abUFQUWZEaDYzY19lVldLZTJVQUV4M25RdkNQbVRNdHRlaURJYnRibUFiSkJQclVGaGhnNXR5Z01QWWxiTDF0WVAyOVlyUE9uX010V0h2bELSAa4BQVVfeXFMUEJYVnFOaGpuZEI0M2VpeWtYSDk3cTZHb3FjOWlXa3BmSnl3U3hLZm5KaWs0TURDN3VWc3NHbGJPSnd2dWZCczZ5OVRFazVSOUdKa0hza1JUakpndFVPQ2lVUTJ1OGM3VVZlOXlhUUliNzZXVDdLNnFQdWo1cDg0Q0p4RnhMck12eExvaFRoZEt3UXVJWXlyV0sxS1daUTU1aXFJbklpbVBNdXpVUmN3?oc=5",
+      "published_at": "2026-06-18T07:00:00+00:00",
+      "source": "BleepingComputer",
+      "summary": "ShapedPlugin update flow hacked to infect WordPress sites &nbsp;&nbsp; BleepingComputer",
+      "fingerprint": "004e0861dab9ac25bb4ee9f4328d7e0aec33e856d1c755b4774edbdc6edb5996",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Why WooCommerce Slows Down (& How to Fix It With the Right Server Stack) - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2E0QWZPS3RTTjBIRC1nRGRaUllNbE9NeUs4SlM1MW5SMWJhUHk4cG9jZjBYTTV4VFZMa1Z6dGFRaC1qS3pDODdWdkxuTklWSDNzNy03d2ZnalI4aGUtV3FCSFVFamJsYkVuaU9EZEdYaFo2VHNENkZ3QU1pVERpY2JzbEk3VDVBQXdfa09QQk9LeFBCUEpzUkhkU3BUeTFqUHRYcEkyZHU2NEVhQjEzWDdzTXN0UGc?oc=5",
+      "published_at": "2025-08-29T07:00:00+00:00",
+      "source": "Search Engine Journal",
+      "summary": "Why WooCommerce Slows Down (& How to Fix It With the Right Server Stack) &nbsp;&nbsp; Search Engine Journal",
+      "fingerprint": "0f1324eee0d474980d4727e403769ed504ecde63c63bd1190449ccefdf906074",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "7 WooCommerce Inventory Management Plugins to Organize Your Store - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKYkluMC14WVZsTUZuMTNDQkliekxiZnl6eFVtdDZrckh6c05UdlpOcENxOXVJLVdGRjFfTXNJTVk4OXdSY1Z6d1JkNEY5dG1LUzZQMVVGMFlsWHpBRDNhQmNKOFNtYnI3NzA0VGRsTTVYY0U4SmF6SW5NS1M?oc=5",
+      "published_at": "2025-04-23T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "7 WooCommerce Inventory Management Plugins to Organize Your Store &nbsp;&nbsp; Hostinger",
+      "fingerprint": "75f0b4c06cc80473850c5c3792074630b182dd12e890066058b639a690519021",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "The 29 Best WooCommerce Plugins and Extensions to Consider in 2024 - Automattic",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmZiYm1DRjZXMUpzMWs1QVlZZHFUbW5CUEswb3Jic3NPejhnbmVxR0lEMGJMOWs0LVBpODRkTWtfUmxLZlBnR19VRXUxRG4yaUpmaDJ2dkRtYV9fYW96QVpKUjRoTm1UaXdvTnJPOUx2dzVUNHhwa2JsR29YUEJsNXdSOG9ETWp2?oc=5",
+      "published_at": "2024-10-03T07:00:00+00:00",
+      "source": "Automattic",
+      "summary": "The 29 Best WooCommerce Plugins and Extensions to Consider in 2024 &nbsp;&nbsp; Automattic",
+      "fingerprint": "df899487135bbabcf688ede66ea8f1e18d23a60e893fbda79298a1c75103f7a8",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Best cheap WooCommerce hosting in 2026 - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zREIzZmJaMUhzUDl5OW9SU05BZV9BTzhqeGF0V3Z4M3FkQl9QV0xRam14ZmNvN3dhVVVaVmRmY21wYVpkNVZsMUdVRGs3QWR6Q2dnTUJ5ZVdfMlRnTnZoelRObGRlMVdiZW41Vm9RZEZqaWtkbWd4NGhR?oc=5",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "source": "Cybernews",
+      "summary": "Best cheap WooCommerce hosting in 2026 &nbsp;&nbsp; Cybernews",
+      "fingerprint": "b32e62bacc75612fe4409011949a768903d26c8131b1affc281232717d289faf",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "The 10+ Best AI & Pro Web Design Tools for 2025 - SitePoint",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZjZGd1RNYndfdW1WZHUyQjE5VEFxSXFESy1qZTJNeG5qaGMzVVh5c1NFMVhJX2plUkd4Z25TWE1xWm1pQ19SeF9kUVB6RzBNZVdzX05JMXdjX1hzeEpN?oc=5",
+      "published_at": "2025-03-18T07:00:00+00:00",
+      "source": "SitePoint",
+      "summary": "The 10+ Best AI & Pro Web Design Tools for 2025 &nbsp;&nbsp; SitePoint",
+      "fingerprint": "a6fa83f590309865e70b2c74a97002031a31e27e498e1ef6b786593a225233ca",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Send a WooCommerce Newsletter - Brevo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NdDhTY3BLLWQ2ZGJfaFhfQUJhekRFZF9SNmJKVHFyamZaMHBjV0ZEcEc3UzFoNkZTUnp3T0ZEdjZCdnYtV0ctMW1ha1E2RTN5emZkVWdiOTZaUGJ2cWFHUDZpajBYN1U5WXhUM05VNTJwVm5QVEdJ?oc=5",
+      "published_at": "2024-01-25T08:00:00+00:00",
+      "source": "Brevo",
+      "summary": "How to Send a WooCommerce Newsletter &nbsp;&nbsp; Brevo",
+      "fingerprint": "a8512ee6f5abd09ee8952e5460c059c1199a4c1790e0c4b6a935ef359c669440",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Top 9 WordPress Themes To Use in 2025 - SitePoint",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FUHNpSTdaY2c3VW85WmFaekZ3NDhBeEc5aW8zeFZIaF9kTVJFWFA2VFlPMHVPTURLdldhWU96bHhJU0FDOGdNQWRuOTdpQk1RMXBTbF9iWE9MdHRyRmpIZFVhLWMyRzg?oc=5",
+      "published_at": "2025-04-17T07:00:00+00:00",
+      "source": "SitePoint",
+      "summary": "Top 9 WordPress Themes To Use in 2025 &nbsp;&nbsp; SitePoint",
+      "fingerprint": "19b72eda952ead61927e5f5f6681a6038116e17420de183d91fbe8ca6817a535",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "The 8 Best WooCommerce Newsletter Plugins (2026) - Brevo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbWlsaDlSZU5kVnNvNEtRbWlSU2daNnFHcHpObHhLVk5BMDZqUmdOZzlWdFJValNDMkVleEZ1ejVfN0ctQVI4V1U0Y2lRQTdRYm5kS0o5LXloSGYtdWFLUWRacVY5S2xkODJoXy1PVmE?oc=5",
+      "published_at": "2024-07-31T07:00:00+00:00",
+      "source": "Brevo",
+      "summary": "The 8 Best WooCommerce Newsletter Plugins (2026) &nbsp;&nbsp; Brevo",
+      "fingerprint": "903a1fdd5ead980f12760767094b427092ebc8fe8f06a9ddd4f110a289604a88",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce 8.3 Makes Cart, Checkout, and Order Confirmation Blocks Default on New Installations - WP Tavern",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS3c5ZGRhOTU1UEY3dFI5SWZuOGx6T0lPNWFxbmlORFJKNFRPNGRBVzR2bTVDSmVjZGVaOTF5NVNPMUVBVW5pX3FObWtKOHNaZVdVcDhobDdpVzRDQlYya1ZhMjJuYjdlQi03UTFHUHBSb2JnNExac0dWNzhuOXpSOGtFYmVVRC00aGpzZWhmTHEzTzNPUm05VWVLMUlZUW0wMXA1WDFfQTlFSE13NUZEVjBXbVRIb2dLMjh4UjZqLV9HYmg4cHc?oc=5",
+      "published_at": "2023-11-16T08:00:00+00:00",
+      "source": "WP Tavern",
+      "summary": "WooCommerce 8.3 Makes Cart, Checkout, and Order Confirmation Blocks Default on New Installations &nbsp;&nbsp; WP Tavern",
+      "fingerprint": "607618ba8e373dd2984af5db850f4d3e9611a933e1c8179bfcfff236177a9ce6",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How to use Hostinger AI Suite in WordPress - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkZEaUtxTjhCSlNOSzhWZEFXVGp5eVN1bE9iMWpFZkxrdDlKcHRTYlBKTDRYbXZUOERFenFEd1JONHZVNVc1Zm1XeHNrNXVTY09QNmRGVXZUbXA5QTQwaVJXY1NEUVVBWmJabWxiRl9BaVBtRkxuNG9XYzNHa1c1RDNhWDdGZ1FhVjV0SndMTTF4dlk?oc=5",
+      "published_at": "2023-06-15T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to use Hostinger AI Suite in WordPress &nbsp;&nbsp; Hostinger",
+      "fingerprint": "5c69bad9159cc92549e50ece4517375c0edb4bae9e66333aa0c7977fc20aa309",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to sell digital downloads with WooCommerce - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3lRWjRQU0NPX2V5dE9JWWd2aVZUeFlDdFduUVNNY2tMUmJzd1F2Y0M1Qi1UYWtaRjgtallRdDBfa3o4bWsyZEFaMllmUENCZ1ptY1c3c08xaHRmQnFIcXNvYmItXzh2Y2ZOOGV4bkc5RzNHWEdtVl85NkNLRDkyTlFIWQ?oc=5",
+      "published_at": "2025-05-07T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to sell digital downloads with WooCommerce &nbsp;&nbsp; Hostinger",
+      "fingerprint": "6733fdb9109ad7745f9ddd72f297187b84da51e7d5ef731bb73113bcde11fd0c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "15 Best Free WooCommerce Themes for Your Online Store - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bUdvajl5bi11Wm5VdXVrRTdkbHRMUlVDektqbE02SlhObENIWmZiY0J0TVZKbFZwZzY4TnFmWlI2R1lFMTl3UVlNbDJyM2JjTzZDbk1XX1VqbUJjRlBtekJsRDdxV3E3cFZUZTM5Wmk?oc=5",
+      "published_at": "2026-08-07T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "15 Best Free WooCommerce Themes for Your Online Store &nbsp;&nbsp; Hostinger",
+      "fingerprint": "e17d0af35ea937c822a08394e921ac5bd9c0be736727f27087e9ec350f5e3fce",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce Blocks 11.0.0 Adds Product Collection Block in Beta, 10.9.0 Integrates Product Button with the Interactivity API - WP Tavern",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmVucXA0bk9KSWx0RmRqbWI2OEd0VnJIa05EdVE4MFV6ZE9xWGExOUNNYTl0TFZBLTRSb01IWmRSanlIVmU0Q0t4by1raTliRFY2ZDFQNkFQMDZpeUFVVlZlUGN6MXFnVVZWRlA5N01OUHMzLU1zUzIzXzZCUHBzenFMcEhjY1FIc21xZ0JQWUNpT1NkME5QbzBjMkdUVWRMMmRtNDA3SWlNMWpJNEF5cGZvRkdhRGpEdEtYclRRR2EyQU5sUTR6TUNaeGtRajdINkY2RWhPUW5UMndnYldXVGZvQzctZDBIOHliWA?oc=5",
+      "published_at": "2023-09-05T07:00:00+00:00",
+      "source": "WP Tavern",
+      "summary": "WooCommerce Blocks 11.0.0 Adds Product Collection Block in Beta, 10.9.0 Integrates Product Button with the Interactivity API &nbsp;&nbsp; WP Tavern",
+      "fingerprint": "40d2835d3b11a37f7a6f3cca68a9061f69bd8741b9711769c4f6188ef09340a5",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Snapchat Taps WooCommerce to Attract SMB eCommerce Sellers - Influencer Marketing Hub",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80LTFIZU5EQ1VubGJVdFBzY0JHNUpDZkZ1Z0EydWE5S1NDMEc3MUw1RWx6bVJfbGxabXYzd3RicFdhOE5nZE5STDlVNGhDZ3ZRS0VhM0JoNU0wWm9HOXJNWVdVWUliRzN1ZEV4Vk84Uk1ia1BrODF3?oc=5",
+      "published_at": "2025-10-07T07:00:00+00:00",
+      "source": "Influencer Marketing Hub",
+      "summary": "Snapchat Taps WooCommerce to Attract SMB eCommerce Sellers &nbsp;&nbsp; Influencer Marketing Hub",
+      "fingerprint": "d1af584ba427679dcbb0efb393dab26016030d450ea215bdbd09c2a32d1dea3b",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Make a WooCommerce \"Thank You\" Page That Looks Great - Themeisle",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRlpUaEJFWU1HUnZKZ0pOWlBNRWRpbkpaMXpsUzFNYm5RVjgtcHhFMVEyZ21FWnhhWHNCb3pEbGF1RWZiMWx3VmpfRlJybEtwYXUxeW40V1pOc3BNTFFYRTdSQXk?oc=5",
+      "published_at": "2023-12-05T08:00:00+00:00",
+      "source": "Themeisle",
+      "summary": "How to Make a WooCommerce \"Thank You\" Page That Looks Great &nbsp;&nbsp; Themeisle",
+      "fingerprint": "b9395a9eeb3faa2bfb0aef076377dc0df92252f80f096389dc13c34418c428d6",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Use AI in WordPress: 10 Practical Uses - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTXBycExPVHlwZVQ1MlAyZHZiRVE0Ql9yQTl0c2RQUVljWmp4XzRpWG9faVJMVXcySUxUUlUwWUVTdjAwRTd0SGFyTWVONzdIa0IxV242YktOanl4cGx5NjQ0U05NRXM2WmdQM2hwbmY?oc=5",
+      "published_at": "2024-04-26T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to Use AI in WordPress: 10 Practical Uses &nbsp;&nbsp; Hostinger",
+      "fingerprint": "e3655ffe0170e634357fe5ddd6c7c0eca8a2fb5a79fa629709f635b19c706793",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "30 best free WordPress themes – a complete list 2026 - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HVnRUcWNCZVp3QTc2NDZWVlR6eG9aY3hqVUlKNVp1UzR6c05yVVlEVXRmclViQUVZNHZnbGE4NjhrSWVMcmM5V0hVTjkzaHZ4RzRnUnczUHNpbmVsSzhJVzdfMFBROVhMbkQzOGZ4cjYyXzRD?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "30 best free WordPress themes – a complete list 2026 &nbsp;&nbsp; Hostinger",
+      "fingerprint": "edef927022f42c7d04c397cf8c06da470b09d44e46644ee6326423eb7d7a37ae",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Create an Online Store With WordPress in 7 Steps Using WooCommerce - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUJ2SDNCYU1KcnByclRDNG90YzQ3UTc2R1g2ekJPQUp3ejQ2ZDd2MV9Ybm9NOFlBUkY0Y0RUQ0ZWeVRMMFExVkhrZHIzRkN1MGlGS1duQUlzd19ITGZhT0dzakh6eHNLQ3B4TUZMUk8yUF90VVBEUTdBLW5oTktKOGlsanVqOE5z?oc=5",
+      "published_at": "2024-02-05T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to Create an Online Store With WordPress in 7 Steps Using WooCommerce &nbsp;&nbsp; Hostinger",
+      "fingerprint": "32acb7abb2ed4ae47a258dd38ce1888a5a18f713767a3f36100397cd38a2e378",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "WooCommerce News and Updates - Adgully",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KOTdDdTZKOXRKcFpEbjNibUMydGZRNWZHd25PTWJuUHNTWFRROEd2Y3FrcEgtX1ZUZmVFcjJyZnNXR19WTTNYLQ?oc=5",
+      "published_at": "2026-12-11T06:00:48+00:00",
+      "source": "Adgully",
+      "summary": "WooCommerce News and Updates &nbsp;&nbsp; Adgully",
+      "fingerprint": "275dca979caf2cd88ef5ce9b0c99e481c2da44dbb6b320be617ed7366fecd7ba",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Set Up PayPal on WooCommerce with PayPal Identity Token - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPck5DOGRtcXQwOVBxUGkwOXZoVkVBU2ppUGFpeXBpZlI2QmNrNVJ4aFpVLVlsYWRzaktlRnZnNkFkWkNweXV1VjhqMlZGbHo5Vkl6NERTOGhnRkJRanoxVy11RW9NWHl1S29adFJrZkM0eXVQNksxbFRXTlNDd1hxNzROb0gyenY5cTNaUnltVXpBS25RRFE?oc=5",
+      "published_at": "2019-10-25T07:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to Set Up PayPal on WooCommerce with PayPal Identity Token &nbsp;&nbsp; Hostinger",
+      "fingerprint": "ad277056852d379766c2468f923c35d0f829721611f91929b8e4a228f9c0b6a7",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to Update PHP in WordPress + Safe Upgrading Tips - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVjRVbG1wR2JFOTZjbG1icS1iUTB5MTY2dVJfSnpYRkJiXzRqWWo3OHBvM0FWbHZIenFhVFo3bkRDSEV1Sk0wXzB0U09pMFlKLWMxVENlSkNsRWhRWWlzWC1KRkc0aEpRVWR2VVRiT1lQdG5RTnc?oc=5",
+      "published_at": "2023-02-07T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "How to Update PHP in WordPress + Safe Upgrading Tips &nbsp;&nbsp; Hostinger",
+      "fingerprint": "6fb2eec54220b04ce93d43e6c815d08deb5e4e85594dad8711777e633bb82e8c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Submit Your Product Feed to ChatGPT and OpenAI - SEO.ai",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyQjlQOVlaYjM1cXVKeld4eFBjaTVVX2dwQjFwaXVQNHZycm9zY3RVMld3N1lDU0xxRWc1SkgwdER4U0lKR25FWWwyVGpfNUFyd0JVbDNkVlMzd192ZGZscFVqRmVlUUNCeU9McTBTQzAxYmpE?oc=5",
+      "published_at": "2025-10-02T07:00:00+00:00",
+      "source": "SEO.ai",
+      "summary": "Submit Your Product Feed to ChatGPT and OpenAI &nbsp;&nbsp; SEO.ai",
+      "fingerprint": "8e580e3a135136658a099de47877fa792d2b0f0325e3dde2148d28adf50a6e46",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How To Seamlessly Integrate WooCommerce With Shiprocket: A Comprehensive Guide - Shiprocket",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSldvY2Z5bFJudDZuakhvblZpbkpNV3QxeV9VS1Q5SHp2Q3lJcjJhUlBhTjlfRHJ3b2IwNktpcjlPc3JJOVpfZUFXN3Y5TXUxQkZnTzZ5LThrU2htQUExZVYzdjNsTWEzcnE2MFlvZUhxRGZiclFaaXFNUzVSdUNWOVh1WVPSAYoBQVVfeXFMTzNSTXdwNE1KQVlYRjZjSlg1MXB2ZkYxclRUbnk3OFNUMkdmQTdfRm9WZThwU1A0WDF0ZXZqV3RYM18xdkk0ZVA3d1JIUndVbFNqUDd4YjFxUV9KOXpMYWk4N3N3OXo2cUpSbW04MVhkQkpOT0lyc2VCMDdoWEVwYV9oUTd3dXctd0tn?oc=5",
+      "published_at": "2017-01-20T08:00:00+00:00",
+      "source": "Shiprocket",
+      "summary": "How To Seamlessly Integrate WooCommerce With Shiprocket: A Comprehensive Guide &nbsp;&nbsp; Shiprocket",
+      "fingerprint": "22777b53ddac6ab41b5ada02e435adf78f5c5342db064e8edc1e8e5caa248691",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Forbes Girişim 50 Listesi: Zirve finteklerin, mobil oyun şirketleri yakın takipte - Forbes Türkiye",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKZnNHSDlXVUhqTkJZY0NKTHoySVdlRFF4TGhQcU00WkdmcnJsNkxZMm5kSGh0RXQtNV9JVTNnRDBvSExQV2VzT0I3bmVFZGI4bk9MeG9Iemt0SElRdVh4ZQ?oc=5",
+      "published_at": "2025-02-01T08:00:00+00:00",
+      "source": "Forbes Türkiye",
+      "summary": "Forbes Girişim 50 Listesi: Zirve finteklerin, mobil oyun şirketleri yakın takipte &nbsp;&nbsp; Forbes Türkiye",
+      "fingerprint": "71e024904b227e976930664136ce25f3de7a49936dde5595058dcc5dbcd97260",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Sohbet içi e-ticaret platformu Helorobo, aynı alanda faaliyet gösteren Shopishi ile birleşti - egirişim",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLWRzak8xRHoxNWRqM3NINVUxVUl4ZVNCMU5mSXJtMGNadjJLaHc0TUhHNnBmdENDaDNmUm55RG1xNTdRalZmUFU5TzBZcGNOZ3l1REVpUDNMLWFlY2xINzBFcElOWkZGbFU3d2FEN2NIaW5PcG1wbVgzTUZMVmdKY255UUhybjJWZTE5VzdaZG1XODFSd0xiUXJycFJzbUxkSzk2dnFjWkVsR19JLTB6LThOUXN2STVJZ0tlVklLZmRRZw?oc=5",
+      "published_at": "2022-09-21T07:00:00+00:00",
+      "source": "egirişim",
+      "summary": "Sohbet içi e-ticaret platformu Helorobo, aynı alanda faaliyet gösteren Shopishi ile birleşti &nbsp;&nbsp; egirişim",
+      "fingerprint": "cc6e50c790aa30499b2031e10e509b06752b5fc63930f1d009534edfbd407c2f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "13 best ecommerce platforms in 2026: In-depth comparison - Hostinger",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JWk5PVmVheVlhVzJwdm9kZGxrNzkzYUZ2Q1dia0U3RDhib1ZINGFPY1RTSW9Na0FmYzc2ZWZrRFBCV3ZRbzNhR0lUYzYwQ19kWVdKZ1l6WGdvMml1dDBFUEM1VkJyTGlndzdwR0RiY1daZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Hostinger",
+      "summary": "13 best ecommerce platforms in 2026: In-depth comparison &nbsp;&nbsp; Hostinger",
+      "fingerprint": "dfba1e754a4e3d41ffdde08e4dbf839833d89df129e3bcbd9808f5e5e50a503e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "New Ecommerce Tools: April 15, 2026 - Practical Ecommerce",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbnJ3R0NGN2M5dFlZUVVicVQtUlYzbmNMLUpJMExRQkswOVlFRHo3Ul85dlBYMmJqU0FNWTNKVDhfWG1OaEd3RFNhV3JfTTA1Ym1VcmJqQl8tMzU2QWlCWEZQaGdwOW9Db3hObjRROHBHUExVbXg4?oc=5",
+      "published_at": "2026-04-15T07:00:00+00:00",
+      "source": "Practical Ecommerce",
+      "summary": "New Ecommerce Tools: April 15, 2026 &nbsp;&nbsp; Practical Ecommerce",
+      "fingerprint": "d8580f46d85cfe8ee2e3e4cddc676459ca53ac08a543d500e42ea10f79fb939f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google launches Universal Cart across Search and Gemini for easier shopping - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXQ4QzZaSmlqLUxFUjNycUFOekxHblhPRVo2allKZ1VPU3ZPSzRkVFY4RXdYLXVFc3duOGxjRmtNYmREVTZEVzJBdkRWTWpmRnpjM0J2UHVDM1lzRnlPZWl2VWhjYjhMUDBFcmpCTmFVbE5kM3pUeWVTYmQyakRVTG1YZmtpbFFOLXBIRFlYbHQ4Sm56QlRac3B1OHNYNldnSHlBR01WNXFaYVloUGcwaA?oc=5",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Google launches Universal Cart across Search and Gemini for easier shopping &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "49311d286ab06065fccf7fdb119ba77e0bd00d61525b2a94c19f77e7e9b22d20",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Dropship - Ecommerce Product Research Software - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1leV9MSzBEZHc3QmlEekxiVF8yWEFDbXBYVjFkck1nVFN6eTVQMUpkak9ZdjlLRnhvZGRDREQ5eTRodw?oc=5",
+      "published_at": "2026-10-23T07:00:00+00:00",
+      "source": "yespress.io",
+      "summary": "Dropship - Ecommerce Product Research Software &nbsp;&nbsp; yespress.io",
+      "fingerprint": "0321420bd5cf3032d881fb11878262fd0467213afc6e524791bf7240a5ff0b49",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Klaviyo acquires AI startup Agency, expands AI agents - SaasRise",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVpCSmVpQVJVTllVMzVqLV9BWExYUFBwOUwxejlGelozZmFNUDNSdHBMVUU2R0NiUTBCQXdIc0p4d1ViN1V5M0hhQ1JOS1lOdElTLTNrRlB3Tl9iS21UOWtGdWxldnVkV2psU1NwTjZUY0Q2bTVxUVB4SkxfUFJzTHdOeVpjU2NzM3N5TV9QNlloUDIwc2RkSC1RdU9NcTVSQXNEVlUzVldwUV9ZdlRfRnZvMGdXdEdPRVFBRC10cXJ0LU84dXBtd1VFMllOQnU1eE5odUtsLTNIS1ZYemc?oc=5",
+      "published_at": "2026-08-05T07:00:00+00:00",
+      "source": "SaasRise",
+      "summary": "Klaviyo acquires AI startup Agency, expands AI agents &nbsp;&nbsp; SaasRise",
+      "fingerprint": "5071573b8b4a9158ef78f0c6801e84daf878f3d8b8db52d4194ab6dfda20c19c",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Shopify launches Canvas AI workspace for store design - Australia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWklvT1RDUHMtN1JUWjFCSjlfTXBkVmZEVkJFZ3BJTWNZeXZrMDB3QmVuQzc0dzZYendYaHRLY0FlNGU3SUoxT00tTU9xM1JPVGhZaFRDSWtUWl9IalpoeldqSGdiN0NCVVY3LW1iY1BuZGZab1JZQ0tRSV9yU2dudDV3UmFZVWJDTXJ3X3pNNURyZw?oc=5",
+      "published_at": "2026-10-02T07:00:00+00:00",
+      "source": "Australia",
+      "summary": "Shopify launches Canvas AI workspace for store design &nbsp;&nbsp; Australia",
+      "fingerprint": "942cd19aba9c02ed9baf76177dabdfba8f0fc3121fedbf57f8bb38a4f5b4e6db",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Marmeto to build SaaS products for commerce businesses - ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUlTZi10VUo2SEdQU3V6THNVNGIzYzUyV0xraGZQU1pEeTVTbVlfd016Umk4YXUtdGRDdjQwcTI1aWk1QkhPOV9KSVNnYjZ4WlVtVDdKS2hrWFFhbVZTNFNIcmFLNWROOVlPSGdxakpiNXYzSW02ME9zSHBmdzZhRmhtaGRlTkU0LVo0RmlaVVFWbWt2dzAtNzJKaE1JelIzRXFYZEFfcTBIV3VJTGoyNnItelNwQUNOV2F2T2xFREVxRnJ5MXpNazQtMlZzaknSAdQBQVVfeXFMTTJZTEpVR3pyQmpvczI5Rl91YW1xazdsSVo2aEgtZkVsZ3BhXzVVWXAtajc2M0oxallZT3hyb2pHMktCSklXeUNoQ2hMcHJPOWNZalplcm1iS0V0TmlWcFM5bXRNY24zangxMHRST2ExTXVhcXpoa3lIdDR3UUJ4MDNnUXRGd29EZzVXS3dJZkRNd3ZSWlhyb2hYN1hmeTlfT1pJUGdfdDVsUFZRbGhfXzJxbXRYQkFDcmZnVWhDc1lybUs2NXhJOVZ6d0w4RnBfUWZ3Vl8?oc=5",
+      "published_at": "2026-03-13T07:00:00+00:00",
+      "source": "ET CIO",
+      "summary": "Marmeto to build SaaS products for commerce businesses &nbsp;&nbsp; ET CIO",
+      "fingerprint": "0b2428e2bf0038c3b6945644004e215f47532458bf5dcf61e28bb2b5808cd707",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "28 Profitable Tech Business Ideas to Launch in 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkNnpBbG9hZTVZVERHWFZoeVZnaFdpX1NZU3Iwc2Q4VUU3dzUyMjVTM3lMSUdQMlFCQm9icHh1aFlFVjNLdWVQYk8zOXpzVDdSRW1vZHJrLTJwMGx2N0p1bA?oc=5",
+      "published_at": "2026-04-16T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "28 Profitable Tech Business Ideas to Launch in 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "9c891a44a5350dfbed552867e0ecb3c0751bb324781d262e190ead5dce737170",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Yoco empowers small businesses with major platform update and first AI agent - Daily Maverick",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS3plR2ZuV3VveUlieG9ndk9Bc2NLSVZ5NjVkTEdPdVYtQVNXYTI5Y2VwM3J3SUJtOXZUSUM1Wi1IZTY0UUNJT3ZhdkJ1d2F6U3hKdkhHQXB6Zkt5cF9oQV8wNEVfeGRZUzdMcmxHQTdOT1o0OVo3UlhIcFJHNjVzTDZjYmtnWXZpeUo2dE9nTEtKZFFKejZHclM5THFnaEVwUmxmZnJtM1lRNU5TQy14ZUFQaDJqUW13cWp3bzJwZzhsV1dVclhR?oc=5",
+      "published_at": "2026-06-18T07:00:00+00:00",
+      "source": "Daily Maverick",
+      "summary": "Yoco empowers small businesses with major platform update and first AI agent &nbsp;&nbsp; Daily Maverick",
+      "fingerprint": "79deab28dfba4dde99bc1830d23c77892c2b4623ea832452075e8829c2fbda2d",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Google launches AI Performance Insights and Conversational Attributes in Merchant Center - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHZRV19jMExUQnoxbFNLSldPNHNnUXBnTnVwNFZqZXVEakJPNUFWVEFYRFB0bHdady0zMk5TQ2hzX2NNZXBWZ0RoT2dGUU9XOXd1dC15SnltZ1V6XzMtUEZGQ1NscTR1Z3JxMUVwNTRLMUllWUw2cjdjTUxCeHhncm5IczE0Y0pMUVpMQnBndWRjUjJmMGt1blExWUZhRjM2N3lMVFZwM0NWQVRsVjU3c0xiM3pYS2Vmb2hIb2tlczg0UQ?oc=5",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Google launches AI Performance Insights and Conversational Attributes in Merchant Center &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "bc163d708a54329343bba1b94ab694652895c41f2ab4288830f84f9473c469ef",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "real-world gen AI use cases from the world's leading organizations - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFZzcHc0ckFXSnFSMkVKZ3JyZmdlWmZpOGpOOFJWZUszN1dsaFl5MndRVWloX0Y3ZjRRanhhYTlqTGlLVjQwazVvQ2dyMlAwQU1SR3ZHSmxXYUlCSTZjblV0THNEaVlTM21XMGdwc0xYcnRyWUdZcFBmZHdIWXdfLWxRWUpnVm95WW9WLVZWcVFKMzU0RHdXR3ZKRQ?oc=5",
+      "published_at": "2026-04-22T07:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "real-world gen AI use cases from the world's leading organizations &nbsp;&nbsp; Google Cloud",
+      "fingerprint": "472871897cc838b852779cf8c31f8460f92347342976f24611021efc7bbe23da",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Nudge raises $1.1M pre‑seed round led by s16vc - SaasRise",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUw2ZkNGbm5EeVNKZUFhYVVUZWluMkdpeEFXQWFXNXdwUDZKNGNRenNTWkhycy1BTFhHbG9EUlRORENxRE40T3BXLXhtbHZyUHJIRW5hMHdHSUVDX2FHVG1DWXVjbkhDV3RlWlg0UkthSFJRRWNJQ0JwVWJxREpldlREQmtKU2MwZlFRSk1zZ3ByZE5hNllDR3JVc3hHWEpqMXF3UmlYOFplckUxX3c?oc=5",
+      "published_at": "2026-07-03T07:00:00+00:00",
+      "source": "SaasRise",
+      "summary": "Nudge raises $1.1M pre‑seed round led by s16vc &nbsp;&nbsp; SaasRise",
+      "fingerprint": "45a38a99c9911021aaee50c4de9476eb1d626905918e05c1c9f714dbf3e7f1db",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How to make your e-commerce product visible to AI agents? Use this new system trusted by L’Oréal, Unilever, Mars & Beiersdorf - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkVPdVZxYm5CT3IwV05pTmRrRFMxNTJQcWlnNmtydWZVc0dJQmhUcV9nLVZqbERON0l1Y2RpODRwaGhNMFlPanFLZjNKTkV6QmVTQ0JOZEJNVmFSR2stVGZyYkVscE9hWG9FNVdjT3RkbFFBQ2xacDAyZ1d3aktmaE9yc0VPSXQ1enU4NU0tNU5Gc0tqclM4MVVJVFFoWjlyRGY4a2pac29MbUo5NnQtWlhhQTVwdw?oc=5",
+      "published_at": "2026-03-09T07:00:00+00:00",
+      "source": "VentureBeat",
+      "summary": "How to make your e-commerce product visible to AI agents? Use this new system trusted by L’Oréal, Unilever, Mars & Beiersdorf &nbsp;&nbsp; VentureBeat",
+      "fingerprint": "9d3ef47413989ffbffae4f48a3f1cc09d60668801d6b897da7dd67c24f9c1589",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "How Shopify Is Turning AI Into a Merchant Advantage - The AI Economy | Ken Yeung",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMEhxOFVwcUtsdWpCbHJaem95NnBKb0c0RmJuT2I2ZjZLd3h2aG55OTItUnhjVll1YkR3VGlkU3BQSk9nUTFFalVtYWY3Vy10bkFXMWxuUmx5bi1sOHJzZWZlRjI1Z2F0d0RVLXFTNE04QzluY1ZYcDdtbWdkZU9kNU5ObWV4T2s?oc=5",
+      "published_at": "2025-12-10T08:00:00+00:00",
+      "source": "The AI Economy | Ken Yeung",
+      "summary": "How Shopify Is Turning AI Into a Merchant Advantage &nbsp;&nbsp; The AI Economy | Ken Yeung",
+      "fingerprint": "ada113d91b383feaf1460c57033028b067e64576d3de811ffde4d9946275cd60",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "MerchantPro and NETOPIA Payments launch AI Checkout with One Click Payment. Local eCommerce enters the era of agentic payments. - Romania Insider",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkd2Ylg4RzUteGJlazQxNVRrNXlkaEhSSlM0SDJIVjYtV3BCRHktSkJ4SnBjcjJxVmxCNE02MnJCWXlOaGZqQ21NVEZhc1J3YXBCOHNOOGlSMmlpUWNoQUZhTnc5Zm9vR18tQlZUZzNPSTZ1Ti1aTFVNWFB2OG44ZkFJY0llWEpCRUtvdENRWWZ4ajVsV3VNYlhDNnIybUllc0NiOExLZ3EycTE3WGZzVkowV3JpRGtKR1JNczdReUMyNWJiZjMwV1puZXcxY0swRjlJ?oc=5",
+      "published_at": "2025-12-09T08:00:00+00:00",
+      "source": "Romania Insider",
+      "summary": "MerchantPro and NETOPIA Payments launch AI Checkout with One Click Payment. Local eCommerce enters the era of agentic payments. &nbsp;&nbsp; Romania Insider",
+      "fingerprint": "f6ceeda16df80047f116822ed480ea8089b35f99566eb96964b2cce35951eb37",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Saahil Goel - Co-founder & CEO, Shiprocket - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nS0FKSjc0MGgzZHVrM2hjUGt2RTZ0ZGZwOUM3c3BmeTdWcE5KeHdSSTEwZUFCSTRyY19lQk9fUWFsUDNJSGc?oc=5",
+      "published_at": "2026-10-08T01:51:59+00:00",
+      "source": "yespress.io",
+      "summary": "Saahil Goel - Co-founder & CEO, Shiprocket &nbsp;&nbsp; yespress.io",
+      "fingerprint": "e192f6d4957dc8f716c5f0cbae5c1b2d22a36a7abca53ba7f766bf8cda826b48",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify says AI traffic is up 7x since January, AI-driven orders are up 11x - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUV2Q3lMR2NhdmJyRF9jUGNxWi1NcVdpck11RmVTbXQ3THhDTnB3Z3diYUplazRFQUpkbDFXMkg1U29yNGFoQUFHOEg3cF9BeDJfQVotTm02Njc1VkNRZUVucDNYR3dxRGRWa0RPV1BsSlpxdGN4RWNudjB2cWdZZy02SFBRN2NlQ1dEUkp4RTJRVHJodzVGNWtraVVrMWlSUEZZdjJmM3BJWTVTN1E?oc=5",
+      "published_at": "2025-11-04T08:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Shopify says AI traffic is up 7x since January, AI-driven orders are up 11x &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "c6dd4be003d2edf37f00e9f9058468e52e594c535a2de78d031863d197a0456e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google expands Universal Commerce Protocol and launches new agentic shopping tools - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmNGazl3a2VMcnRsZmNvRTFLdmpCb0VlaW9DMjRyejVGeEhpeFMtejBBR1ZGcHM4YmFVU0k3YUV1ajlMVUs0eGVXUVNQOWp1N3pKMkwzM1NfVzF1ZUVkQ2lHY2pQZGEtY1U5X0FudVdtcm95d3VxMzhXYktTc0FxV1VOSHg5STRhblowTUo5dUZqWUk3ZDV6eTJ1QjhQTFdVRVJMR2gzRkhXSGUyczdDY1Q0NE9tSkJiRVE?oc=5",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Google expands Universal Commerce Protocol and launches new agentic shopping tools &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "930d2006b52873d8d824dfaf5e9e4975d8532bb1ea9bedd98436ce9110244bfb",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "AI Use-Case Compass — Retail & E-Commerce: Personalization at Planet Scale - Medium",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXRPaW1GcFlUWFEtaWNndkp2OW1fRjZHMTNZc1kzeU9BQmRPNUMyWnA4ZkVLMnVaek02WUgxZy1qVkxKZ3d0X29SVlA4UzNyVmdMZ0NZRlBaNi1nZjhzdURJbi1TR0lHeXE2cFd2aS1CX3V0emNnNk1ob3B0NDJ2SHRMNkxLekt1Ry1tX2tyejc3V3liMlEtT2QteWRLSFlfYlNQaWhIX3ZHUUlmVUg4dUU4SGU?oc=5",
+      "published_at": "2025-06-05T07:00:00+00:00",
+      "source": "Medium",
+      "summary": "AI Use-Case Compass — Retail & E-Commerce: Personalization at Planet Scale &nbsp;&nbsp; Medium",
+      "fingerprint": "557946c8b0b552226d0e42f79784baf49ecaeff4e7effbfb628d5021457f1eaf",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Instant - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE93S09ycGZuNUlKTUNqTGFDODRoSUY1TktMNV9qeWZiV2l6SkpSSXdzNEtYaXozLWdHdDB5T0MtdkQ?oc=5",
+      "published_at": "2026-08-04T02:22:13+00:00",
+      "source": "yespress.io",
+      "summary": "Instant &nbsp;&nbsp; yespress.io",
+      "fingerprint": "2a2bd9edb774c8045c139a171b79c477b77f5a5d59c21fe2613817eeaeedcec5",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AJ Orbach - Co-founder and CEO, Triple Whale - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5adXBiNjBpLXdKYzVnWGVIUXpSUTFvM2E1VExqb1k2RExlZjRSSkVua2R1Z1hoUkVSbFQ5TmY5ZUNVZlU?oc=5",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "source": "yespress.io",
+      "summary": "AJ Orbach - Co-founder and CEO, Triple Whale &nbsp;&nbsp; yespress.io",
+      "fingerprint": "6cd8dcc54f0a27a38dac6cdd17623ce68412dba98110c7db72d3d9ff90f3dd0e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Steve Rahimi - The Operator Automating E-Commerce's Back Office - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6V0NGc3JuLWxaSHJPcjI1amNRcnpCSEVOV2Nwc3hYMGY3bTZDcEZxbjZkNFo2T1VZYWpxNWdRRXczTGI4a0FJ?oc=5",
+      "published_at": "2026-07-31T14:35:24+00:00",
+      "source": "yespress.io",
+      "summary": "Steve Rahimi - The Operator Automating E-Commerce's Back Office &nbsp;&nbsp; yespress.io",
+      "fingerprint": "95cd7f8ffeae6615efbe44067d5712b37a26b7840e899f1a6ec7b96fe7dfa4eb",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Small Merchants Gain Popularity in Bigger Markets - Indian Retailer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWstTks3M2tpbzhseDlobzVJR2dCRjAtU3l0VlpZY0lVSUZTSnN0NUNiZVd5bmxMekR3Qm9fVGVWRFRxYlJ1N2dsLU04TFJDeHBmdUZ6V08wRnBhM2VWLWs5OG82SURDc0h3am5VTUJ4bHpMSExnZmpVb3RUX0VHVTZhdTVwMFUxNjlkT0ljOUlSZGxNVWFRdWlEeHJsN2IwNDF3VkxLLXY2TWFjZU5v?oc=5",
+      "published_at": "2026-04-07T23:46:06+00:00",
+      "source": "Indian Retailer",
+      "summary": "Small Merchants Gain Popularity in Bigger Markets &nbsp;&nbsp; Indian Retailer",
+      "fingerprint": "fdbea3d287c3935440792ab1be336537caf672f2a8afe63ccbb3b8ab334fc99a",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Walmart Data Ventures - First-Party Retail Intelligence - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByVFdZMkdob0EtWDQwckhWRGlxa3pmTTdDQTYwMzRkNXo2MG5NY2NwRGxsWEVlMERxU2x4WHBBS3RNZGlBalBQX0tVdG5wU3ZCb3Zr?oc=5",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "source": "yespress.io",
+      "summary": "Walmart Data Ventures - First-Party Retail Intelligence &nbsp;&nbsp; yespress.io",
+      "fingerprint": "cbc2948be675ba7384484fc46ceb4af3e64919180d4a657f93ebaa33c8eb45ae",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google launches Ask Advisor across Ads, Analytics and Merchant Center - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0tONzNpcUNKcHBjNU9Xa1lCU3luNmMzbE41SnlKU1FSTnFVcmszLUtoYXlsNUV1OUwzQ29zcWhXZFYtSllXTGxYbnBYVHU0Nnk2cnRGbml0VXdpZFo0SXJLNUluZDMtYUlxXzFPaDhqcjJyc2N3c1BOMmhQN2liUDlGdElpb01zMVRmU3ZfMjhrZTI4dmw2ZjZvcW1JZUx2eHgyV3hZVQ?oc=5",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "Search Engine Land",
+      "summary": "Google launches Ask Advisor across Ads, Analytics and Merchant Center &nbsp;&nbsp; Search Engine Land",
+      "fingerprint": "87421ef0d96157cb5faff77f55aa10ca062c0e6dfa74b8bf128ac55929f6424b",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Korea Credit Data - Software for Korean Merchants - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9POWNWdTR3TE5yQlV1TUR3Ul9pam5hcmx3NnkwcUJOV21wSlVTcVY1bWxWZ3lJSjMzakhOUXNMRHAxUkhOUXVZbnRSbVFqQQ?oc=5",
+      "published_at": "2026-11-16T12:19:04+00:00",
+      "source": "yespress.io",
+      "summary": "Korea Credit Data - Software for Korean Merchants &nbsp;&nbsp; yespress.io",
+      "fingerprint": "0861ac96de3bea01464d874c79f7e780fa3e8609ff88752fe38c926bf362853f",
+      "category": "Merchant Deneyimi",
+      "priority": "Orta"
+    },
+    {
+      "title": "Hansen Han - Founder and CEO, iBoxPay / iBOXAI - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GQ2pRejdaajJtTmhvTEZDdkhmRUFEWk9KWTFUWE1VU3kwVF9SVG5TdFpzY3ladVpQM1YzVE9IVmZBZklR?oc=5",
+      "published_at": "2026-10-08T01:23:52+00:00",
+      "source": "yespress.io",
+      "summary": "Hansen Han - Founder and CEO, iBoxPay / iBOXAI &nbsp;&nbsp; yespress.io",
+      "fingerprint": "1f76cc7d10f76e79c85dd11cffaf0d6a61aabe3b3d5c0ab4210c4cb9f9ad5415",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Omniconvert - Customer Value and Experimentation - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLUDVCbDh4YlZfeUpPQlhJd1p1N1pKN0I5UGVmZjhyWG9NS0dEam9teTNwTTB4WjIzdnVMdkhvTk5uSjRENlE?oc=5",
+      "published_at": "2026-10-03T07:00:00+00:00",
+      "source": "yespress.io",
+      "summary": "Omniconvert - Customer Value and Experimentation &nbsp;&nbsp; yespress.io",
+      "fingerprint": "850c82f43976044cdaf544fb5e07fdfbc9380eb992c1e1eacb8d63ae9c6fc75b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google reveals it has no plans to monetize its AI try-on feature - glossy.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVlwSWo5Z0JoaTZ0WVFmUXAtVjJpOGFBVTFDUmJLNUtNU09MV3otODZzelhvMTM4VGRGa2d2NkFsU3J6WlM2QTlfbnRVcXVpdk80WFBkZFgwU3F6RWlrNUZwVExvZ0U5UGxFa2lYS0Z0S29zWHFkMVI1aHNmblRqamlYS3JHYXBsTkd4UWhFLXN4SHpjb0JLMTFzUQ?oc=5",
+      "published_at": "2023-06-16T07:00:00+00:00",
+      "source": "glossy.co",
+      "summary": "Google reveals it has no plans to monetize its AI try-on feature &nbsp;&nbsp; glossy.co",
+      "fingerprint": "4946af45fdc891136e8ff42a7b8e63a6b440255722996d14311c7700f06a4816",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce Product Releases: February 1, 2023 - Practical Ecommerce",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkp2Qk05azhxY0JpT3BVTmxqRHlrLUVyODBaVDBTMzJyeE5PVVdEdEFkX2ljbFVHdnFBcDN3MWcwejhScjFmT0t1eW9nX25jU3Nzc3hVNFl5RTBGaVdSS3prMGRMZzlYVDBHcFV2TndRQUwweFQ1ckhJQmg0RVAtQVNhcw?oc=5",
+      "published_at": "2023-02-01T08:00:00+00:00",
+      "source": "Practical Ecommerce",
+      "summary": "Ecommerce Product Releases: February 1, 2023 &nbsp;&nbsp; Practical Ecommerce",
+      "fingerprint": "43cee435b21b6eb351ebbb7f73f468c4a8c93c77c12a71c57ede2e6ea760c170",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Stay Ai’s tech helps Shopify brands get customers to make that second purchase - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS25BRlI2VkVqU29oYmNCRWxhOXMzOTVZN1JuYnhQNWhLRUhMaS00Z0NEcFp3RV9QOVhqWG01WVdnVVV1RmpnQzUtbEx1dEVnOVlFLWNBWVU5V1M3NXdQTENnOHB4cThQb2N5azFaTlFaM0lVRmtVODFwdkNQZGlGZ1NR?oc=5",
+      "published_at": "2023-07-25T07:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Stay Ai’s tech helps Shopify brands get customers to make that second purchase &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "d2836762d44df87d3e0fc6e0a091c2e1a027f6a6f632a757777fdaa634f89305",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Coinbase Launches Stablecoin Payments Platform for B2B - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmxGbVJNU2FtMVJmUUEwLTRKR1JidlJIaW9LS2V4Q215UWhOT0J0RkJJVlBWQUg4bzJjQ3BTS2pFRV9wZmpuN1Q3UDY0di1iYV93aEdjV1JhNlIwa0hXYlMxa2J2d2FZb09xcEo0TzZEOThyTFNVa0h1NEdJek9udWNtNjBfQUhmXzBXOFJaU3E4LVlLRGhKLXZ3?oc=5",
+      "published_at": "2025-10-16T07:00:00+00:00",
+      "source": "PYMNTS.com",
+      "summary": "Coinbase Launches Stablecoin Payments Platform for B2B &nbsp;&nbsp; PYMNTS.com",
+      "fingerprint": "cde0c4373b33058ac761f6c49fac3b7d52512c9c5164d9a844c2b08ada03f4f2",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Top 8 Claude Skills for Entrepreneurs, Startup Founders, and Solopreneurs - Snyk",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbW9udVNrSDdoMHRoTU9FdnJlVWJhR1dzYXByb0d2enFoOTB0M1NZTVJPb05UdVhNZVI2N1hzd2t5Q3NhT0VFSzdudkt2NUJjTzJIc2ZiTzVQeUFlWGU1UXJXSExhNFNRTkF4ZnZRYVFqLUhVbFNMNzRndWlLVGhtZldHczVfNGJvN2VVUktlU1hTMXc?oc=5",
+      "published_at": "2026-03-18T21:08:19+00:00",
+      "source": "Snyk",
+      "summary": "Top 8 Claude Skills for Entrepreneurs, Startup Founders, and Solopreneurs &nbsp;&nbsp; Snyk",
+      "fingerprint": "8a81a90a0edd501c6d8ed8cbd96903cebd6554c2f2c4b32b99e4221d5f7f231c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "ChatGPT adds in-app shopping, potentially changing how Aussies shop online - SmartCompany",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dpalVfRTZvaC1PNERMT1hiVTFPMXRBTDItS3REMHJnZkZPQTAyd0N6NWVZZzVFeVlRWWg5Q19rLTAzSW1weklreW9XZFprUVRSZkVKaEVUdk0tNnVnSGlKM0JTRmJuRTd0SGtnLWJvTXBQd0lWSzRaUlhFS0hEc254bFAxWmhCbHl3V3ZyTHF5Zk1OOVRLS3VCc3liSkNTRVEwakhyV3AyNUZIYWZF?oc=5",
+      "published_at": "2025-09-30T07:00:00+00:00",
+      "source": "SmartCompany",
+      "summary": "ChatGPT adds in-app shopping, potentially changing how Aussies shop online &nbsp;&nbsp; SmartCompany",
+      "fingerprint": "663663546407a83b6de3c4d41fe691c19cee41d81194f8a51e49779ad724ef53",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Rebuy is out to change the customer buying experience, one personalization at a time - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5RkU5QW9NNTZHNVI5akY2a0EyTTFQQzZMRWJlTUtqZVdEbWlCMUVOZzE3aVFNYXdWWkZ0cjExSG1OeDNTWGF1UDZTamMzT1RReFFBcWhkdENHa2xra2JENnZHQTlMbmJSMFVCR1d1LXpHWlViaTdMRnplN0h1eW8?oc=5",
+      "published_at": "2023-02-24T08:00:00+00:00",
+      "source": "TechCrunch",
+      "summary": "Rebuy is out to change the customer buying experience, one personalization at a time &nbsp;&nbsp; TechCrunch",
+      "fingerprint": "6fda0bd474330adab000efb127d460546caebfab1de21089bbe25cc697e3eb49",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Best SaaS Ecommerce Platforms: 2026 Buyer's Guide - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ncGxkSFpNeDRnZWZmTWdJcEstSXFlMHZlMG9lNWp1QTc3SXNHdlNGUG11eC1hYU9JYl9Gc3FpeG1nWWRrQTd6MlZYcDIyY085M1RFeU53?oc=5",
+      "published_at": "2025-10-27T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Best SaaS Ecommerce Platforms: 2026 Buyer's Guide &nbsp;&nbsp; Shopify",
+      "fingerprint": "d970284e4a184b346a3e0024254449f3cb1078be75f263262b11db082d07775c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "11 Best Ecommerce Platforms for Your Business in 2027 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTlRIUFZqMXlsU0ppU0dyQWMwbV9oZjhwZTNFWk1feDZTTmRzOEo4UGEtWjZBakVEVUZpeUFwU0Qyck5lVUN3b0tuMlRsNF9ULVVLbmRtUzNkSncxa09ia2s3SUdlN0k?oc=5",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "11 Best Ecommerce Platforms for Your Business in 2027 &nbsp;&nbsp; Shopify",
+      "fingerprint": "50d05fe1ddd1bb183f9aae0dfc1e7eb8a98cd7d82278d45d5946ac38ac95c265",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "List of 247 E-Commerce SaaS Startups in France & Market Trends (Nov 2026) - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGJRcDRUT0QtdmJmWTZhV3ZQa2lMdmh1ckVCd0M3MzQ5TkxoNW5vTGZnMHlfcE1iTXkybmtDb2loeEI1dXMyc2FTSTQza0RPLURVTThjVm1OYmZjVG9PY1Y1eXVOUER5MGdZYjI4NkxmN2FoM21xWlVhY0UxeE1zaDlGbEo1U1dQU0pqX19RMHlEY01VTkZJNXdldERVbHc0bnlLbUFOa2JON0N2ZVE?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Tracxn",
+      "summary": "List of 247 E-Commerce SaaS Startups in France & Market Trends (Nov 2026) &nbsp;&nbsp; Tracxn",
+      "fingerprint": "ee78dbfdf570a6fb047252e4f5e7e8dc798f45fd549e5ab1afe1849af4b86670",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Aqurate, an artificial intelligence-based SaaS platform for e-commerce data analytics, plans to attract a funding round of up to €500,000 - Business Review",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWEtoTjNibkdvV3FVM0c3ZVhiS3ZSWUEydWJjWEpCYTBraFdDTUpvcnVMdWNKMkxIcGV1ZFE1WEViMXFPOVFwQ01NN1lna3RuTjdNRGtuTkdyTDJXVDVFbTVsbFF0MkpJV1dkbXdhVE02Z2FTeHRHcGd4OHhYUWJtM3NKUVFJMG5YUWNNWXJmOEJJWWFzWU5pN3ZWUGE2V2lNM0NfUVlYSVQ3a29VTC0tYmNLQ3lNYUtNY01qWl9RRjQ3Q0pPLXlfUm92Skcxel9zcVd0SkwzWlAzQ044cWNtd1B1NjItNVhPYVR6Y1ZqeEhPTXNTcy0zWmJVV0hhSW9KeVk2Zw?oc=5",
+      "published_at": "2022-11-24T08:00:00+00:00",
+      "source": "Business Review",
+      "summary": "Aqurate, an artificial intelligence-based SaaS platform for e-commerce data analytics, plans to attract a funding round of up to €500,000 &nbsp;&nbsp; Business Review",
+      "fingerprint": "bf1526270675c232fdb8a4e9f4508a14abf9fc765816d96eaee150842a60d071",
+      "category": "AI & Otomasyon",
+      "priority": "Orta"
+    },
+    {
+      "title": "Press Release: PayPal and Venmo Unveil Six New Innovations to Revolutionize Commerce - Jan 25, 2024 - PayPal Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWQ0M2w4anRoT3lMMWxBdFQ3V2gxcFNwRGJ1aXNwVDZ2Qm1lbGlDOUNaMTVpdkVKY1p4WTluOXFod3dBMnlRbjBVU01seTVScGo2SkF1c0tWODlnRFM0X2x0dUx6U3U2b3E4Tnlmd25Xck1sb1h0clpWS1B4SFI5d2h5bE5QWXNseENDbkxuS1RTZGoxUjRnckFIQkk0ZS1wNVBlbjdLdlU2MHU5elV4b1NrOA?oc=5",
+      "published_at": "2024-01-25T08:00:00+00:00",
+      "source": "PayPal Newsroom",
+      "summary": "Press Release: PayPal and Venmo Unveil Six New Innovations to Revolutionize Commerce - Jan 25, 2024 &nbsp;&nbsp; PayPal Newsroom",
+      "fingerprint": "b3ce779e0981bb22b7b55a2fefbde5beca0ce1d3e94db1db390213c0530adb70",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "E-Commerce Software Market Size, Share & Forecast 2026-2034 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nU1FmVXg5T3lKeGN3dkhocjBONFQyb25LbXFzUFhfb2F6cWZLTHZlV04xZVBCQXVDVGIzaFdqd05oV0hjSEp0cDBRYVRLbDNOTUV3bHhXZEVvWUFjZjUtLXFtSWtwNWxQQnZkcHo0MEg5cjFTcm5QMjlMN3BJQQ?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source": "Fortune Business Insights",
+      "summary": "E-Commerce Software Market Size, Share & Forecast 2026-2034 &nbsp;&nbsp; Fortune Business Insights",
+      "fingerprint": "5bde538fcc409abbda53350acc52b2a82d64d8da8ec78940dae59ea67b1689fa",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "10 Best Ecommerce Store Builders in 2026 - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rakRlSjh3b0M2THhlUGhEdTU2Qjc2ZS1YeW9vS0RBNUh6ai1TV0pCMzZvN01tWHVZYXhKTWNMbEx6cko4X3dQU0Jlb2VCaEl0LTd3MVFkMm44UTQ2VkhzYzhQNUhQQ1VZZ0dKaUl3?oc=5",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "source": "ClickPost",
+      "summary": "10 Best Ecommerce Store Builders in 2026 &nbsp;&nbsp; ClickPost",
+      "fingerprint": "59f8c789f6260ff384bb78836146dd308c75f3dc71a2589f264dca3ecd692a6c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Top 10 Vibe Coding Projects That Can Make You Real Money - Affordable Coding Bootcamp",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUVTZ3FBVVFPSnBVb2pPXzVhT2xET3c4SWhzR1VPdGhXNTlnYXJBdHhzc2pFTmVWNTh1dEdFM1dwcjJKUHpCTG5TTm1wRXNJZWhJRjdndkg2bnItYWJlT0FuTU9YaEhtUjhyN0N2NWNWa3RJcE1SU0QwRC1GdUUwSDRMYVZGVzlCTjU5RVdhXzVfNE1iTUZibWY3Yw?oc=5",
+      "published_at": "2025-07-14T07:00:00+00:00",
+      "source": "Affordable Coding Bootcamp",
+      "summary": "Top 10 Vibe Coding Projects That Can Make You Real Money &nbsp;&nbsp; Affordable Coding Bootcamp",
+      "fingerprint": "a2d69a9adb28ac69c4f38714217d5728384ed369f9a9fd59161740532225d71d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "7 Best E-Commerce Personalization Software I Recommend - G2 Learn Hub",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jNkVwWERjVC1LZnNfVmhMbWxzWk1TNmxUcE1TVHBFQlI2c2ZGNk56c2JVQ0NIZlJ2OHNpcEVGR2J6R0p3VzBTd1JXdHNlZmllQnBuU0ZPTGk0ZHdSZ3VMS3dOU19uR1ZUOTd5QUl30gF-QVVfeXFMTmFYN0hrQjJDaVZfb0dPYnJQRnNiZWkzdlFERTk3Z2wxb3l6Q0pnUjBGMGNrYW5iMVVaQ0ppZGh6bjZnalB4QncyOEtmeFA2aXdJN1RwaU1wLVFxeVpZUjZXMndLa3gzSHpjcDhWd1lFRVpSX0U1U2Vhek5PQzln?oc=5",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "source": "G2 Learn Hub",
+      "summary": "7 Best E-Commerce Personalization Software I Recommend &nbsp;&nbsp; G2 Learn Hub",
+      "fingerprint": "c283523c54a03ba16fd35038a04ac67fed04f300e25df87d1784161a41efc625",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce UX: How to Improve the User Experience (with Examples) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yTlhtSXZjNVF5Rm05ejhOQUxZblNpcTJHUGFwc0VjWk5sektwcW5JTTRuZi10Y3FjNEpraXk5OHl5Y3NXekZyZGtWRXE3eHJOU1JwM1JUblY4aFd0NVN5dXIzYnptQURW?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce UX: How to Improve the User Experience (with Examples) &nbsp;&nbsp; Shopify",
+      "fingerprint": "39aa832cb16739d93bee6030776ffe516937917213e1a43443b123ab6f95eb2c",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Sephora is bringing prestige beauty shopping into Google’s AI ecosystem - Glossy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2pNaDk3VElUejk3NkZDR1NFcVNaRzNFdy03cUFUOWRVSjhkWW5vdzdfUjhFZzl4ZHA2bk5hVW9uWkVXSVpoVnVpcGpGVTFwQ1cxNnVtSDZyMjdGZE80YmtTNmZGdGRSNHdCeXc5RTd1My1RcHZCRGxSYVJTNk9rN1Q2MnRNZDBRZUJHOXI2S2lybGR2emtRNUhJc3h2dm02RVE?oc=5",
+      "published_at": "2026-06-03T07:00:00+00:00",
+      "source": "Glossy",
+      "summary": "Sephora is bringing prestige beauty shopping into Google’s AI ecosystem &nbsp;&nbsp; Glossy",
+      "fingerprint": "1179de33b8a68d473cb233b577f02d9d95bdd9a0f15b61137869ced44c594b93",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce Personalization: 12 Tactics & Examples (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUxDRUltbElnQmQ3YWlxS3R2b0ppTl9NUC1YcE5ZNUp6WVBiZ0psbWtsXzJYSHhidXdVdUpjUWhmdVp4NFVBRVg1VjlQV01rajlCZjZSY09CTDJGZXM0VDA2ZzNOSkYta241VVBqcG5CVUJWQTFRZmhRT2wybGYtai1Maw?oc=5",
+      "published_at": "2026-08-05T23:25:56+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Personalization: 12 Tactics & Examples (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "07a038a622880872f89b192b71e1fa50b11aa0a209c8604fb152e214fb2585cd",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI Just Had Its Big Shopping Breakthrough. Is Fashion Ready? - The Business of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUd2RlIwY1lBTXEtY2JFQWlEa2ZIaFhYSWE1cWpqMEZSRUp1QnROXzhzSl9XY1JENjA5bmIxU3pYQzMzSHFKSkV0WEUtS2w2WTFIRkxUdXQ2b1V6REhYM2NFczVwdE1ZRnprMlFfX2QydGZKYi1sYXpCLTNSM1c5THVwWFpHajhTODdxSVVNbTE?oc=5",
+      "published_at": "2026-01-13T08:00:00+00:00",
+      "source": "The Business of Fashion",
+      "summary": "AI Just Had Its Big Shopping Breakthrough. Is Fashion Ready? &nbsp;&nbsp; The Business of Fashion",
+      "fingerprint": "cf5cb24bbeb838bd8a45d1ef68be4d07f116da045d423e02a20f23dd982bf94f",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Meta Expands AI Search and Live Commerce Tools Across Facebook and Instagram - Affiverse",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcF9MQ2w4UEE0SDlEVlVQTFk2dVlIa05GWU5Fb05xMG0tRWI5TzVsYjFWR2FKbjIwdmJmRlNUcEtHVERmTHpDYW94V2h2akM4bjBkV0p3YTFMQkdIY2dvTHNJU1VORERQTG44OURQZ3ZGbVBx?oc=5",
+      "published_at": "2026-06-18T07:00:00+00:00",
+      "source": "Affiverse",
+      "summary": "Meta Expands AI Search and Live Commerce Tools Across Facebook and Instagram &nbsp;&nbsp; Affiverse",
+      "fingerprint": "4263bca84d616a4f24a32f190cd5ccc6fa0d2d47ccf75319a6b6fd757f0c7ddf",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "The Future of Ecommerce: How a Product Becomes a Purchase - Andreessen Horowitz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUUmYzbU1MT3hDTW1mRnRELWFvR0g2dU1OeFppTFFwdVR3eDN2YmRoYWo0WUxGTDNtekRaZ3BfTy1neXR1YlJJTG1xS3Q1cUxVMmhwVmZOVGtCSG5YRzN5QjVvenB5YnNqcTFkTnd1UDR6RnhLc3F1R094WUpTTDA?oc=5",
+      "published_at": "2023-03-23T07:00:00+00:00",
+      "source": "Andreessen Horowitz",
+      "summary": "The Future of Ecommerce: How a Product Becomes a Purchase &nbsp;&nbsp; Andreessen Horowitz",
+      "fingerprint": "5a48a832da75d0744bdcb9238d911221601a27a54995c11ecc66e40948465909",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Agentic Commerce Is Redefining Retail—Here’s How to Respond - Boston Consulting Group",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclNmdm1fZGdUa3hnNXo0Nzl5OXVoU0hHX0RYNWdJb3BRcWdnNTQzVldyREZ5Z01TN1ZNZkhhNE1GcW1wVHN0Um5qVzdOTjdWVmMzdzVRSE1tRzN0SG55Mmk1M3VOSEFPR055TWNLdlg1aEo0cWQyR2t6VHJ3ZklMOEtvNDBsRkZnQ2pXc0d5S2w?oc=5",
+      "published_at": "2025-10-06T07:00:00+00:00",
+      "source": "Boston Consulting Group",
+      "summary": "Agentic Commerce Is Redefining Retail—Here’s How to Respond &nbsp;&nbsp; Boston Consulting Group",
+      "fingerprint": "1f5e583232013efd1abc4f0a56a6ed4b55fa83e16b6fd6500297a5754bf4e6ad",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Constructor Named a Leader in Gartner® Magic Quadrant™ for Search and Product Discovery -- Placing Furthest in Vision and Highest in Execution - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjR3ME9lRlVqMnNaYWxrRmVOZ21YMm85bHZwZm5fX0FxV2pOdndBOU05NkVLVTVkZkJ2aDhtdEpVNS1INlZORV8wN1UzWk1UTk5Ud0V6M2JWRU02SVBqaDJVaHlOT1NhNmw5Wk10eDYtanBJd3RweTFpRVlxN1hOeHMxdmE5dnIyZUxLcUhwakNZczVDWW13YVFOSzlscS1OcVpVVA?oc=5",
+      "published_at": "2026-06-25T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "summary": "Constructor Named a Leader in Gartner® Magic Quadrant™ for Search and Product Discovery -- Placing Furthest in Vision and Highest in Execution &nbsp;&nbsp; Yahoo Finance",
+      "fingerprint": "dab6296283656ac01eb0572e0438549b1b8665183fb27d37d34aae6dc71fcf0d",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Introducing shopping research in ChatGPT - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55TGwtaXZGaWpqVkpSdURfaUJlYTZuWGVTQmxZdDZRaWRLUFZXMGdtRGYyV056bFRWdEZwRlF5cWN0TXdLWFFYMjI4dVljTmJ1Y0Z5MXUyRWppYklSTF8xeg?oc=5",
+      "published_at": "2025-11-24T08:00:00+00:00",
+      "source": "OpenAI",
+      "summary": "Introducing shopping research in ChatGPT &nbsp;&nbsp; OpenAI",
+      "fingerprint": "10397bdb6a20fb9b357a5d1edd927713bdd438e6d9233e139371ca27feab24b2",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Agentic commerce is here: How retailers can prepare for the new shopping era - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2RkcnhaelpBVnlod0F0aURGekIzTnppMHdqTFdELWwwMENCSGlCNTZzd3hFd1pEbGhiZFFsNUo4UWlUZzVVMTBpWVRwNzJGYTZYNkZLZ2xOZHVaQ21QVl9BMGItM180a1BXcFlPNm9IUXRXNW1vOF9IS0x0M1p3OGZWckNpY3pjY1M5Q3JrZ1lFd21zRWhDZ2VMbTBxcnRBcDhv?oc=5",
+      "published_at": "2025-10-07T07:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Agentic commerce is here: How retailers can prepare for the new shopping era &nbsp;&nbsp; Google Cloud",
+      "fingerprint": "681f2ad83ecee425c9409a754ff4a10d460a41dfcc68dc0ec5017fc19db56f0f",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "AI Trends in 2026: What Businesses Need to Know - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ITEZObjdZOElpeHQ2eGJoYUdRZGZHbjBwWXVWN0FzeWtSQzRfVmJwVGNranRhR2M4akY1NFEtOEFQMksyX1N6WjZkQi14TlE?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "source": "Shopify",
+      "summary": "AI Trends in 2026: What Businesses Need to Know &nbsp;&nbsp; Shopify",
+      "fingerprint": "be55b2826eda6e80b666896a4474e78c10e26be97a43fec861827b553a3da180",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI in Retail: Use Cases and Implementation Guide (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZ2VSY0dfcUl5LWw4ZndfYm1pQi12dVhUaWQySFlZdVN4Z21qcjRDNXFXaWdOdUszX2x6UU1reWZhMjhqUHE1ZEZ2dTJKUXZMSXJDd2xwMUg5YW9FSVFnNmdHY25ldw?oc=5",
+      "published_at": "2025-12-23T16:11:15+00:00",
+      "source": "Shopify",
+      "summary": "AI in Retail: Use Cases and Implementation Guide (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "de8e5f5f387860f0306c9432bd2c9749ea81ac620a17ec43a1197799e2c58550",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Agentic commerce: How AI is reinventing the way customers discover and buy - CIO",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbW5pWHBMTDNLSWM0X0xfZ1pxRml6NHpCUHJVOXZsc2FPd0dlc2ZwYjZ6YmhGbldfalJ0UlJHbGRyRHNhejNLeDdvdHpTVmV6ZXY4Q1l1RFAxOGtUSUVIdGZDU0Uxb3h4ZEZnSmJhT1lkWE5qNHI4dWFzMWswc3c1YkN4Y2t3eUpsX21Ma2VmT2FKZnZ6eHNUdnlLRmFxb3lpelRsN0RsS3RRNjM5am1wc04xYkU?oc=5",
+      "published_at": "2025-08-07T07:00:00+00:00",
+      "source": "CIO",
+      "summary": "Agentic commerce: How AI is reinventing the way customers discover and buy &nbsp;&nbsp; CIO",
+      "fingerprint": "d484f3b114c8336e7ca3e5076a23ce9a3f176201ce6c8ca264ff3bd885fadb5c",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "SHOP vs. ADBE: Which Stock Has the Edge in AI-Driven Ecommerce? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenpSUXdfM1M1UERROFdlUlhZZjRiN2tfSVpCSkRnQnZfNEhxRnRDNDdwVmlRVGlNQjA4Skt1R3VkSEpaRFpJR2ZrNmhELVBEQWFYVFh0c1JLZ1dsZVAtNU4xWlVCaTgwMkNybTFjT1ZvZFUyWXc0cWNEMUNQclVmYmN0eEk3aHFIN251WHpvQkRQN3NjNnFsOE9WSTUzbWVYTUw0c0dDTlg3R3pHbWpwN0R5ME9UWU0?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "source": "TradingView",
+      "summary": "SHOP vs. ADBE: Which Stock Has the Edge in AI-Driven Ecommerce? &nbsp;&nbsp; TradingView",
+      "fingerprint": "6c1c3bbe7c22c93d326cf341b34c0f6ce188e9b272b1601ac9a95f44f993e30e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google Just Changed How We’re Going to Shop - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMHR4NmpqdE9jYmVFRzFTNUhlTXJlUElvX3p0QW5mWm1wdFdQa0w1ZU5DUVMzUnNKMkFiWVUtOUlKTWZiNmtqd1NxZkxwZms3cVFmSHltS0dvYW00aHF5TFpzZkNVSEk1NnpWTmNDeWM1V3VVdzQ5QjNySUdXc1k?oc=5",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "Vogue",
+      "summary": "Google Just Changed How We’re Going to Shop &nbsp;&nbsp; Vogue",
+      "fingerprint": "4bd64ce3a114f6c4f7a270ccb3b8be4525694d4288ab057563b2477b9fec82fa",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Google Just Automated Retail Discovery—and Half of Fashion Search Could Vanish - RETAILBOSS | Substack",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmbVo2bmRlRjJSSHJCUld1QUltZ2xaaUotOEN6bmFiY2c4SjRQLXl5MDhEaEtwU2lMN1VES0ZUeWJVaTlWWklKSDlETGlDWERITExFd0pXTE9NVXlBZVVDRHpqRk5nMWpoODN4ZkxET1dadUhmbm5j?oc=5",
+      "published_at": "2025-11-17T08:00:00+00:00",
+      "source": "RETAILBOSS | Substack",
+      "summary": "Google Just Automated Retail Discovery—and Half of Fashion Search Could Vanish &nbsp;&nbsp; RETAILBOSS | Substack",
+      "fingerprint": "0f4a2eba4dd2111bd309e33f8aec394b288d946abd9498a224afead347989c42",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Fanatics Builds Data Engine to Personalize Sports Commerce - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkhkbFhfeTdMN0tsb0pHX0V2LVJPdFdFb0UyS1RXc0xvRmhkZ0FkSDlUWHdfNWdnMFNnMndHOWE0M1ZSWUtmZ2RBTURxMzVkRUdhcngxTHdvXzBuUVYzY3VtOGt4alg2OE9PY3dtWjZRWWJ2VHRENldRaHRwa09qZTAtX0JRRW5XblAzTk5tcjBPOUliOEtvVk5MZ3hQRkU?oc=5",
+      "published_at": "2026-05-21T07:00:00+00:00",
+      "source": "PYMNTS.com",
+      "summary": "Fanatics Builds Data Engine to Personalize Sports Commerce &nbsp;&nbsp; PYMNTS.com",
+      "fingerprint": "dfd0bb61eed383afdabf2761179a2c3b31fc17c7ea5c46863c8e80b7a7c563b2",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Sephora launches ChatGPT app as AI beauty shopping takes off - Personal Care Insights",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1teDZJcE45a0Zacl9aaDhyRlY2RzZzdEM5UWlXWXk3RENmRlVNSmlLX01LbjZLd2RXUnJWTnZTTkJWOVN1eXpXRzFuVTRpWTdvVFdxZFdfYjNvSXdBaEoycGhzWXRzWjg3MDE3akM2N0JNR2FCVnRFZ0VNYV9HUQ?oc=5",
+      "published_at": "2026-03-26T07:00:00+00:00",
+      "source": "Personal Care Insights",
+      "summary": "Sephora launches ChatGPT app as AI beauty shopping takes off &nbsp;&nbsp; Personal Care Insights",
+      "fingerprint": "4fbe48b32b61b5ce94115ec044058c6276ce60aa406172e13b1c43176467cf43",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Nike Is Serving Athletes Faster Through AI-Powered Shopping on Google — NIKE, Inc. - About Nike",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUUtRnNvVkV6SkM4YmFycGpPNVpUeDhiTW1QRWdmaW8zdmRLOWw1T0taeDlIdV9hMFlFSUJmekZ3aGEzQ2RTb3JlV2dPbnJuUEo2T3pzeW5oYVFvWkh2Q1h6Nm5qTGUwdXVMNWd5Nk00cm11SkcxRzZCam5sbEJDa1Jac3BsRVBpMWp6ZWpZUEFTQXFVSVRVTXVZZEtNSHNhcFJsRWFOc1BvcDlCWlVMYXoxdw?oc=5",
+      "published_at": "2026-05-19T07:00:00+00:00",
+      "source": "About Nike",
+      "summary": "Nike Is Serving Athletes Faster Through AI-Powered Shopping on Google — NIKE, Inc. &nbsp;&nbsp; About Nike",
+      "fingerprint": "670d4b5bd09d2ceb256e268d7e26e406810defa1c736558a917f716a694eb924",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Constructor Named a Leader in Commerce Search and Product Discovery Solutions by Independent Research Firm - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYm1Bbm54ZVhFS3VaaWxicld1TnJVa2dWdVhGN3JwODRVTjdGLWliU3dwbVpOLVFpcG13WGI5eGVEVHlDZEE0V1F0NlRNQ25NVnI0VTl0UXoxbG1aWUpYckYwa0tPcW1jcEp4MFpzc18tUmRQdWo5VnZmc1JxWThtQjVxQUdXM0JSRDJFZTRkR2RIUWZLYWtNSWxmdkFzRjV2SEdiTGdWVlJEa2xxV2o0MmJGRklnVnBDdHU1RFNMUmlkUEh0RERMbEQzSEYwdEtFWnBLS0JtQ0FxbUZLN2Zrb2FzTWJ3VElkR1BudF9nZmtzNkho?oc=5",
+      "published_at": "2025-09-09T07:00:00+00:00",
+      "source": "PR Newswire",
+      "summary": "Constructor Named a Leader in Commerce Search and Product Discovery Solutions by Independent Research Firm &nbsp;&nbsp; PR Newswire",
+      "fingerprint": "42b3845323f21fd8709676998d8e9f0e7571ed70c31f31ef4de24fbfc7d28859",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "AI in E-commerce: The Ultimate Guide to Growth & Automation - TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84OEJYUEZQbENhSGktZjl4OHVlMmhmN1A3M2xsVjMzbjloSjNBNTV5dHRTcUN2aVVkdHZHS1dROHNtVVFrN1pEMlFqdjBZNXNaV05lOGFoaU12cEVJcnlObkxjbw?oc=5",
+      "published_at": "2025-04-07T07:00:00+00:00",
+      "source": "TechRepublic",
+      "summary": "AI in E-commerce: The Ultimate Guide to Growth & Automation &nbsp;&nbsp; TechRepublic",
+      "fingerprint": "2967faa200153646024b6aa831d8b80b9b12d8baea13bf8a504856ae25f05483",
+      "category": "AI & Otomasyon",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "B2B Ecommerce: Models, Trends, and Strategy (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05X3VhUlg3VllfRm5PallzbmNFOWJEa3VCV2x6WDA0aHAxWjVMeTkyR3lvLXRoQlhZSFA1WnBGZ2o1RjRoU3RkQXVTdXF5RVdwbE91YmNvc3FuZEJVbUNXWXN1bXBvRkk?oc=5",
+      "published_at": "2024-02-23T16:22:13+00:00",
+      "source": "Shopify",
+      "summary": "B2B Ecommerce: Models, Trends, and Strategy (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "c26a0ac04a34019651cc69b5b169180a3d5a9b77afa859a2584faec46d5f12d0",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Content Personalization: What It Is and Why It Matters - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByNnJQNG5Zc3E4NXdON2pBNXZyeFI3dTZWb0g2TFd2cnpQMVN2Mnk0V1pmWmRhWXphTjZ4Qldaa3lVa2VtTTRvdkRudXowQzNhWDYtbXdzV3p0cEp3VTJUTzl3Q2tUdElXbDZnRWZReFZZZUl5?oc=5",
+      "published_at": "2025-02-26T00:01:17+00:00",
+      "source": "Shopify",
+      "summary": "Content Personalization: What It Is and Why It Matters &nbsp;&nbsp; Shopify",
+      "fingerprint": "e83b169a39d53c551b5427d7b0bf11267889d22d8f80832935b8dc124a684c4a",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Constructor Named a Leader in Gartner® Magic Quadrant™ for Search and Product Discovery - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMjlMM1AwaUJnaUtyNFdKMG8talU2X3lfNFFQNVhmSFE1ckVVTERHa2F1T3hBelNXNWZCYnRadURkckhfSGVsZXItMDg0b2pJSEM2X0dQb0lQWDVtdG9hOWFxZjBTTHRocXp2V2lScnRFS1VjSmhmUmFkTVl6aWNiQlVyZkZWd1o2Q1lYSnpuZVc1V0R5MW8tMzZ5dDk4OE14bmxzU3J4VV92RDdWOEpsSF9EV1lKOWFrbE9OQ3M3SWxkTnFFYWVyb3ZWM1FoUGQySTVvMmpRZEQ?oc=5",
+      "published_at": "2025-06-26T07:00:00+00:00",
+      "source": "PR Newswire",
+      "summary": "Constructor Named a Leader in Gartner® Magic Quadrant™ for Search and Product Discovery &nbsp;&nbsp; PR Newswire",
+      "fingerprint": "766e44bae4d22d397e2a6410d2c9320db3c0baa6059341ec3c1134d866f8a6fc",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "Understanding AI’s possibilities (and pitfalls) for your ecommerce business - Canada Post",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU09haUU1M3pUdEJqSk40X3BMUURac2lRRUhtamRFVTBkcmpZZVJvbmdLN3VVQUpUd01UM2lia1BNWWpEWlFBN2E4WUdFQk9xRWtaeW5IbEhyZjlDTVplT3lQVzBSNzhHdWROVy1Ga1BlbVhpZHhpUnBNdTVZeUxyUDF0Qmhjeko0TFJrbEN5NndIMzJ3VVB0ZkFkUmlMVThFVHNlbXVPRy1wQlM2Y1A1OGFjMlMzSGRCLThUbzU0ZHI5V2xudXRsTG8zaEg5OFlaRkZz?oc=5",
+      "published_at": "2025-09-09T21:51:16+00:00",
+      "source": "Canada Post",
+      "summary": "Understanding AI’s possibilities (and pitfalls) for your ecommerce business &nbsp;&nbsp; Canada Post",
+      "fingerprint": "3952cd2d256792093ec2e0f580434385a59797b9bcc0321022f7a4626338e091",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "New tech and tools for retailers to succeed in an agentic shopping era - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVk5WSE42bWQxRVI1M0RQVzlhRnIzRWF0bEZuS1BjaHlUUWhaVzZGUzVzdVVuejlCQl9PaUNOLTltSlNMamgxZE1PbDdxSUZnRy1fZG9qY1ZNTjIxMDkwTlBkU3Rzak1RS2E2b253MXJsU3NVeUQ0RHRxMS05M3Q4R3h0QzVUOUg5WDlyMmZfSUdlbVRoenNWUHlqNzdfQQ?oc=5",
+      "published_at": "2026-01-11T08:00:00+00:00",
+      "source": "blog.google",
+      "summary": "New tech and tools for retailers to succeed in an agentic shopping era &nbsp;&nbsp; blog.google",
+      "fingerprint": "0757a49afa267dfe62f4d30eb21fc00d51d4eff49a1d95b8d08fd6fd845843f3",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "B2B Ecommerce Features: A 9-Point Checklist for Wholesalers (2025) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjRmUkd2T3hfVjZXeWtaVE1TVWVsUUNXdDNhOWpZOWl3bTJYODRnZjZQRV9JOVUxdFpMcG5mZUZtRkE2UDNLMFdrTmtlcTRjTkpDckk2WEU5NDRiTnRlR2V6cF9aTDd6M3ZfbjY5YmdQeVpVc3BZQW5fUTJldG4teA?oc=5",
+      "published_at": "2025-10-15T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "B2B Ecommerce Features: A 9-Point Checklist for Wholesalers (2025) &nbsp;&nbsp; Shopify",
+      "fingerprint": "e0680465b5614e5d85169676bfc149202283a706e29ae8e36e2d0eaf1485ae0e",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "How To Fix ‘No Results Found’ Ecommerce Pages (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fMV9saE84TlFWcTBEUDF6cGhNSmhrRU5mdTZSZVB6MUVhM2NEYnNMbWNHc25rNWNUZ3hEbE1tLVhhUURjSnhxSlVnYUEyQ3ZqcEZRa2liRTBsQTR4?oc=5",
+      "published_at": "2026-07-15T07:00:00+00:00",
+      "source": "Shopify",
+      "summary": "How To Fix ‘No Results Found’ Ecommerce Pages (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "9ea8cd0728cb10130d1c193ab46ef9b29425bb797f1875fb540768efed9f4b03",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Constructor Unveils Retail Media Suite with Personalized Sponsored Listings and Retail Media Network Integrations - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaXphbmZRM0djcC1WYzNQa3F4OGYzVlMwaFYzaDd6V29KZklLVDlvZ3pTMFdVNUZDN0hrVm1SWXQzaFBfSUVCcmZzY0RoODYwSTQ2TFZpa0hNdTY1eU5BbHJha1VqQkpEbmc4bnVIY2x5cFQ1eUdSY18wNlFQcVhUN3d0TjVBR0JtbFF1SWhwS21XMVRRZXNKTnJLUWpLSDdsSktkYXJpYXVBZ214Z25VVWFfdFVGcUxRMkdaMUhZUktKYUtzTXp1LW1mQWxTLUlpWjZFNVVPQVQxdDhVZlZoWl94SHFHNkdSSUlDbGRHb3A1emtUT3F0X0RmaGdTdw?oc=5",
+      "published_at": "2025-03-25T07:00:00+00:00",
+      "source": "PR Newswire",
+      "summary": "Constructor Unveils Retail Media Suite with Personalized Sponsored Listings and Retail Media Network Integrations &nbsp;&nbsp; PR Newswire",
+      "fingerprint": "43c9e54fde41899572deec7ae8b083d5850d8bcab5a93faf4e7fa744c27e6be1",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Social Commerce Trends for 2026: What’s Changing - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GUW9qcVFTQm5aUjVrVUtHTnlTRlBXdU4xZnQ0dVhTMi1oeGJJNlBLSC0zY3hhSE13ZDlRSlVzVS0xeHlEZnYtUjhrSmY5YXFoMG9rZzFXZF9PTFE0dFhhZTBmWG4xcGhZRjdfYlg3YUdnLUU?oc=5",
+      "published_at": "2024-02-28T18:43:36+00:00",
+      "source": "Shopify",
+      "summary": "Social Commerce Trends for 2026: What’s Changing &nbsp;&nbsp; Shopify",
+      "fingerprint": "38a1f784ea9769b468ce67f92383bdea5cb3887b6b419b1054c29de63debbf82",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "10 Online Shopping Trends Shaping 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNenJlYm95ZDdYWVpCY2VUSExidHZaYm1FWDlJNV9GOFRMb3M3UU1PX1A4Ukg2Mm9MTGFvTGZxOVZuc3JYZkF1UU83X3U2Tm5tclNFdVpKVDFMajFDQnpDMEFZZW5ldFZ5OWplSldpbUJnSE5wdk9obmhJRXg4ZXZsaA?oc=5",
+      "published_at": "2024-02-29T14:52:24+00:00",
+      "source": "Shopify",
+      "summary": "10 Online Shopping Trends Shaping 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "1bf960898c2bc4219a866564c9f77a2872d820e5e490810abdf60f36bbe9ec75",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Ecommerce Fashion Industry Trends for 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtS3dsdXExT2ptb0owU3dibUZjQ0NTVzN6VThTV0lHOG5aN1dENm9OLWgwdVNLMmhPME9PLUQ4SndQcENqdG4teVZ4TFctTG55RlloQlNWR1IxZGJ6eTJsVlZlSXlXZ2xYRy1xSTFPcFc5bFRqRVNHZw?oc=5",
+      "published_at": "2024-02-22T19:28:02+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Fashion Industry Trends for 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "0824920aa86e7f913d6cfcbe33d76f51a0ee77816a3ed8b22ac7baeb60c3df19",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Digital Retailer Very Selects Constructor to Personalize Online and Mobile Shopping Experiences - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORGFoOE4taW12MHR2YVIzeHRmRnFfR2xMTDZuVnVrdENNWFlidktjOGVSd0VIY2JrWDJGeFM4c0gwUHZJRTNpNEI1OWJlUDktV2p6QURvU2NucHAzdEItRWI0eF9wV3dmdlo0eXJIMExRRnFOLU9HSlBTOEc4d2tvMzhRdGwxNThFUF84Yzd6ZmlkUkNOSzQ3Y3ZXd1ZBRlBGQmZCQ3dsRUI1dHZtYmdyQWRZSmNxN2U4QjFpbXNwaGJDNnVwSkJMclNVRUtYMnF6RlV1Zlk0RTRDNGdyRVpGYzFWZUVYdw?oc=5",
+      "published_at": "2023-02-14T08:00:00+00:00",
+      "source": "PR Newswire",
+      "summary": "Digital Retailer Very Selects Constructor to Personalize Online and Mobile Shopping Experiences &nbsp;&nbsp; PR Newswire",
+      "fingerprint": "9b3a540274745b6d51c0a7e6ecafbe556f65befad1a13a2e55b3e75f5414c981",
+      "category": "Platform & Ekosistem",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Google releases AI-powered shopping features, including conversational search and agentic checkout - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMy1CYUFfS3BkNUpKQUFzTkJfNURBT01XbXRXSm5CNm42a3JteFJDWnFZVHVpMk1QaVJIN3pxY0VJcFVsd1JUNldFdGdSYVozR2xTdG5ycjdWNUkzTTNueHNLRVFfWFAtVEZlbkdNRzYxZ2FxWkVvSE9aZDdteGZNRHN6a28xdFR5UUxPLTVKblBycjRLdFUxZnd0YUFVZmpXSzRkbEJCb29YaXFsMGdDS2o4aEU2ZkFhVUE?oc=5",
+      "published_at": "2025-11-13T08:00:00+00:00",
+      "source": "MLQ.ai",
+      "summary": "Google releases AI-powered shopping features, including conversational search and agentic checkout &nbsp;&nbsp; MLQ.ai",
+      "fingerprint": "e5197f3b729cce79e07dc9838d50393c39bb06c7b25f777395e2f96eadb5a36e",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "15 Ecommerce Site Search Best Practices + Tools (2025) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkxXbVJnTkRCU3hubDFhUWU3Sm5sWlZKTUFJb2RuTDVheUY4TjRxdDZobnA3cklIRWFjMEl2UjQ0YThYeC1pb2l3Q0psdGZjeFlqZGRQNWtQaFlkUUpEeDU0SzFEbUE0bkg3V1dKaEtsdHpTdDRPZUs1Y3RrQmRjLVhB?oc=5",
+      "published_at": "2024-02-22T18:19:29+00:00",
+      "source": "Shopify",
+      "summary": "15 Ecommerce Site Search Best Practices + Tools (2025) &nbsp;&nbsp; Shopify",
+      "fingerprint": "1ff01a944a3e6deedf2456b96010b675b8104df002969e54650ecd62f6a621f7",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "9 Consumer Behavior Trends Shaping 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tMG9UcG9MN0ZqdHhmcTFVQXF3OGdUTXNlSjY3LXRrU1k1QTUycndxdXk1LWtvUkFSUlRnZXVTckRyYnhhRjV4TkZNNU01RWNXMGdfVGp0QmJxLU5jdWxSR0hzQWZ6SDU5U1Jra3B1Wm15eFI3Ync?oc=5",
+      "published_at": "2024-02-24T05:05:19+00:00",
+      "source": "Shopify",
+      "summary": "9 Consumer Behavior Trends Shaping 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "56de8ffa74a55187d5a483e4181460384eab61e1ba55d24679b7451a397a9aab",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Constructor Raises $55M to Transform Search and Discovery Capabilities for Online Retailers - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWS1pT28xZEl6U0FWMENEVFZBdHhVNTRIcEZ3Mnk4bDZxTy1tMVhUWm90VVZCUzA0aGZIeUJ1bmFLVzV6eG8xdEtxMXpEOTFwZExWNGtJMkRheE9uUFFabzQ5dUkzM1UzOWUwLUVsd0RZeW51S0ZXbER1ekg1ZXFCb2p6M1Ruc2lmbjZoa1Q3RmVaTkFKb09KR1F4ZTRwVnRuRVJJaFhtUzQzWGVDc3cxMFNWS21wWmJ0NVB1YXVyMkplbVM0bVNLMTQ5SWV6bG0xYUY2SjB1S0hSWG1xNXRF?oc=5",
+      "published_at": "2021-09-15T07:00:00+00:00",
+      "source": "PR Newswire",
+      "summary": "Constructor Raises $55M to Transform Search and Discovery Capabilities for Online Retailers &nbsp;&nbsp; PR Newswire",
+      "fingerprint": "5a61d553276197e9578ad238d7336b3de09038bc48187a6c1e41e804fc8676db",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Yüksek"
+    },
+    {
+      "title": "Ecommerce Fashion Industry Trends for 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BS3prMC1VVElPRFN3Vmo4OUNXdnYxRjNmeWFlOFRPXzZBdkJUSzdxR0tRcUhzRVRkdFg3czBEQUlDellGei1rdlZfSjBWY3hlUlI0VUhBdko0cWR2Z3BsX2hHeTZHcVJJeW9kcFRjc0ZOT0Zz?oc=5",
+      "published_at": "2024-02-22T18:03:58+00:00",
+      "source": "Shopify",
+      "summary": "Ecommerce Fashion Industry Trends for 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "fc7be99599bba647f7d8900233c705b991a6bc18d6b93f5c732a363815163e32",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Personalise ecommerce merchandising with AI in Adobe Commerce | Adobe Australia - Adobe for Business",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHVQOWdqcXFLRTBJbXJSSjV4TmR4by0tNVk2SnJ5M3FNYjd2aTB4N3VYNzlEUjBoLUdCRi1aOEtXNmhDTXVtNm5ORlFRNkFRbVA1UHFFd3VHeURGOEJyUngzTXlRUUJURkJIQXRDdjRKV2piUnVyVjNnQzdodFFUQ0I4V3Z3emR5LTYxWWE0VDFkaDdCSlRoYVd0Zi0yNXdWZjI0b01yV2U?oc=5",
+      "published_at": "2023-10-10T07:00:00+00:00",
+      "source": "Adobe for Business",
+      "summary": "Personalise ecommerce merchandising with AI in Adobe Commerce | Adobe Australia &nbsp;&nbsp; Adobe for Business",
+      "fingerprint": "539ba443e2b873d0a10bd2e572cbd15efa3ab0ff7c19bef90f453e1885d469bd",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Mobile Commerce Trends 2026: 10 to Watch - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWVg5d3dwNFJwSEJyeDJjMG9xMkhaVEhBSFBDcjRuWTZJOHlwVk9OWGZOd2JtTktMWnZsbFFZZC1nSk9jYVBhZ1QtZWlDb0x3dC1VcWV2Y2MxZDhtMm1oVEVWU0VoUmZmYXN4cmNhUXN1aEhLa2h4cg?oc=5",
+      "published_at": "2024-02-22T18:25:49+00:00",
+      "source": "Shopify",
+      "summary": "Mobile Commerce Trends 2026: 10 to Watch &nbsp;&nbsp; Shopify",
+      "fingerprint": "c23de81020ffcada52848a973ba77aedb678fb2d96657b93467205628cba011d",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Shopify Conversion Rate Optimization for Fashion (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT3UwZWl5TEhQRWtUYU45NzdYa3lIa3VaeHctbUpKc3VSXzcxbjhGQ0ZpaGduT19YZzNnY21sVGxhVjQ1eWwwZXVjNmVwMEJZWlNxQ3ExaVpmam5PYklLSVo2ZVJCTHZJY2x3anZJQTQ4UjFEZ2s2SE9hRWVfdXVfcDJ3?oc=5",
+      "published_at": "2024-02-22T18:21:55+00:00",
+      "source": "Shopify",
+      "summary": "Shopify Conversion Rate Optimization for Fashion (2026) &nbsp;&nbsp; Shopify",
+      "fingerprint": "ae9aced40d84d50cd47270617ca3f785f05c8c06316f8844db331f4f3a61be3e",
+      "category": "Dönüşüm & Keşif",
+      "priority": "Orta"
+    },
+    {
+      "title": "9 Consumer Behavior Trends Shaping 2026 - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xODRpRDB1MjRRNV9fNzRKVmxqTHVnTmxDR2hoTnNUMmhleVE1bHdMUVlYVDM1aVQwY0J1YklYUGZLaF9DQ0YwRmVSY1BGRlVzU0lYdC1MNjRnZng3bEQ3cTE2azJNR0dTUG1kekxfUlhlQQ?oc=5",
+      "published_at": "2024-02-22T18:17:20+00:00",
+      "source": "Shopify",
+      "summary": "9 Consumer Behavior Trends Shaping 2026 &nbsp;&nbsp; Shopify",
+      "fingerprint": "468fa58a149420e4e738f877ee24ae7d7af84785f474d3c139c0ec9b5b6a0fac",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "17 Proven LLM Use Cases in E-commerce That Boost Sales in 2025 - Netguru",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4UlQwV0V6RFZXOXFYb2JZbUhYTmQzbjBRd3VreDJBbThmaVRNRUpmUTIyRy16VzU5SDY2MWdGcUZQQTJ6VW5JWW1UdlhKZU5ZUXBQV0d0UktfVFdIU3FlZzc4S2RFY3M?oc=5",
+      "published_at": "2025-05-15T10:37:47+00:00",
+      "source": "Netguru",
+      "summary": "17 Proven LLM Use Cases in E-commerce That Boost Sales in 2025 &nbsp;&nbsp; Netguru",
+      "fingerprint": "d6efb28105b81e4dd9263b5aa17f0e08f89bb4e273be7e2b475bc37aa5d6ad34",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "Rezolve Ai Named Challenger in 2025 Gartner® Magic Quadrant™ - Rezolve Ai",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXhGWlBhYWdrc2dfY3dzY3NxYkNMWGtoYmhjd0E5a2F6eWh5UThIUHFENUxNNEMxMGI2YVpaZldDLUYwaGkzZnpuTXppOG1SSnQwd1cwY3VzSjdrSURnMnA2NmFQckxrdEhOeDlHNHpuM242VmplRXRqdzJrdW1IdkxTQm9HYXMtYkxsWGZMTDE2aG1nbS1jbDRWa3N4Tkx5UEdhUmRtWkZZSkE?oc=5",
+      "published_at": "2025-07-03T07:00:00+00:00",
+      "source": "Rezolve Ai",
+      "summary": "Rezolve Ai Named Challenger in 2025 Gartner® Magic Quadrant™ &nbsp;&nbsp; Rezolve Ai",
+      "fingerprint": "ebe0fb80d74082a8d28a9c91673d0e5e6eb48a1c5250608c62dfa25ec291fe80",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    },
+    {
+      "title": "ASOS Marketing Strategy: Ecommerce, Creators and Brand Building - Brand Vision",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIdmZZMTRHaEwxazVONUtkUE5EUURFY1JpcVpncjRRWWhrN0NaMm43alEyWkVic2tfbXp6eVN5emdGM2dMVlg3ZDNjSEVIZ01kVjRfTV9pLVRmbVlmWGlxRkE2eWs?oc=5",
+      "published_at": "2024-02-24T08:00:00+00:00",
+      "source": "Brand Vision",
+      "summary": "ASOS Marketing Strategy: Ecommerce, Creators and Brand Building &nbsp;&nbsp; Brand Vision",
+      "fingerprint": "ddcde8ac06b424ef33439019e3e78cadf63e8ea8c5050e83d205ee96b26de55b",
+      "category": "Platform & Ekosistem",
+      "priority": "Orta"
+    }
+  ]
 }
