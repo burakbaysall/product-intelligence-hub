@@ -1,0 +1,34 @@
+{
+  "workspace": "Product Intelligence Hub",
+  "product_scope": "Sepet öncesi adım",
+  "surfaces": [
+    "Panel",
+    "Storefront"
+  ],
+  "owner": "Personal workspace",
+  "roadmap": {
+    "quarters": [
+      "Q4 2026",
+      "Q1 2027",
+      "Q2 2027",
+      "Q3 2027",
+      "Q4 2027"
+    ],
+    "sample_items_are_proposals": true
+  },
+  "reporting": {
+    "benchmark_cadence_days": 10,
+    "report_cadence_days": 10
+  },
+  "integrations": {
+    "jira": {
+      "enabled": false,
+      "status": "not_connected",
+      "optional": true
+    }
+  },
+  "persistence": {
+    "mode": "browser_local_storage",
+    "cross_device_sync": false
+  }
+}
