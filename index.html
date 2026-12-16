@@ -23,12 +23,240 @@
 <div class="footer">Product Intelligence Hub · Personal product workspace · Jira entegrasyonu kapalı</div></main></div>
 <div class="modal" id="modal"><div class="dialog"><h2 id="modal-title">Yeni kayıt</h2><form id="record-form"><div id="form-fields" class="formgrid"></div><div class="dialog-actions"><button type="button" class="btn" id="cancelModal">Vazgeç</button><button class="btn primary" type="submit">Kaydet</button></div></form></div></div>
 <script>
-const KEY='pih.workspace.v1';const starter={initiatives:[{id:1,title:'Sepet öncesi deneyim metriklerinin tanımlanması',quarter:'Q4 2026',surface:'Ortak',status:'Planlandı',progress:0,due:'2026-12-31',description:'Panel ve storefront akışları için ölçüm ve başarı metrikleri.'},{id:2,title:'AI destekli ürün görünürlüğü fırsat keşfi',quarter:'Q1 2027',surface:'Storefront',status:'Planlandı',progress:0,due:'2027-02-15',description:'Ürün keşfi ve görünürlüğü için AI kullanım senaryolarını doğrulama.'},{id:3,title:'Merchant panelinde akıllı yönlendirme keşfi',quarter:'Q1 2027',surface:'Panel',status:'Planlandı',progress:0,due:'2027-03-15',description:'Panel kullanıcılarının doğru aksiyona daha hızlı ulaşmasını sağlayacak fikirler.'}],opportunities:[{id:1,title:'AI Product Visibility Checker',problem:'Merchant ürün içeriklerinin AI destekli keşif kanallarında görünürlüğünü anlamakta zorlanması.',impact:5,fit:5,effort:3,evidence:2,status:'Değerlendiriliyor',description:'Ürün başlığı, açıklaması, görsel ve yapılandırılmış veriyi kontrol eden öneri aracı.'},{id:2,title:'AI Campaign Copilot',problem:'Kampanya kurgusu ve ürün seçimi için zaman alan manuel analiz.',impact:4,fit:4,effort:3,evidence:1,status:'Değerlendiriliyor',description:'Merchant verilerinden kampanya önerileri ve aksiyon taslakları üretme.'}],decisions:[],actions:[]};let state=loadState(),signals=[],reportText='';function loadState(){try{return {...starter,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return structuredClone(starter)}}function save(){localStorage.setItem(KEY,JSON.stringify(state));renderAll()}const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function date(s){if(!s)return '—';let d=new Date(s);return isNaN(d)?'—':d.toLocaleDateString('tr-TR',{day:'2-digit',month:'short',year:'numeric'})}function statusTag(s){let c=s==='Tamamlandı'||s==='Onaylandı'?'green':s==='Riskte'?'red':s==='Değerlendiriliyor'?'amber':'';return '<span class="tag '+c+'">'+esc(s)+'</span>'}function go(page){document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));$('page-'+page).classList.add('active');document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===page));$('crumb').textContent=({overview:'Yönetim Merkezi',roadmap:'Roadmap & Q Takibi',benchmark:'Benchmark',opportunities:'AI Fırsat Merkezi',reports:'Raporlama',settings:'Entegrasyonlar & Ayarlar'})[page];window.scrollTo({top:0,behavior:'smooth'})}document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));function renderRoadmap(){let q=$('qfilter')?.value||'all',sf=$('surfacefilter')?.value||'all',st=$('statusfilter')?.value||'all';let rows=state.initiatives.filter(x=>(q==='all'||x.quarter===q)&&(sf==='all'||x.surface===sf)&&(st==='all'||x.status===st));$('roadmap-count').textContent=rows.length+' kayıt';$('roadmap-table').innerHTML=rows.length?rows.map(x=>'<tr><td><b>'+esc(x.title)+'</b><div class="sub">'+esc(x.description||'')+'</div></td><td>'+esc(x.quarter)+'<div class="sub">'+esc(x.surface)+'</div></td><td>'+statusTag(x.status)+'</td><td><b>'+Number(x.progress||0)+'%</b><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(x.progress)||0))+'%"></span></div></td><td>'+date(x.due)+'</td></tr>').join(''):'<tr><td colspan="5"><div class="empty">Bu filtrelerde kayıt bulunamadı.</div></td></tr>';let mini=state.initiatives.slice(0,4);$('overview-roadmap').innerHTML=mini.length?mini.map(x=>'<div class="rowcard"><div class="rowtop"><span class="tag">'+esc(x.quarter)+' · '+esc(x.surface)+'</span>'+statusTag(x.status)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.description||'')+'</p><div class="meta"><span>'+Number(x.progress||0)+'% tamamlandı</span><span>Hedef: '+date(x.due)+'</span></div><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(x.progress)||0))+'%"></span></div></div>').join(''):'<div class="empty">Henüz inisiyatif yok.</div>'}
-function renderBenchmark(){let f=$('bfilter')?.value||'all',q=($('bsearch')?.value||'').toLowerCase();let arr=signals.filter(x=>(f==='all'||x.category===f)&&(!q||(x.title+' '+x.summary+' '+x.source).toLowerCase().includes(q)));$('b-total').textContent=signals.length;$('b-high').textContent=signals.filter(x=>x.priority==='Yüksek').length;$('b-last').textContent=date(window.lastScan);$('benchmark-list').innerHTML=arr.length?arr.slice(0,80).map(x=>'<article class="rowcard"><div class="rowtop"><span class="tag">'+esc(x.category||'Ekosistem')+'</span>'+statusTag(x.priority||'Orta')+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary||'Kaynak özet bilgisi bulunmuyor.')+'</p><div class="meta"><span>'+esc(x.source||'Kaynak')+'</span><span>'+date(x.published_at)+'</span><a class="link" href="'+esc(x.url)+'" target="_blank" rel="noreferrer">Orijinal kaynağı aç ↗</a></div></article>').join(''):'<div class="empty">Bu filtrelerle eşleşen sinyal bulunamadı.</div>'}
-function score(x){return Math.round((Number(x.impact)*.3+Number(x.fit)*.3+Number(x.evidence)*.2+(6-Number(x.effort))*.2)/5*100)}function renderOpp(){let arr=state.opportunities;$('o-total').textContent=arr.length;$('o-high').textContent=arr.filter(x=>score(x)>=70).length;$('o-review').textContent=arr.filter(x=>x.status==='Değerlendiriliyor').length;$('o-approved').textContent=arr.filter(x=>x.status==='Onaylandı').length;$('s-ai').textContent=arr.length;$('opportunity-list').innerHTML=arr.length?arr.map(x=>'<article class="rowcard"><div class="rowtop"><span class="tag">Fırsat skoru · '+score(x)+'/100</span>'+statusTag(x.status)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.description||x.problem)+'</p><div class="meta"><span>Merchant etkisi: '+x.impact+'/5</span><span>Stratejik uyum: '+x.fit+'/5</span><span>Efor: '+x.effort+'/5</span><span>Kanıt: '+x.evidence+'/5</span></div><div class="meta"><span>Problem: '+esc(x.problem)+'</span></div><div class="actions" style="margin-top:10px"><button class="btn" onclick="changeOpp('+x.id+')">Durumu güncelle</button></div></article>').join(''):'<div class="empty">Henüz fırsat eklenmedi.</div>'}
-function renderAll(){renderRoadmap();renderOpp();$('s-active').textContent=state.initiatives.filter(x=>x.status==='Devam ediyor'||x.status==='Planlandı').length;$('s-risk').textContent=state.initiatives.filter(x=>x.status==='Riskte').length;$('s-signals').textContent=signals.length}
-function openModal(type){let fields=[],title='Yeni kayıt';if(type==='initiative'){title='Yeni roadmap inisiyatifi';fields=[['title','İnisiyatif adı','text','',true],['quarter','Q dönemi','select',['Q4 2026','Q1 2027','Q2 2027','Q3 2027','Q4 2027']],['surface','Ürün alanı','select',['Panel','Storefront','Ortak']],['status','Durum','select',['Planlandı','Devam ediyor','Riskte','Tamamlandı']],['progress','İlerleme (%)','number','0'],['due','Hedef tarih','date',''],['description','Açıklama','textarea','']]}else{title='Yeni AI fırsatı';fields=[['title','Fırsat adı','text','',true],['problem','Çözdüğü problem','textarea','',true],['impact','Merchant etkisi (1-5)','number','3'],['fit','Stratejik uyum (1-5)','number','3'],['effort','Teknik efor (1-5)','number','3'],['evidence','Kanıt seviyesi (1-5)','number','1'],['status','Durum','select',['Değerlendiriliyor','Onaylandı','Beklemede','Reddedildi']],['description','Önerilen çözüm','textarea','']]};$('modal-title').textContent=title;$('form-fields').innerHTML=fields.map(([name,label,type,opts,req])=>'<div class="formfield '+(type==='textarea'?'full':'')+'"><label>'+label+'</label>'+(type==='select'?'<select class="field" name="'+name+'">'+opts.map(o=>'<option>'+o+'</option>').join('')+'</select>':type==='textarea'?'<textarea class="area" name="'+name+'"></textarea>':'<input class="field" name="'+name+'" type="'+type+'" value="'+(opts||'')+'" '+(req?'required':'')+' '+(type==='number'?'min="0" max="'+(name==='progress'?100:5)+'"':'')+'></div>').join('');$('modal').dataset.type=type==='initiative'?'initiative':'opportunity';$('modal').classList.add('open')}function closeModal(){$('modal').classList.remove('open')}function saveForm(e){e.preventDefault();let data=Object.fromEntries(new FormData(e.target).entries());if($('modal').dataset.type==='initiative'){data.id=Date.now();data.progress=Number(data.progress||0);state.initiatives.unshift(data)}else{data.id=Date.now();['impact','fit','effort','evidence'].forEach(k=>data[k]=Number(data[k]||1));if(!data.status)data.status='Değerlendiriliyor';state.opportunities.unshift(data)}closeModal();e.target.reset();save()}function changeOpp(id){let x=state.opportunities.find(o=>o.id===id);if(!x)return;let next=prompt('Yeni durum: Değerlendiriliyor, Onaylandı, Beklemede veya Reddedildi',x.status);if(['Değerlendiriliyor','Onaylandı','Beklemede','Reddedildi'].includes(next)){x.status=next;save()}}
-async function loadSignals(){try{let r=await fetch('data/benchmarks.json?t='+Date.now());if(!r.ok)throw Error('fetch');let d=await r.json();signals=d.items||[];window.lastScan=d.last_scan;renderBenchmark();renderAll()}catch{$('benchmark-list').innerHTML='<div class="empty">Benchmark verisi yüklenemedi. GitHub Pages yayını ve data/benchmarks.json dosyasını kontrol et.</div>'}}
-function makeReport(){let active=state.initiatives.filter(x=>x.status==='Devam ediyor').length,planned=state.initiatives.filter(x=>x.status==='Planlandı').length,risks=state.initiatives.filter(x=>x.status==='Riskte'),high=signals.filter(x=>x.priority==='Yüksek').slice(0,5),opp=state.opportunities.slice().sort((a,b)=>score(b)-score(a)).slice(0,3);let lines=['PRODUCT INTELLIGENCE HUB — 10 GÜNLÜK ÜRÜN DURUM RAPORU','Rapor tarihi: '+new Date().toLocaleDateString('tr-TR'),'','YÖNETİCİ ÖZETİ','Toplam '+state.initiatives.length+' inisiyatif bulunuyor. '+active+' iş devam ediyor, '+planned+' iş planlandı, '+risks.length+' iş riskte. Benchmark havuzunda '+signals.length+' sinyal var.','', 'ROADMAP DURUMU',...state.initiatives.map(x=>'- '+x.title+' | '+x.quarter+' | '+x.surface+' | '+x.status+' | '+x.progress+'% | Hedef: '+date(x.due)),'','RİSKLER',...(risks.length?risks.map(x=>'- '+x.title):['- Kayıtlı risk bulunmuyor.']),'','BENCHMARK SİNYALLERİ',...(high.length?high.map(x=>'- '+x.title+' ('+x.source+')'):['- Yüksek öncelikli sinyal bulunmuyor.']),'','AI FIRSATLARI',...(opp.length?opp.map(x=>'- '+x.title+' | Skor: '+score(x)+'/100 | '+x.status):['- Henüz fırsat kaydı yok.']),'','ÖNERİLEN SONRAKİ ADIMLAR','- Riskli inisiyatifler için sorumlu ve çözüm tarihi belirle.','- Yüksek öncelikli benchmark sinyallerini orijinal kaynaklardan doğrula.','- En yüksek skorlu AI fırsatları için merchant problemi ve teknik fizibiliteyi doğrula.','','Not: Bu rapor mevcut çalışma alanı ve RSS verilerinden kural tabanlı üretilmiştir; AI tarafından doğrulanmış analiz değildir.'];reportText=lines.join('\n');$('report-output').className='';$('report-output').style.whiteSpace='pre-wrap';$('report-output').textContent=reportText}
-$('addQuick').onclick=$('addInitiative').onclick=()=>openModal('initiative');$('addOpportunity').onclick=()=>openModal('opportunity');$('cancelModal').onclick=closeModal;$('record-form').onsubmit=saveForm;$('modal').onclick=e=>{if(e.target===$('modal'))closeModal()};['qfilter','surfacefilter','statusfilter'].forEach(id=>$(id).onchange=renderRoadmap);$('bfilter').onchange=renderBenchmark;$('bsearch').oninput=renderBenchmark;$('reloadSignals').onclick=loadSignals;$('runScan').onclick=()=>window.open('https://github.com/burakbaysall/product-intelligence-hub/actions/workflows/benchmark.yml','_blank','noopener');$('generateReport').onclick=makeReport;$('copyReport').onclick=()=>{if(!reportText)makeReport();navigator.clipboard?.writeText(reportText).then(()=>alert('Rapor panoya kopyalandı.')).catch(()=>alert('Kopyalama desteklenmiyor. Metni seçerek kopyalayabilirsin.'))};$('exportData').onclick=()=>{let blob=new Blob([JSON.stringify({exported_at:new Date().toISOString(),workspace:state},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='product-intelligence-workspace.json';a.click();URL.revokeObjectURL(a.href)};renderAll();loadSignals();
+
+const KEY = "pih.workspace.v1";
+const starter = {
+  initiatives: [
+    {id:1,title:"Sepet öncesi deneyim metriklerinin tanımlanması",quarter:"Q4 2026",surface:"Ortak",status:"Planlandı",progress:0,due:"2026-12-31",description:"Panel ve storefront akışları için ölçüm ve başarı metrikleri."},
+    {id:2,title:"AI destekli ürün görünürlüğü fırsat keşfi",quarter:"Q1 2027",surface:"Storefront",status:"Planlandı",progress:0,due:"2027-02-15",description:"Ürün keşfi ve görünürlüğü için AI kullanım senaryolarını doğrulama."},
+    {id:3,title:"Merchant panelinde akıllı yönlendirme keşfi",quarter:"Q1 2027",surface:"Panel",status:"Planlandı",progress:0,due:"2027-03-15",description:"Panel kullanıcılarının doğru aksiyona daha hızlı ulaşmasını sağlayacak fikirler."}
+  ],
+  opportunities: [
+    {id:1,title:"AI Product Visibility Checker",problem:"Merchant ürün içeriklerinin AI destekli keşif kanallarında görünürlüğünü anlamakta zorlanması.",impact:5,fit:5,effort:3,evidence:2,status:"Değerlendiriliyor",description:"Ürün başlığı, açıklaması, görsel ve yapılandırılmış veriyi kontrol eden öneri aracı."},
+    {id:2,title:"AI Campaign Copilot",problem:"Kampanya kurgusu ve ürün seçimi için zaman alan manuel analiz.",impact:4,fit:4,effort:3,evidence:1,status:"Değerlendiriliyor",description:"Merchant verilerinden kampanya önerileri ve aksiyon taslakları üretme."}
+  ],
+  decisions:[], actions:[]
+};
+const $ = id => document.getElementById(id);
+let state = loadState();
+let signals = [];
+let reportText = "";
+let lastScan = null;
+
+function loadState() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+    return {
+      ...starter,
+      ...saved,
+      initiatives: Array.isArray(saved.initiatives) ? saved.initiatives : starter.initiatives,
+      opportunities: Array.isArray(saved.opportunities) ? saved.opportunities : starter.opportunities
+    };
+  } catch (_) {
+    return JSON.parse(JSON.stringify(starter));
+  }
+}
+function save() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(state));
+    renderAll();
+  } catch (err) {
+    alert("Kayıt yapılamadı. Tarayıcı depolama alanını kontrol et.");
+  }
+}
+function esc(value) {
+  return String(value == null ? "" : value).replace(/[&<>"']/g, function(ch) {
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+  });
+}
+function formatDate(value) {
+  if (!value) return "—";
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? "—" : d.toLocaleDateString("tr-TR",{day:"2-digit",month:"short",year:"numeric"});
+}
+function statusTag(status) {
+  const cls = status === "Tamamlandı" || status === "Onaylandı" ? "green" : status === "Riskte" ? "red" : status === "Değerlendiriliyor" ? "amber" : "";
+  return '<span class="tag '+cls+'">'+esc(status)+'</span>';
+}
+function go(page) {
+  const target = $("page-" + page);
+  if (!target) return;
+  document.querySelectorAll(".section").forEach(el => el.classList.remove("active"));
+  target.classList.add("active");
+  document.querySelectorAll("[data-page]").forEach(el => el.classList.toggle("active",el.dataset.page === page));
+  const labels = {overview:"Yönetim Merkezi",roadmap:"Roadmap & Q Takibi",benchmark:"Benchmark",opportunities:"AI Fırsat Merkezi",reports:"Raporlama",settings:"Entegrasyonlar & Ayarlar"};
+  $("crumb").textContent = labels[page] || page;
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderRoadmap() {
+  const q = $("qfilter") ? $("qfilter").value : "all";
+  const sf = $("surfacefilter") ? $("surfacefilter").value : "all";
+  const st = $("statusfilter") ? $("statusfilter").value : "all";
+  const rows = state.initiatives.filter(x => (q === "all" || x.quarter === q) && (sf === "all" || x.surface === sf) && (st === "all" || x.status === st));
+  $("roadmap-count").textContent = rows.length + " kayıt";
+  $("roadmap-table").innerHTML = rows.length ? rows.map(x =>
+    '<tr><td><b>'+esc(x.title)+'</b><div class="sub">'+esc(x.description || "")+'</div></td><td>'+esc(x.quarter)+'<div class="sub">'+esc(x.surface)+'</div></td><td>'+statusTag(x.status)+'</td><td><b>'+Number(x.progress || 0)+'%</b><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(x.progress)||0))+'%"></span></div></td><td>'+formatDate(x.due)+'</td></tr>'
+  ).join("") : '<tr><td colspan="5"><div class="empty">Bu filtrelerde kayıt bulunamadı.</div></td></tr>';
+  $("overview-roadmap").innerHTML = state.initiatives.slice(0,4).map(x =>
+    '<div class="rowcard"><div class="rowtop"><span class="tag">'+esc(x.quarter)+' · '+esc(x.surface)+'</span>'+statusTag(x.status)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.description || "")+'</p><div class="meta"><span>'+Number(x.progress||0)+'% tamamlandı</span><span>Hedef: '+formatDate(x.due)+'</span></div><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(x.progress)||0))+'%"></span></div></div>'
+  ).join("") || '<div class="empty">Henüz inisiyatif yok.</div>';
+}
+function renderBenchmark() {
+  const filter = $("bfilter") ? $("bfilter").value : "all";
+  const query = ($("bsearch") ? $("bsearch").value : "").toLowerCase();
+  const list = signals.filter(x => (filter === "all" || x.category === filter) && (!query || (x.title+" "+x.summary+" "+x.source).toLowerCase().includes(query)));
+  $("b-total").textContent = signals.length;
+  $("b-high").textContent = signals.filter(x => x.priority === "Yüksek").length;
+  $("b-last").textContent = formatDate(lastScan);
+  $("benchmark-list").innerHTML = list.length ? list.slice(0,80).map(x =>
+    '<article class="rowcard"><div class="rowtop"><span class="tag">'+esc(x.category || "Ekosistem")+'</span>'+statusTag(x.priority || "Orta")+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary || "Kaynak özet bilgisi bulunmuyor.")+'</p><div class="meta"><span>'+esc(x.source || "Kaynak")+'</span><span>'+formatDate(x.published_at)+'</span><a class="link" href="'+esc(x.url || "#")+'" target="_blank" rel="noreferrer">Orijinal kaynağı aç ↗</a></div></article>'
+  ).join("") : '<div class="empty">Bu filtrelerle eşleşen sinyal bulunamadı.</div>';
+}
+function opportunityScore(x) {
+  return Math.round((Number(x.impact)*0.3 + Number(x.fit)*0.3 + Number(x.evidence)*0.2 + (6-Number(x.effort))*0.2)/5*100);
+}
+function renderOpportunities() {
+  const list = state.opportunities;
+  $("o-total").textContent = list.length;
+  $("o-high").textContent = list.filter(x => opportunityScore(x) >= 70).length;
+  $("o-review").textContent = list.filter(x => x.status === "Değerlendiriliyor").length;
+  $("o-approved").textContent = list.filter(x => x.status === "Onaylandı").length;
+  $("s-ai").textContent = list.length;
+  $("opportunity-list").innerHTML = list.length ? list.map(x =>
+    '<article class="rowcard"><div class="rowtop"><span class="tag">Fırsat skoru · '+opportunityScore(x)+'/100</span>'+statusTag(x.status)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.description || x.problem)+'</p><div class="meta"><span>Merchant etkisi: '+x.impact+'/5</span><span>Stratejik uyum: '+x.fit+'/5</span><span>Efor: '+x.effort+'/5</span><span>Kanıt: '+x.evidence+'/5</span></div><div class="meta"><span>Problem: '+esc(x.problem)+'</span></div><div class="actions" style="margin-top:10px"><button class="btn" data-action="change-opportunity" data-id="'+x.id+'">Durumu güncelle</button></div></article>'
+  ).join("") : '<div class="empty">Henüz fırsat eklenmedi.</div>';
+}
+function renderAll() {
+  renderRoadmap();
+  renderOpportunities();
+  $("s-active").textContent = state.initiatives.filter(x => x.status === "Devam ediyor" || x.status === "Planlandı").length;
+  $("s-risk").textContent = state.initiatives.filter(x => x.status === "Riskte").length;
+  $("s-signals").textContent = signals.length;
+}
+function openModal(type) {
+  const isInitiative = type === "initiative";
+  const fields = isInitiative ? [
+    ["title","İnisiyatif adı","text","",true],["quarter","Q dönemi","select",["Q4 2026","Q1 2027","Q2 2027","Q3 2027","Q4 2027"]],
+    ["surface","Ürün alanı","select",["Panel","Storefront","Ortak"]],["status","Durum","select",["Planlandı","Devam ediyor","Riskte","Tamamlandı"]],
+    ["progress","İlerleme (%)","number","0"],["due","Hedef tarih","date",""],["description","Açıklama","textarea",""]
+  ] : [
+    ["title","Fırsat adı","text","",true],["problem","Çözdüğü problem","textarea","",true],["impact","Merchant etkisi (1-5)","number","3"],
+    ["fit","Stratejik uyum (1-5)","number","3"],["effort","Teknik efor (1-5)","number","3"],["evidence","Kanıt seviyesi (1-5)","number","1"],
+    ["status","Durum","select",["Değerlendiriliyor","Onaylandı","Beklemede","Reddedildi"]],["description","Önerilen çözüm","textarea",""]
+  ];
+  $("modal-title").textContent = isInitiative ? "Yeni roadmap inisiyatifi" : "Yeni AI fırsatı";
+  $("form-fields").innerHTML = fields.map(([name,label,type,options,required]) => {
+    let control = "";
+    if (type === "select") control = '<select class="field" name="'+name+'">'+options.map(o=>'<option>'+o+'</option>').join("")+'</select>';
+    else if (type === "textarea") control = '<textarea class="area" name="'+name+'"></textarea>';
+    else control = '<input class="field" name="'+name+'" type="'+type+'" value="'+(options || "")+'" '+(required?"required":"")+' '+(type==="number"?'min="0" max="'+(name==="progress"?100:5)+'"':"")+'>';
+    return '<div class="formfield '+(type==="textarea"?"full":"")+'"><label>'+label+'</label>'+control+'</div>';
+  }).join("");
+  $("modal").dataset.type = type;
+  $("modal").classList.add("open");
+}
+function closeModal() { $("modal").classList.remove("open"); }
+function saveForm(event) {
+  event.preventDefault();
+  const data = Object.fromEntries(new FormData(event.target).entries());
+  data.id = Date.now();
+  if ($("modal").dataset.type === "initiative") {
+    data.progress = Number(data.progress || 0);
+    state.initiatives.unshift(data);
+  } else {
+    ["impact","fit","effort","evidence"].forEach(k => data[k] = Number(data[k] || 1));
+    if (!data.status) data.status = "Değerlendiriliyor";
+    state.opportunities.unshift(data);
+  }
+  closeModal();
+  event.target.reset();
+  save();
+}
+function changeOpportunity(id) {
+  const item = state.opportunities.find(x => String(x.id) === String(id));
+  if (!item) return;
+  const next = prompt("Yeni durum: Değerlendiriliyor, Onaylandı, Beklemede veya Reddedildi",item.status);
+  if (["Değerlendiriliyor","Onaylandı","Beklemede","Reddedildi"].includes(next)) {
+    item.status = next;
+    save();
+  }
+}
+async function loadSignals() {
+  try {
+    const response = await fetch("data/benchmarks.json?t="+Date.now());
+    if (!response.ok) throw new Error("Benchmark verisi alınamadı");
+    const data = await response.json();
+    signals = Array.isArray(data.items) ? data.items : [];
+    lastScan = data.last_scan || null;
+    renderBenchmark();
+    renderAll();
+  } catch (_) {
+    $("benchmark-list").innerHTML = '<div class="empty">Benchmark verisi yüklenemedi. GitHub Pages yayını ve data/benchmarks.json dosyasını kontrol et.</div>';
+  }
+}
+function makeReport() {
+  const active = state.initiatives.filter(x=>x.status==="Devam ediyor").length;
+  const planned = state.initiatives.filter(x=>x.status==="Planlandı").length;
+  const risks = state.initiatives.filter(x=>x.status==="Riskte");
+  const high = signals.filter(x=>x.priority==="Yüksek").slice(0,5);
+  const best = state.opportunities.slice().sort((a,b)=>opportunityScore(b)-opportunityScore(a)).slice(0,3);
+  const lines = [
+    "PRODUCT INTELLIGENCE HUB — 10 GÜNLÜK ÜRÜN DURUM RAPORU",
+    "Rapor tarihi: "+new Date().toLocaleDateString("tr-TR"),"",
+    "YÖNETİCİ ÖZETİ",
+    "Toplam "+state.initiatives.length+" inisiyatif bulunuyor. "+active+" iş devam ediyor, "+planned+" iş planlandı, "+risks.length+" iş riskte. Benchmark havuzunda "+signals.length+" sinyal var.","",
+    "ROADMAP DURUMU",
+    ...state.initiatives.map(x=>"- "+x.title+" | "+x.quarter+" | "+x.surface+" | "+x.status+" | "+x.progress+"% | Hedef: "+formatDate(x.due)),"",
+    "RİSKLER",...(risks.length?risks.map(x=>"- "+x.title):["- Kayıtlı risk bulunmuyor."]),"",
+    "BENCHMARK SİNYALLERİ",...(high.length?high.map(x=>"- "+x.title+" ("+x.source+")"):["- Yüksek öncelikli sinyal bulunmuyor."]),"",
+    "AI FIRSATLARI",...(best.length?best.map(x=>"- "+x.title+" | Skor: "+opportunityScore(x)+"/100 | "+x.status):["- Henüz fırsat kaydı yok."]),"",
+    "ÖNERİLEN SONRAKİ ADIMLAR",
+    "- Riskli inisiyatifler için sorumlu ve çözüm tarihi belirle.",
+    "- Yüksek öncelikli benchmark sinyallerini orijinal kaynaklardan doğrula.",
+    "- En yüksek skorlu AI fırsatları için merchant problemi ve teknik fizibiliteyi doğrula.","",
+    "Not: Bu rapor mevcut çalışma alanı ve RSS verilerinden kural tabanlı üretilmiştir; AI tarafından doğrulanmış analiz değildir."
+  ];
+  reportText = lines.join("\n");
+  $("report-output").className = "";
+  $("report-output").style.whiteSpace = "pre-wrap";
+  $("report-output").textContent = reportText;
+}
+function exportData() {
+  const blob = new Blob([JSON.stringify({exported_at:new Date().toISOString(),workspace:state},null,2)],{type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = "product-intelligence-workspace.json";
+  anchor.click();
+  URL.revokeObjectURL(url);
+}
+document.addEventListener("click", function(event) {
+  const nav = event.target.closest("[data-page]");
+  if (nav) { event.preventDefault(); go(nav.dataset.page); return; }
+  const goButton = event.target.closest("[data-go]");
+  if (goButton) { event.preventDefault(); go(goButton.dataset.go); return; }
+  const action = event.target.closest("[data-action]");
+  if (action && action.dataset.action === "change-opportunity") { changeOpportunity(action.dataset.id); return; }
+});
+$("addQuick").addEventListener("click",()=>openModal("initiative"));
+$("addInitiative").addEventListener("click",()=>openModal("initiative"));
+$("addOpportunity").addEventListener("click",()=>openModal("opportunity"));
+$("cancelModal").addEventListener("click",closeModal);
+$("record-form").addEventListener("submit",saveForm);
+$("modal").addEventListener("click",e=>{if(e.target === $("modal")) closeModal();});
+["qfilter","surfacefilter","statusfilter"].forEach(id=>$(id).addEventListener("change",renderRoadmap));
+$("bfilter").addEventListener("change",renderBenchmark);
+$("bsearch").addEventListener("input",renderBenchmark);
+$("reloadSignals").addEventListener("click",loadSignals);
+$("runScan").addEventListener("click",()=>window.open("https://github.com/burakbaysall/product-intelligence-hub/actions/workflows/benchmark.yml","_blank","noopener"));
+$("generateReport").addEventListener("click",makeReport);
+$("copyReport").addEventListener("click",async()=>{
+  if (!reportText) makeReport();
+  try { await navigator.clipboard.writeText(reportText); alert("Rapor panoya kopyalandı."); }
+  catch (_) { alert("Kopyalama desteklenmiyor. Metni seçerek kopyalayabilirsin."); }
+});
+$("exportData").addEventListener("click",exportData);
+renderAll();
+loadSignals();
+
 </script></body></html>
